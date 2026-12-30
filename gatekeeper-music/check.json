@@ -1,0 +1,42 @@
+{
+  "duration_seconds": 15,
+  "sample_rate": 24000,
+  "frames": 360000,
+  "melody_notes": 28,
+  "same_lead_pcm": true,
+  "lead_sha256": "32d4c7e2ee5b04f6a27867079cee976804eddb398f4af377ec314e809a788df0",
+  "takes": {
+    "dusk": {
+      "notes": 66,
+      "peak_pcm": 7718,
+      "sha256": "3cd7aa448f947781ce1574c2452896fda739abffced67d8a199d7a84d028881c"
+    },
+    "night": {
+      "notes": 52,
+      "peak_pcm": 7472,
+      "sha256": "04a4e8d0b9888c3562549d99adfef101ec98dc53a0481fed420131da460ee78b"
+    }
+  },
+  "settings": {
+    "dusk": [
+      "G",
+      "Cmaj7",
+      "Am7",
+      "D7",
+      "G",
+      "Em7",
+      "D",
+      "G"
+    ],
+    "night": [
+      "Em7",
+      "Am7",
+      "Cmaj7",
+      "B7",
+      "Em",
+      "Cmaj7",
+      "Bsus4 \u2192 B",
+      "Em"
+    ]
+  }
+}

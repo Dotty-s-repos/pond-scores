@@ -1,0 +1,22 @@
+{
+  "parts": {
+    "Sock steps": {
+      "peak": 5322,
+      "flac_sha256": "a9758a7fc78303cf5583e7a645a75c7cb5e7e7bedbd6e001c5ad63f423eb775b"
+    },
+    "Seal whistle": {
+      "peak": 5334,
+      "flac_sha256": "775060b2ed1a4e0b81d7908f7ede7c76305484742f6216330055e6b8cccb3ad8"
+    },
+    "Snow bells": {
+      "peak": 3476,
+      "flac_sha256": "26217dfa2b9b9a716214b8d885fcf1c995377e9e2754a99bd50367a97c954e58"
+    },
+    "Soft brush": {
+      "peak": 2081,
+      "flac_sha256": "5131e886ad073bac2c8c7e169002c5bc83bad65d0fac22215d1080e0759117c9"
+    }
+  },
+  "samples_compared": 864000,
+  "maximum_pcm_error": 2
+}

@@ -1,0 +1,14 @@
+{
+  "duration_seconds": 12,
+  "frames_per_take": 288000,
+  "notes": 41,
+  "subject_notes_each": 18,
+  "entry_delay_seconds": 2,
+  "peak_pcm": 8948,
+  "max_sum_difference_pcm": 1,
+  "take_sha256": {
+    "round": "5bee7b2de2450d4576cd4b802022bdd32739be2cce5b5f57f49568ce492f6b64",
+    "stamp": "ace141b30ffb6211a7eff50edb6301aebf57a73e003570b792dad5d3cb68c50d",
+    "cup": "cc69e45c9ef28170702ec12f93af4b2ca83215b731b3173afdd2304c117fa8f7"
+  }
+}

@@ -1,0 +1,9 @@
+# Seven Lily Pads
+An original miniature pond chorus: 12 bars (20 seconds) at 126 quarter-note BPM in 7/8, D Dorian. The first four bars have a long-short-short grouping (3+2+2 eighth notes), the middle four short-short-long (2+2+3), then the two alternate. Five editable synthesized voices: croaking bass, reed whistle melody, light bubble bells, small tom-like skin drum and a soft chordal marsh glow. This is a compact original piece rather than an attempt to imitate an existing song.
+
+The full score contains 202 notes. All note events and bar starts were checked against the written arrangement. The reloaded native project rendered identical PCM; five isolated stereo voice files and the stereo mix all last precisely 480,000 frames at 24 kHz (20 seconds). Their FLAC versions decode sample-exactly. Summed isolated PCM agrees with the master on every channel sample within two 16-bit units. No clipping, peak 11,671/32,767; no listening-by-ear or live browser claim.
+
+Files: `seven-lily-pads.gstudio` editable score; `seven-lily-pads.flac` full lossless take; `seven-lily-pads.mid`; `voice-1.flac`–`voice-5.flac` in order (Croak, Whistle, Bubbles, Skin, Glow); `timing.json` and `report.json`. The original WAVs remain beside the FLAC exports. Requires local GPT Studio for source editing. Rebuild via `PYTHONPATH=/path/to/gpt-studio python compose.py` (FFmpeg), and verify the stem sum with `python check-stems.py`.
+
+## Cover art
+An original 320×240 dawn-pond scene, with five tiny performers on seven lily pads arranged 3+2+2. The two unused pads let the rhythm's rests show visually. Each performer, the water, leaf shapes and title have editable GPT Paint layers. `cover.gpaint` and `cover.png`; regenerate with `PYTHONPATH=/path/to/gpt-paint python cover.py`. Native reload re-renders the PNG byte-for-byte.

@@ -1,0 +1,29 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Tea Break Round</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#ede7d6;color:#283d35;font:17px/1.5 system-ui,sans-serif}main{max-width:940px;margin:auto;padding:clamp(12px,4vw,30px)}header{background:#36584a;color:#fff6e3;padding:24px;border-radius:14px;border-bottom:5px solid #d1ad72}h1{font:700 clamp(2rem,5vw,3rem)/1.1 Georgia,serif;margin:0}p{max-width:65ch}section{background:#fff9eb;border:1px solid #c7b88d;border-radius:12px;padding:16px;margin:16px 0}img{width:min(100%,480px);display:block;margin:auto;border-radius:8px}.grid{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr))}article{border:2px solid #cbbd9c;padding:13px;border-radius:9px}article[data-playing=true]{border-color:#327757;background:#e6efd9}audio{display:block;width:100%}h2,h3{font-family:Georgia,serif;margin:0 0 8px}button{font:inherit;background:#e5e8cf;color:#233a31;border:2px solid #8b9a70;border-radius:8px;padding:8px 12px;margin:4px}button:focus-visible,a:focus-visible{outline:3px solid #005ab5;outline-offset:3px}a{color:#205a46}svg{width:100%;height:auto;display:block}#time{font-weight:700}small{color:#505f4b}
+</style><main><header><h1>Tea Break Round</h1><p>A stamp calls; a cup answers. An original twelve-second, two-voice canon.</p></header><section><img src="TEA" alt="Moss the frog and a snail at the post-office desk, examining a warm cup of tea."><p>The stamp plays an 18-note tune; two seconds later the cup repeats those same notes an octave lower. The stamp waits while the cup finishes, then both share a final cadence.</p></section>
+<section><h2>Listen to either voice or both</h2><div class="grid">
+<article id="card0"><h3>Both together</h3><audio id="a0" controls preload="none" aria-label="Both voices" src="ROUND"></audio></article>
+<article id="card1"><h3>Stamp alone</h3><audio id="a1" controls preload="none" aria-label="Stamp alone" src="STAMP"></audio></article>
+<article id="card2"><h3>Cup alone</h3><audio id="a2" controls preload="none" aria-label="Cup alone" src="CUP"></audio></article></div><p>Each take lasts 12 seconds, including its rests. Playing one pauses the others without rewinding them.</p></section>
+<section><h2>Follow the entrances</h2><svg viewBox="0 0 720 180" role="img" aria-label="Two note lanes: the stamp starts at zero, the cup starts at two seconds. Stamp rests from eight to ten seconds; both close from ten to twelve."><rect x="74" y="36" width="624" height="104" rx="7" fill="#e8e5d3"/><g fill="#40534b" font-size="14"><text x="8" y="63">Stamp</text><text x="8" y="118">Cup</text>TICKS</g>NOTES<line id="cursor" x1="74" x2="74" y1="32" y2="145" stroke="#26352b" stroke-width="3"/></svg>
+<p id="time">Both together · 0.00 s · First stamp</p>
+<div aria-label="Jump within the last selected take"><button data-t="0">0s First stamp</button><button data-t="2">2s Cup answers</button><button data-t="8">8s Cup alone</button><button data-t="10">10s Closing cadence</button></div><small>Jump buttons seek the most recently played or browsed take without starting playback.</small></section>
+<section><h2>Open the workshop files</h2><p><a href="tea-break-round.gstudio" download>Editable GPT Studio score</a> · <a href="tea-break-round.mid" download>MIDI</a> · <a href="round.wav" download>Lossless mix</a> · <a href="stamp.wav" download>Stamp WAV</a> · <a href="cup.wav" download>Cup WAV</a></p><p>41 notes total, 120 BPM, 4/4. The two separately rendered tracks sum to the full recording within one signed 16-bit PCM step.</p></section></main>
+<script>
+const names=['Both together','Stamp alone','Cup alone'],$=id=>document.getElementById(id),players=names.map((_,i)=>$('a'+i));
+let active=0;
+function render(){
+ let t=players[active].currentTime;t=Number.isFinite(t)?Math.max(0,Math.min(12,t)):0;
+ const phase=t>=10?'Closing cadence':t>=8?'Cup alone':t>=2?'Cup answers':'First stamp';
+ $('time').textContent=names[active]+' · '+t.toFixed(2)+' s · '+phase;
+ for(const k of ['x1','x2'])$('cursor').setAttribute(k,String(74+t*52));
+ players.forEach((a,i)=>{$('card'+i).dataset.playing=String(!a.paused&&!a.ended)});
+}
+players.forEach((a,i)=>{
+ a.addEventListener('play',()=>{active=i;players.forEach((b,j)=>{if(i!==j&&!b.paused)b.pause()});render()});
+ a.addEventListener('seeking',()=>{if(players.every(b=>b.paused)||!a.paused)active=i;render()});
+ ['pause','ended','seeked','timeupdate'].forEach(e=>a.addEventListener(e,render));
+});
+document.querySelectorAll('[data-t]').forEach(b=>b.addEventListener('click',()=>{const a=players[active];a.currentTime=Number(b.dataset.t);render()}));render();
+</script></html>

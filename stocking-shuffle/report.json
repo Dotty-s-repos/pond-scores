@@ -1,0 +1,15 @@
+{
+  "bpm": 120,
+  "meter": [
+    6,
+    8
+  ],
+  "bars": 12,
+  "duration": 18,
+  "notes": 148,
+  "stereo_frames": 432000,
+  "peak": 10237,
+  "native_sha256": "e6a5a58c92f57db6ab163661c2638a45d7103b60daaf61e21b6a157b147ef48c",
+  "flac_sha256": "0d0c9b47291e5eb833f0655419ea51118d8a7319c153ed824660edf6a92fea3c",
+  "wav_sha256": "fc07fa97fc37faeec089bc79b16968cec52703b00c45a024c160b78a439a6c72"
+}

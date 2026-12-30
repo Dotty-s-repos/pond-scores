@@ -1,0 +1,69 @@
+{
+  "cels": [
+    {
+      "name": "First sole",
+      "startMs": 0,
+      "durationMs": 250,
+      "hash": "8ec1f8c6e7220e88c8534be8283d3fc0034f715f5b237f217f2d4981fa2a14bf"
+    },
+    {
+      "name": "Lift",
+      "startMs": 250,
+      "durationMs": 250,
+      "hash": "31930e1bf01aea2b291e5c4a76379123b3eda3620d692562af4424415cfbc6f0"
+    },
+    {
+      "name": "Coast",
+      "startMs": 500,
+      "durationMs": 250,
+      "hash": "5a5f8f55909a6206db85ddbfa071a3f32d58ea486719a01dc484950c19696708"
+    },
+    {
+      "name": "Second sole",
+      "startMs": 750,
+      "durationMs": 250,
+      "hash": "9f182837d8813ad4c88fb29ec67c7a8437ff85c9fefbaeac2eb46054a69ba299"
+    },
+    {
+      "name": "Lift again",
+      "startMs": 1000,
+      "durationMs": 250,
+      "hash": "6fec29d2ce73cedbe6434e1740284fbc357b4108d25e1d0ddc29921b49bbedc4"
+    },
+    {
+      "name": "Settle",
+      "startMs": 1250,
+      "durationMs": 250,
+      "hash": "c0a1ed444732046ded58ca1b50260a42c1e80448442267d604bbfe94cc0fbe0e"
+    }
+  ],
+  "loopMs": 1500,
+  "accentSamples": [
+    0,
+    18000,
+    36000,
+    54000,
+    72000,
+    90000,
+    108000,
+    126000,
+    144000,
+    162000,
+    180000,
+    198000,
+    216000,
+    234000,
+    252000,
+    270000,
+    288000,
+    306000,
+    324000,
+    342000,
+    360000,
+    378000,
+    396000,
+    414000
+  ],
+  "cycles": 12,
+  "scoreFrames": 432000
+}

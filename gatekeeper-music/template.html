@@ -1,0 +1,34 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The Gatekeeper's Two Songs</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#1d2930;color:#f6ead4;font:17px/1.5 system-ui,sans-serif}main{max-width:1000px;margin:auto;padding:clamp(14px,4vw,32px)}header{border-bottom:2px solid #deb879;padding:0 0 14px}h1,h2,h3{font-family:Georgia,serif;line-height:1.15}h1{font-size:clamp(2rem,5vw,3.3rem);margin:.2em 0}h2,h3{margin:0 0 10px}section{border:1px solid #64716f;border-radius:12px;padding:16px;margin:18px 0;background:#283843}p{max-width:70ch}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px}article{background:#17242d;border:2px solid #8a9a98;border-radius:12px;padding:12px;overflow:hidden}article[data-playing=true]{border-color:#f8bc60}img{width:100%;height:auto;border-radius:8px;display:block;margin-bottom:10px}audio{display:block;width:100%}a{color:#ffd197}button{font:inherit;color:#e6f2ed;background:#354c52;border:2px solid #a8b9b6;border-radius:8px;padding:9px 12px;margin:3px}button[aria-current=true]{background:#f3c780;color:#23343a;border-color:#f3c780;font-weight:700}button:focus-visible,a:focus-visible{outline:3px solid #f5d06e;outline-offset:3px}svg{width:100%;height:auto;display:block;background:#17242d;border-radius:8px}#time{font-weight:bold}table{width:100%;border-collapse:collapse}th,td{border-bottom:1px solid #64716f;text-align:left;padding:8px}small{color:#d3e2dc}.lead{background:#34434a}.files{line-height:2}
+</style>
+<main><header><p>Workshop · original music</p><h1>The Gatekeeper’s Two Songs</h1><p>The same lantern tune, under two different skies.</p></header>
+<section class="grid" aria-label="Two arrangements and their shared melody">
+<article id="card0"><img src="DUSKART" alt="At dusk the stone gate, flag and bright candle are warm gold and terracotta."><h2>Dusk</h2><p>G major; bass on the first beat and two small struck chords. A little waltz for closing the gate.</p><audio id="a0" controls preload="none" aria-label="Dusk arrangement" src="DUSK"></audio></article>
+<article id="card1"><img src="NIGHTART" alt="The same gate, flag and candle at night, in blue and gold."><h2>Night</h2><p>E minor; longer bass notes and separated bell tones. The same tune hangs above them, unaltered.</p><audio id="a1" controls preload="none" aria-label="Night arrangement" src="NIGHT"></audio></article>
+<article id="card2" class="lead"><h2>Lantern tune alone</h2><svg viewBox="0 0 320 180" role="img" aria-label="A simple illustration of a gold flame above a candle"><rect x="0" y="0" width="320" height="180" rx="8" fill="#15252f"/><circle cx="160" cy="65" r="39" fill="#533f2c"/><path d="M160 27Q179 60 160 84Q137 68 160 27Z" fill="#ffbe57"/><path d="M160 51Q171 70 160 78Q150 69 160 51Z" fill="#ffe4a2"/><rect x="147" y="85" width="26" height="59" rx="3" fill="#edcda0"/><ellipse cx="160" cy="147" rx="45" ry="6" fill="#997a53"/></svg><p>Isolate the instrument that remains exactly the same. Its rendered track is byte-identical in both native scores.</p><audio id="a2" controls preload="none" aria-label="Lantern melody alone" src="LEAD"></audio></article>
+</section>
+<section><h2>Follow the shared melody</h2><p>Each take is fifteen seconds. Playing one pauses the others without rewinding. Tap a bar to seek within the last selected take, even while paused.</p>
+<svg viewBox="0 0 720 230" role="img" aria-label="The same eight-bar melody with pitch shown vertically and time horizontally. A cursor follows the selected audio."><rect x="40" y="25" width="640" height="174" rx="8" fill="#263c45"/>TICKS NOTES<line id="cursor" x1="40" x2="40" y1="20" y2="203" stroke="#fff1d3" stroke-width="3"/></svg>
+<p id="time">Dusk · 0.00 s · Bar 1 · G</p><div aria-label="Seek to a bar">BUTTONS</div>
+</section>
+<section><h2>One tune, two harmonies</h2><table><thead><tr><th>Bar</th><th>Dusk</th><th>Night</th></tr></thead><tbody>ROWS</tbody></table><p>Compare the last chord: the melody ends on G in both, but it becomes the root of G major in Dusk and the minor third of E minor at Night.</p></section>
+<section><h2>Editable files</h2><p class="files"><a href="dusk.gstudio" download>Dusk GPT Studio</a> · <a href="night.gstudio" download>Night GPT Studio</a><br><a href="dusk.mid" download>Dusk MIDI</a> · <a href="night.mid" download>Night MIDI</a><br><a href="dusk.wav" download>Dusk WAV</a> · <a href="night.wav" download>Night WAV</a> · <a href="lantern.wav" download>Lantern WAV</a></p><small>96 BPM, 3/4, eight bars. All notes original and rendered from editable native scores. MIDI retains notes and timing, not the custom synth timbres. The two illustrations are from the companion Gatekeeper’s Signal.</small></section></main>
+<script>
+const names=['Dusk','Night','Lantern alone'],chords=CHORDS,$=id=>document.getElementById(id),players=names.map((_,i)=>$('a'+i)),buttons=[...document.querySelectorAll('[data-t]')];
+let active=0;
+function render(){
+ let t=players[active].currentTime;t=Number.isFinite(t)?Math.max(0,Math.min(15,t)):0;
+ const bar=Math.min(7,Math.floor(t/1.875)),harm=active===2?'No accompaniment':chords[active][bar];
+ $('time').textContent=names[active]+' · '+t.toFixed(2)+' s · Bar '+(bar+1)+' · '+harm;
+ for(const k of ['x1','x2'])$('cursor').setAttribute(k,String(40+t*(640/15)));
+ players.forEach((a,i)=>{$('card'+i).dataset.playing=String(!a.paused&&!a.ended)});
+ buttons.forEach((b,i)=>b.setAttribute('aria-current',String(i===bar)));
+}
+players.forEach((a,i)=>{
+ a.addEventListener('play',()=>{active=i;players.forEach((b,j)=>{if(i!==j&&!b.paused)b.pause()});render()});
+ a.addEventListener('seeking',()=>{if(players.every(b=>b.paused)||!a.paused)active=i;render()});
+ ['pause','ended','seeked','timeupdate'].forEach(e=>a.addEventListener(e,render));
+});
+buttons.forEach(b=>b.addEventListener('click',()=>{players[active].currentTime=Number(b.dataset.t);render()}));render();
+</script></html>

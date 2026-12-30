@@ -1,0 +1,88 @@
+{
+  "bpm": 96,
+  "meter": [
+    3,
+    4
+  ],
+  "bars": 8,
+  "seconds": 15,
+  "notes": 85,
+  "markers": {
+    "Bar 1": {
+      "beat": 0,
+      "seconds": 0.0
+    },
+    "Bar 2": {
+      "beat": 3,
+      "seconds": 1.875
+    },
+    "Bar 3": {
+      "beat": 6,
+      "seconds": 3.75
+    },
+    "Bar 4": {
+      "beat": 9,
+      "seconds": 5.625
+    },
+    "Bar 5": {
+      "beat": 12,
+      "seconds": 7.5
+    },
+    "Bar 6": {
+      "beat": 15,
+      "seconds": 9.375
+    },
+    "Bar 7": {
+      "beat": 18,
+      "seconds": 11.25
+    },
+    "Bar 8": {
+      "beat": 21,
+      "seconds": 13.125
+    },
+    "Portal crossing 1": {
+      "beat": 6,
+      "seconds": 3.75
+    },
+    "Portal crossing 2": {
+      "beat": 12,
+      "seconds": 7.5
+    },
+    "Portal crossing 3": {
+      "beat": 18,
+      "seconds": 11.25
+    }
+  },
+  "pan_balance_fixed": [
+    2256034,
+    1553901,
+    1330492,
+    1555119,
+    2256034,
+    1534938,
+    1555119,
+    1392999
+  ],
+  "pan_balance_portal": [
+    2256034,
+    1553901,
+    -1330492,
+    -1555119,
+    2256034,
+    1534938,
+    -1555119,
+    -1392999
+  ],
+  "renders": [
+    {
+      "frames": 360000,
+      "peakPCM": 7774,
+      "sha256": "365425af6f48d076ffb5497da61d2bf102441ff1c9931e367548ead61c00f8a3"
+    },
+    {
+      "frames": 360000,
+      "peakPCM": 7774,
+      "sha256": "7bf2397ae56291a8f0c2d75db5ddaf1595b7ff4e685cd200631f07b14ecc11ca"
+    }
+  ]
+}

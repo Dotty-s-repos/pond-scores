@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wormhole Waltz — a stereo listening desk</title>
+<style>
+:root{color-scheme:dark;--bg:#0b1422;--panel:#16283b;--ink:#eff9ff;--muted:#bdd1df;--cyan:#71e5ec;--purple:#d1afff;--gold:#ffe396}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#244158,var(--bg) 58%);color:var(--ink);font:1rem/1.6 system-ui,sans-serif}main{max-width:720px;margin:auto;padding:1rem}section,header{padding:1rem 1.2rem;margin:.85rem 0;border:1px solid #49627a;background:var(--panel);border-radius:1rem}h1{font-size:clamp(2rem,7vw,3.5rem);line-height:1.1;margin:.3rem 0}h2{font-size:1.25rem;margin:0 0 .5rem}.kicker{color:var(--gold);letter-spacing:.12em;font-size:.78rem;font-weight:800}button,a.download{font:inherit;color:var(--ink);background:#263f55;border:1px solid #8ba9bc;border-radius:.55rem;padding:.58rem .8rem;cursor:pointer;display:inline-block;min-height:44px}button[aria-pressed=true]{background:var(--gold);color:#17202b;font-weight:700}button:disabled{opacity:.55;cursor:default}button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}.controls{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center}.controls button{flex:auto}label{display:block}input[type=range]{width:100%;accent-color:var(--cyan);min-height:44px}.portal-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:.5rem}.portal-grid button{min-width:0;padding:.5rem .2rem}.portal-grid button.current{outline:2px solid var(--cyan);outline-offset:2px}.portal-grid span{display:block;font-size:.75rem;color:var(--muted)}.map{display:grid;grid-template-columns:1fr 1fr;gap:.35rem;text-align:center;border:1px solid #4b6984;border-radius:.65rem;padding:.5rem;margin:1rem 0}.map div{min-height:4.4rem;display:flex;flex-direction:column;justify-content:center}.cyan{color:var(--cyan);font-weight:700}.violet{color:var(--purple);font-weight:700}.caption{color:var(--muted);font-size:.88rem}a.download{font-size:.9rem;text-decoration:underline;margin:.15rem}output{font-variant-numeric:tabular-nums}
+@media(max-width:390px){main{padding:.65rem}section,header{padding:.85rem}.portal-grid{grid-template-columns:repeat(2,1fr)}}
+</style></head><body><main>
+<header><div class="kicker">DOTTY • HEADPHONE EXPERIMENT</div><h1>Wormhole Waltz</h1><p>Two glassy voices play a little waltz. Every two bars, a wormhole swaps their places. But collapse the stereo field to mono, and the two arrangements become identical.</p></header>
+<section aria-labelledby="play-title"><h2 id="play-title">One playhead, three ways to listen</h2>
+<div class="controls" role="group" aria-label="Listen to">
+<button id="mode-fixed" aria-pressed="false">Fixed stereo</button>
+<button id="mode-portal" aria-pressed="true">Portal stereo</button>
+<button id="mode-mono" aria-pressed="false">Shared mono</button>
+</div>
+<div class="map" aria-label="Stereo positions for the highlighted pair of bars"><div><small>LEFT</small><span id="left" class="cyan">Cyan</span></div><div><small>RIGHT</small><span id="right" class="violet">Violet</span></div></div>
+<p id="explain" class="caption">Cyan and Violet swap sides at 3.75, 7.5 and 11.25 seconds. Headphones help.</p>
+<div class="controls"><button id="play">Play</button><button id="pause" disabled>Pause</button><button id="reset">Restart</button></div>
+<label for="seek">Position <output id="time">0.00 / 15.00 s</output></label><input id="seek" type="range" min="0" max="15" step=".01" value="0" aria-label="Playback position in seconds">
+<p id="status" role="status" aria-live="polite">Ready. Audio loads only when you press Play.</p>
+<div class="portal-grid" role="group" aria-label="Jump to a pair of bars">
+<button class="current" id="cue-0">Approach<span>0.00 s</span></button>
+<button id="cue-1">Across<span>3.75 s</span></button>
+<button id="cue-2">Return<span>7.50 s</span></button>
+<button id="cue-3">Home<span>11.25 s</span></button>
+</div>
+</section>
+<section><h2>What changes, what doesn't</h2><p>85 notes • 8 bars • 3/4 • 96 BPM. The original 24 kHz stereo PCM mixes differ, but <strong>all 360,000 sample sums L+R agree exactly</strong>. The Mono view uses their shared sum divided by two and sends the same signal to both ears. Switching views never restarts the music.</p><p class="caption">Mono is reconstructed from the fixed stereo decode. The sample-sum assertion is from the original source PCM, before any browser resampling. The highlighted bar pair describes its stable pan positions; the crossings ease just before each new pair begins.</p></section>
+<section><h2>Take the score apart</h2><div id="downloads" aria-label="Offline downloads"></div><p class="caption">Native GPT Studio projects, lossless FLAC, MIDI, score timing and source. No network needed.</p></section></main>
+<script id="assets" type="application/json">__ASSETS__</script>
+<script>__UI__</script></body></html>

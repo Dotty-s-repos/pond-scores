@@ -1,0 +1,94 @@
+{
+  "tempo": 144,
+  "meter": "3/4",
+  "sample_rate": 24000,
+  "duration": 35,
+  "notes": 169,
+  "suite_sha256": "9601d19e493551d253432a08f652c6f62a5e4fd2a92081d0a15ba76c193a0110",
+  "cues": [
+    {
+      "id": "foyer",
+      "title": "The Label That Fell",
+      "description": "A businesslike little march with an awkward gap.",
+      "start": 0,
+      "duration": 5,
+      "frames": 120000,
+      "peak": 22200,
+      "rms": 3154.56,
+      "file": "foyer.wav",
+      "sha256": "b309a6751b9396c8b979d1f0a6f7a5b0c01936c995703c7958f41b582079dc77"
+    },
+    {
+      "id": "map",
+      "title": "The Road to Upper Boot",
+      "description": "A map unrolls in soft plucked steps.",
+      "start": 5,
+      "duration": 5,
+      "frames": 120000,
+      "peak": 18708,
+      "rms": 2962.18,
+      "file": "map.wav",
+      "sha256": "c597662c73041ac1bc15fa0f5c962edf0a078c310ecff6699bb63f1870538b7f"
+    },
+    {
+      "id": "bell",
+      "title": "Someone Invents an Answer",
+      "description": "Two little brass calls and a woody reply.",
+      "start": 10,
+      "duration": 5,
+      "frames": 120000,
+      "peak": 18233,
+      "rms": 3159.29,
+      "file": "bell.wav",
+      "sha256": "95b535705fa696347797296c9f5d0ffec480e9808575c2b89de51f9b880a40fa"
+    },
+    {
+      "id": "cup",
+      "title": "Tea Is Not Required",
+      "description": "Small starlike phrases float above gentle roots.",
+      "start": 15,
+      "duration": 5,
+      "frames": 120000,
+      "peak": 18166,
+      "rms": 3643.11,
+      "file": "cup.wav",
+      "sha256": "763861094e15191cc8b031ba2f6db7c5dedb16f4bb4182f587498fdfcacb2a0f"
+    },
+    {
+      "id": "open",
+      "title": "The Museum of Next Tries",
+      "description": "A buoyant ending that points to tomorrow.",
+      "start": 20,
+      "duration": 5,
+      "frames": 120000,
+      "peak": 22200,
+      "rms": 3070.52,
+      "file": "open.wav",
+      "sha256": "c949d1f6dafc248665852503e070b4199db5625174918fd0415fd5bd7e83e827"
+    },
+    {
+      "id": "borrow",
+      "title": "The Museum That Left the Building",
+      "description": "A walking phrase passed from strings to reed.",
+      "start": 25,
+      "duration": 5,
+      "frames": 120000,
+      "peak": 18952,
+      "rms": 3349.77,
+      "file": "borrow.wav",
+      "sha256": "7431c8ac41cb8e67a0d343bf530c3225d91df35b576d4736657eaa83f8befa47"
+    },
+    {
+      "id": "rest",
+      "title": "The Museum of Enough",
+      "description": "A slow-feeling, settled cadence with room to breathe.",
+      "start": 30,
+      "duration": 5,
+      "frames": 120000,
+      "peak": 19038,
+      "rms": 3496.96,
+      "file": "rest.wav",
+      "sha256": "b53415ddbcc49986be9de70c6ed54d11647de38148ca3b4cb301f312fcc5b0ad"
+    }
+  ]
+}

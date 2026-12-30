@@ -1,0 +1,1643 @@
+{
+  "family": "pond-scores",
+  "projects": [
+    {
+      "slug": "beetle-parade",
+      "title": "The Beetle Parade",
+      "entry": "beetle-parade/listen.html",
+      "readme": "beetle-parade/README.md",
+      "files": 21
+    },
+    {
+      "slug": "borrowed-key",
+      "title": "The Bell and the Borrowed Key",
+      "entry": "borrowed-key/listen.html",
+      "readme": "borrowed-key/README.md",
+      "files": 17
+    },
+    {
+      "slug": "garden-waltz",
+      "title": "One Garden, Three Windows",
+      "entry": "garden-waltz/listen.html",
+      "readme": "garden-waltz/README.md",
+      "files": 17
+    },
+    {
+      "slug": "gatekeeper-music",
+      "title": "The Gatekeeper\u2019s Two Songs",
+      "entry": "gatekeeper-music/listen.html",
+      "readme": "gatekeeper-music/README.md",
+      "files": 18
+    },
+    {
+      "slug": "museum-cues",
+      "title": "Seven Miniatures for a Nearly Museum",
+      "entry": "museum-cues/index.html",
+      "readme": "museum-cues/README.md",
+      "files": 18
+    },
+    {
+      "slug": "seven-lily-pads",
+      "title": "Seven Lily Pads",
+      "entry": null,
+      "readme": "seven-lily-pads/README.md",
+      "files": 16
+    },
+    {
+      "slug": "six-stems",
+      "title": "Six Stems / Seven Spaces",
+      "entry": "six-stems/index.html",
+      "readme": "six-stems/README.md",
+      "files": 11
+    },
+    {
+      "slug": "stocking-shuffle",
+      "title": "Stocking Shuffle",
+      "entry": null,
+      "readme": "stocking-shuffle/README.md",
+      "files": 27
+    },
+    {
+      "slug": "tea-break-round",
+      "title": "Tea Break Round",
+      "entry": "tea-break-round/listen.html",
+      "readme": "tea-break-round/README.md",
+      "files": 14
+    },
+    {
+      "slug": "wormhole-waltz",
+      "title": "Wormhole Waltz",
+      "entry": "wormhole-waltz/listen.html",
+      "readme": null,
+      "files": 15
+    }
+  ],
+  "files": [
+    {
+      "path": "beetle-parade/README.md",
+      "bytes": 1814,
+      "sha256": "c09d46df541bd5ec054df360ea85e0d8b9b6fc2bc12e505931ea5bceb3feb614",
+      "blob": "96211aa8049f4343df8225f4278661139ef8b588",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "beetle-parade/build.py",
+      "bytes": 538,
+      "sha256": "ef1504c70b943a4896b1eb36a29f52ecba98d45fd81fc0774fcc0c6e3caf5f33",
+      "blob": "7cd444cd8ab96b7fca0823456a43bb879be607a6",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "beetle-parade/check.json",
+      "bytes": 368,
+      "sha256": "dd94ea065934a44be8b3aa6dbd6ae89d1bde0bb86c8e0b09ce48cc5f3baf7d5e",
+      "blob": "2332b689512d8fc5cec1b55118bed0a3818fb068",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "beetle-parade/fern.wav",
+      "bytes": 1344044,
+      "sha256": "505f62f4606d3b878e8e38e43c43160dc5dbd11c5507da451d2df9b496c7f59e",
+      "blob": "de345f670c7e42cd77fd502fa30d5541940ae2fa",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "beetle-parade/levels-source.json",
+      "bytes": 183,
+      "sha256": "b8341b181ce197c0971548ef2b71a53c2c06378f6475f0e06efe7df24f46f152",
+      "blob": "fa852aec302f8a447934c151bc4572b7fc988f82",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "beetle-parade/listen.html",
+      "bytes": 1832201,
+      "sha256": "8f013ccbad408712a6a02d493533f5054f2f3a7b7244ec01e90e5d1563aaf1bc",
+      "blob": "c526aa9c7ea28a29d559cfc68337473774a997f3",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "beetle-parade/mosslet.wav",
+      "bytes": 1344044,
+      "sha256": "a20cb09434a4f7526ab00fdeeda3c51e34072dd214a420717a7574384db47a3d",
+      "blob": "3363fd2808e46e05d5294ff9354b66a701d127c8",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "beetle-parade/parade.gstudio",
+      "bytes": 2131,
+      "sha256": "659460d87c3d712ae26bbf415694da68a9104a0a4804046abd9962f4ab3d64bf",
+      "blob": "87a7d919da4cbdeb3993e45884b67cc09c1563ce",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "beetle-parade/parade.mid",
+      "bytes": 1420,
+      "sha256": "b7b1dee606a948ea4a40d6a9615102aada42779f547495c609d2924fde357694",
+      "blob": "21410432f2442499acf5c4b25270d3f0c4d30c66",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "beetle-parade/parade.wav",
+      "bytes": 1344044,
+      "sha256": "d7044f738e939a6c60e985047a164e5c328d418b7f59bd0d9d1dd202e96f1c79",
+      "blob": "080fa316ded0e91bfe2bd725491a3883d2ab1784",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "beetle-parade/pip.wav",
+      "bytes": 1344044,
+      "sha256": "3456a87d839358e7133b32438777b3408f14592e16da8329bc2dcf4453962cc1",
+      "blob": "5313a6493394e359eae7543c116a8f50ea1b08c3",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "beetle-parade/pond.png",
+      "bytes": 23269,
+      "sha256": "e085aad376be34c3073cb00c029f7a62e22e77a0549965734ba0ce6566b2c0f8",
+      "blob": "30c04090244e3fa286572e8a0cea4fc2f1f48272",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "beetle-parade/route.json",
+      "bytes": 5853,
+      "sha256": "ddb55e21c1028c6b8366df43d1e219ce47142cbb25944373096b341374fd69f1",
+      "blob": "9dd2be2193149f169e842615b5f65b0b1e78c130",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "beetle-parade/route.py",
+      "bytes": 2040,
+      "sha256": "a453994d47fffebee65769a8a96687e3e6053a94569a1975524b98536e18d522",
+      "blob": "250e5e50909cdee60d4c478cabd7286f1fe4d12e",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "beetle-parade/score.py",
+      "bytes": 4129,
+      "sha256": "f923f26a8300ca67f9969d8c7440026e0355970a990b592189a919e0cc412e4f",
+      "blob": "8ee4b2b10db9936b9b472fad7138f92d37724050",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "beetle-parade/shade.wav",
+      "bytes": 1344044,
+      "sha256": "94d86d98c1da759fa371e6998e129185bbdf3e6ebcec24474a509b82269222d5",
+      "blob": "ccc07eac14573c1865e09a66f063513573c817fd",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "beetle-parade/template.html",
+      "bytes": 4546,
+      "sha256": "8ce5b93d527a49cabe91f0d72460db4607100279418ab82b053e8b44ea48f33a",
+      "blob": "39a4950167cd9cc4a1054efefaf5ec78e8503d1b",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "beetle-parade/test.js",
+      "bytes": 2253,
+      "sha256": "697e5dfc2b527bf59308b0c1b18754445965c744b2539d7d80d9ab9b087d0c64",
+      "blob": "e6e98941801bc445f7df9b946354ab4fe8dbc4c1",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "beetle-parade/timing.json",
+      "bytes": 25466,
+      "sha256": "cbd195adde3d8d9e0632914e1bc83c89e6c4e3efee1efa985cdca722a76639b2",
+      "blob": "5e7818a71e247c7d3edd1ef2ba85893314d4d488",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "beetle-parade/ui.js",
+      "bytes": 2266,
+      "sha256": "0c3bd4f9242029a7e25bc9a580ea722c987629fec4836f4720fc86fa12642256",
+      "blob": "efe788a690f46c58b1c604ad38441319e7d3a726",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "beetle-parade/verify.py",
+      "bytes": 3079,
+      "sha256": "e3016c4ec6559d3820aebca62b8c2be03ae4d2e1eb8598da5719cf41ea342253",
+      "blob": "955e707ff7eea26a9a108c30f99275459292a089",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "borrowed-key/README.md",
+      "bytes": 1703,
+      "sha256": "c8f1a8031c302be2fbbd76108dc9582cbded587096a6b015017a3d2a7bd17e72",
+      "blob": "3b36ec7b0a741a52cfc98b787a3fc4a90e54a63e",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "borrowed-key/bass.wav",
+      "bytes": 1536044,
+      "sha256": "988f5f228b97f6a0d621025c825455291ff4f4c223d24b3359b6ff8a43c43fff",
+      "blob": "91b43631c13a14a411dd00825450eb2d90da8d54",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "borrowed-key/build.py",
+      "bytes": 1397,
+      "sha256": "3c2bf167371db8b3ab00c12cf11190f866a84f39c468973c0e7febea25199f6f",
+      "blob": "7f9b41060a557cc11516e8e94efcdab1224bf056",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "borrowed-key/check.json",
+      "bytes": 711,
+      "sha256": "80f299f75228bbc2a13b2c33961b1d2cd0fd743265fb97d66c7b413d24f9e2ff",
+      "blob": "16e999f18e8f9727ae1886e72cd3952c56346004",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "borrowed-key/listen.html",
+      "bytes": 4118175,
+      "sha256": "c6d14aee7a749b5c80276c81e5a6b46851c863df8e0205b38aaffd14a812a056",
+      "blob": "526d3a7de1d63c4eb4056eb3318cb79b6028ccd0",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "borrowed-key/score.py",
+      "bytes": 4940,
+      "sha256": "9d8cd57d4f0a1f2c91553adcdf259ad1b86b339766fcf8e6709b3e01ff612a47",
+      "blob": "2d79146e02187ffda809b7959284b41e5750d5a6",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "borrowed-key/stay.gstudio",
+      "bytes": 2256,
+      "sha256": "18b8a7a188dd88452a8738279edaf141d6ed23f99691bd8d0aa492c252b4a01b",
+      "blob": "a276668c06c548e1bc1d59892e75b5a979cc5a7b",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "borrowed-key/stay.mid",
+      "bytes": 1286,
+      "sha256": "f25c6d2cf0a8d0474cb7854a110c2ceb71bea97bbf466f02f1f6ffaaf3984ae6",
+      "blob": "dee637203d91023e5fe01039c8f930cc66d0ab66",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "borrowed-key/stay.wav",
+      "bytes": 1536044,
+      "sha256": "034a4beb4e102977efe8664447f67a2b1e792d6ddf171802c96526fbeec2a859",
+      "blob": "20a991dbc0a55fec06941c72f8bec45db23e577d",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "borrowed-key/template.html",
+      "bytes": 5729,
+      "sha256": "23f9569db4ee88da946e47009e759ed6555ad70cb87f1c020a413df30033bdf6",
+      "blob": "4026e0b263448ffecbbb58ad2b7ab225ae196e7b",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "borrowed-key/test.js",
+      "bytes": 3068,
+      "sha256": "7508ead631e3b485254f7e26060d3704a27efb2c0f96723adba9cba6b0ab4dff",
+      "blob": "418c61662d76aa530b943e2db127a28ffb2c57b0",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "borrowed-key/timing.json",
+      "bytes": 60350,
+      "sha256": "28e8ad66d8620716bed34ffa6bc3dc31b86dc87d25d2d6855606cb8b2ac0c685",
+      "blob": "e8c86140feb21ab001da8da3c94080ddcee58997",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "borrowed-key/trade.gstudio",
+      "bytes": 2257,
+      "sha256": "7ae504813f9ab9232bebdbbad5a971382d14487d04b01779b8074d586ad0fd33",
+      "blob": "1f6c3588c3160836202b5d34c33effabaca5c91e",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "borrowed-key/trade.mid",
+      "bytes": 1286,
+      "sha256": "629b0ea6077efd263ee702900203fc3a653dea42c74c8e9dd9f0bde3e8041ca9",
+      "blob": "3b8fa01fee9fc805fdc04d12cc748996b9068cb4",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "borrowed-key/trade.wav",
+      "bytes": 1536044,
+      "sha256": "641d2202a3167795ce433f46bf1bf9f6dd508a9a1c8b7da169f18afef486ff95",
+      "blob": "9a26d8a68d3671f8372fc4d37ddeb22944d89260",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "borrowed-key/ui-check.json",
+      "bytes": 22,
+      "sha256": "3ab601e8bc1ae5eb9014d256fc14a6b701aabf63cc943bbc9b7059418b08efd6",
+      "blob": "1303429121f1c9bc20b4d33b6c272e53222e824e",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "borrowed-key/verify_midi.py",
+      "bytes": 1843,
+      "sha256": "fb7e3b2622cb3aa02e1d7a93eefa550e95a9f78b2892534a5788c8a9515feea5",
+      "blob": "1e4916fddfa15b19e59256bf1cfe85fda33c44a9",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "garden-waltz/README.md",
+      "bytes": 1304,
+      "sha256": "a24fa177ce9281f5a89dbae50e545d37fd0e391d453699e93554a611615f66ac",
+      "blob": "f893f9b610e7554c809646d9c50b3a35880f2a18",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "garden-waltz/build.py",
+      "bytes": 573,
+      "sha256": "3e824f039c495f56eaea55b7cec4db937a4542a9861a15485645d32be3595e42",
+      "blob": "e6aaa171d14ebed25deb8407f8aeb4ab40f0b454",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "garden-waltz/check.json",
+      "bytes": 215,
+      "sha256": "f45dbd76775ee3864b4e120a6b72f1b8a6c9f720fec583c7f5bd974653aa1ac3",
+      "blob": "5686f95ae2399585d04df3be96743756874cdb80",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "garden-waltz/garden-waltz.gstudio",
+      "bytes": 1953,
+      "sha256": "04a4af71d150f335c25f9612b9c387c429cac3c064e962a9216143945d9d4b18",
+      "blob": "831107fb19e809d5558a6c2e556e0dfe4416e742",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "garden-waltz/garden-waltz.mid",
+      "bytes": 980,
+      "sha256": "80f4adf3ad46ec39ffdaef966a17709592644ef5ceed28438d5ff9109ac889a8",
+      "blob": "400ec1f52431a2e056a4b29e8c2c20304966c96b",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "garden-waltz/garden-waltz.wav",
+      "bytes": 1152044,
+      "sha256": "bd1430b561469fc19033072d95cad628977cb1fae5675170960f021af259b5f9",
+      "blob": "1f2921a69420cbb5cd75bb56a9599b21eceb9a0c",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "garden-waltz/garden.png",
+      "bytes": 47627,
+      "sha256": "3b88aa7277435d1471df8be111a816a588eb69c4151736918b3f0aee5813dac4",
+      "blob": "20d6c73699f16df2b06421a9c56bd8997f582f47",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "garden-waltz/listen.html",
+      "bytes": 4036321,
+      "sha256": "aeb066c58238bba907936204377fcb2b33317367d8428e4a8da19a9623e99f64",
+      "blob": "4b6a32bebec84df667c83b91ca1a4c7790a1cccc",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "garden-waltz/mock.js",
+      "bytes": 1558,
+      "sha256": "ae41a842d181b3b4a2515388175399f71546200c7a64e79726770d12a5316fd5",
+      "blob": "cf7aefe0c4b313173209ded285c07e177ffc1174",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "garden-waltz/postcard-1.png",
+      "bytes": 29474,
+      "sha256": "2b9ef7475fe7431ddaeeec4c57c0b0395789629bc07ce0de56bdb366926d163c",
+      "blob": "1f628d23e423f58d03419b2f65fa773c556254ea",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "garden-waltz/postcard-2.png",
+      "bytes": 32300,
+      "sha256": "56c34b625588a6eaecdfb8e1430a6cf6b9b7a582d2e7a34db6259c6485077b88",
+      "blob": "22e6d252afc24e7a74ccf2b1efff711ea75f4c2f",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "garden-waltz/postcard-3.png",
+      "bytes": 33560,
+      "sha256": "fb6308799324c47c677ca64ef6e2ea67c3620e8942b950e202e27d393752ac9c",
+      "blob": "03360e20406f4001261cf6da2346f6bd75eb6aa1",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "garden-waltz/score.py",
+      "bytes": 3606,
+      "sha256": "665aab709311bdc0393baa0e9292930c776e1064ad2a52300c787f9adc7e06ec",
+      "blob": "039e4af35941b7a16aded6bdd5940c34c1cc80b3",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "garden-waltz/template.html",
+      "bytes": 5331,
+      "sha256": "8304aeb249b497b817cca3eeb9e9639747887d4d48951f99a2427f82e9daddd4",
+      "blob": "b5b3a728ef8e454565c6ecf3014315a179d4a30b",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "garden-waltz/window-1.wav",
+      "bytes": 576044,
+      "sha256": "63512c23e3a7b7988951c6fe5921a2c70ace53e7984b92b11f3bb80a445f70eb",
+      "blob": "fad36656c0d6ca90109991e51194b13334209bf4",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "garden-waltz/window-2.wav",
+      "bytes": 576044,
+      "sha256": "05133b64ee2bed7a774125fbd08099745d5a228fff810772d4f58056f2b0b277",
+      "blob": "8f7c5bd5947412705ccb589b7f070868a65ae7fa",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "garden-waltz/window-3.wav",
+      "bytes": 576044,
+      "sha256": "af2e04c0d80b544ff41e22a0764d50cb3868cbb9342ad41cf3a6ea7bea84bc91",
+      "blob": "2de5f124b0bbc8d4cd60bc6ca4761ff4554dc25d",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "gatekeeper-music/README.md",
+      "bytes": 1702,
+      "sha256": "107438bca66bf5eab2c92a497d98d69ac10d1dc62768cf3b8273d4d662e37897",
+      "blob": "79903f7356d16f7f1aaffcc70a0fcca45cde4a8b",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "gatekeeper-music/build.py",
+      "bytes": 1523,
+      "sha256": "0f6491aafd729010ae63c58b694f920f1ceaa2b1c1bb09466633c42ac7f7ec7a",
+      "blob": "409ad32b843316e9c4f7ae042a6a7a76b59a3e0a",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "gatekeeper-music/check.json",
+      "bytes": 791,
+      "sha256": "9ce1aae740561b49a999e65d550255abb294e0ab673d92ca1a4cc599c397bf0c",
+      "blob": "d254a8fb050863eba4b715ea1182be82c1fb4834",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "gatekeeper-music/dusk.gstudio",
+      "bytes": 1959,
+      "sha256": "521bfff5beeac8bc20f491e6afc71b80e976cfb7fe569448a87c3bea4ec9b81a",
+      "blob": "3ad1532ed12d1e2d9c33bbf08bb45b89e7a2c297",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "gatekeeper-music/dusk.mid",
+      "bytes": 1027,
+      "sha256": "7e19745cd6ffa1aadabab8290bbea2525a1a0c0994171be2e084a0b52763be85",
+      "blob": "38ca85df8bae5ad953965ed1077503e4744c40fc",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "gatekeeper-music/dusk.png",
+      "bytes": 19951,
+      "sha256": "8a998a059204986d604c9354167f0c023f56677ed06566fac91b833a8c6b0660",
+      "blob": "87e1fdf8051e9e01b9b73f59b721d7425b1354a3",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "gatekeeper-music/dusk.wav",
+      "bytes": 1440044,
+      "sha256": "3cd7aa448f947781ce1574c2452896fda739abffced67d8a199d7a84d028881c",
+      "blob": "a50009636efb409aae49e9f00db8d89c086fd295",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "gatekeeper-music/lantern.wav",
+      "bytes": 1440044,
+      "sha256": "32d4c7e2ee5b04f6a27867079cee976804eddb398f4af377ec314e809a788df0",
+      "blob": "c04bbe46e8d20cb67609d81106f77570aa052a54",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "gatekeeper-music/listen.html",
+      "bytes": 5821620,
+      "sha256": "f8ca7eb1a1cfab19623a44c8613b996624cb556525a35dd653544e174a39712f",
+      "blob": "95e42dbc466f4b16fc2ca4d2e0fb6de2a457261a",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "gatekeeper-music/night.gstudio",
+      "bytes": 1863,
+      "sha256": "cb7f8ebfb844a1af7fa0176a9baccca87458b411a7708d7746db14c0765c1d6c",
+      "blob": "029666c442e79d0237e06c5ca561687db77552a3",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "gatekeeper-music/night.mid",
+      "bytes": 936,
+      "sha256": "e6241a4be80c542789faf3a7cdca2a7531fecda77f196189cebb021b47d6964b",
+      "blob": "60d64470544bd147c016abe77f96ffaeefe15f30",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "gatekeeper-music/night.png",
+      "bytes": 18462,
+      "sha256": "abf069161593115cf1cba682d2e6951ee6ec49ce313197ea4e8b26fb7f73a3bd",
+      "blob": "b15940feb4608b3749eff6dc4cba6ade0bee9346",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "gatekeeper-music/night.wav",
+      "bytes": 1440044,
+      "sha256": "04a4e8d0b9888c3562549d99adfef101ec98dc53a0481fed420131da460ee78b",
+      "blob": "de56c4b39aa183dbb92b19b7a227bce4e76555a7",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "gatekeeper-music/score.py",
+      "bytes": 4776,
+      "sha256": "dff95fb7fb5b22c740efc593fbc76c1bcf63db26c46ec501f8215938f4a340be",
+      "blob": "5b360d5d832ff6a0d8b6a52f134fb7ad2bc34a0c",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "gatekeeper-music/template.html",
+      "bytes": 6005,
+      "sha256": "4b79284157e0e4b5fc2225ba93322c88197dd703c3b7402a9b8eb3a83ce726ba",
+      "blob": "bc5016bcfee06ceed2c90f8b7529af2f5e2deaf9",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "gatekeeper-music/test.js",
+      "bytes": 2473,
+      "sha256": "95f273ea78f747956ce6f1fabee5233dc356e988118d3b20c6f65c097c6a4f34",
+      "blob": "cce2e515b134d739798a5da8fd8b0d3556f9d159",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "gatekeeper-music/timing.json",
+      "bytes": 46446,
+      "sha256": "09636c3ea76f887ef848b3a9177cb67b46f56b7a6f3a5a9e3bdd25322ea3fb1c",
+      "blob": "205c3ad5ae8877f52b2c704af986306ed4dcbe87",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "gatekeeper-music/verify_midi.py",
+      "bytes": 1843,
+      "sha256": "14ddfb2b9aaacb597eb1333a1bd7a28b170062d64ddb7c88d79304f5367c262f",
+      "blob": "1ad6c90fd69f8a771ee0a4813d6c51a57e0f1679",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "museum-cues/README.md",
+      "bytes": 1532,
+      "sha256": "de7e07a94b0836f79536b236dadfd28083501fc8ae47f011e9569ab7c895b83e",
+      "blob": "7b26a486647cb94f6adc34c3c96508d02ea49d8f",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "museum-cues/bell.wav",
+      "bytes": 480044,
+      "sha256": "95b535705fa696347797296c9f5d0ffec480e9808575c2b89de51f9b880a40fa",
+      "blob": "0f25d7b8ffbbc5648f08063f821c1bf5e4802335",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "museum-cues/borrow.wav",
+      "bytes": 480044,
+      "sha256": "7431c8ac41cb8e67a0d343bf530c3225d91df35b576d4736657eaa83f8befa47",
+      "blob": "77d24488e5b56642ec686ac70b26d896baaabb70",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "museum-cues/build.py",
+      "bytes": 3965,
+      "sha256": "d090c139a27c9aba22f5f693f84f4b0d026ca4fb9d7f614b204570f467b4bf55",
+      "blob": "5d1755de9e962c1dad4e2ff4a82f09ef4a67e4ae",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "museum-cues/cues.json",
+      "bytes": 2722,
+      "sha256": "f672d078abcfa50a8d49ee0b2e39c9a71f01b30a74212c0696dd0cda83a70120",
+      "blob": "2586055e776644888916bb52c8ffae5948c7c309",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "museum-cues/cup.wav",
+      "bytes": 480044,
+      "sha256": "763861094e15191cc8b031ba2f6db7c5dedb16f4bb4182f587498fdfcacb2a0f",
+      "blob": "916cec564bdc19d040393e8b4ebad5774e45e97c",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "museum-cues/foyer.wav",
+      "bytes": 480044,
+      "sha256": "b309a6751b9396c8b979d1f0a6f7a5b0c01936c995703c7958f41b582079dc77",
+      "blob": "421a096b810e1d99836be04db93921c3b1199c27",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "museum-cues/index.html",
+      "bytes": 8965499,
+      "sha256": "8d2cc95a91ba724e53ded8a835d65819d0689c7ce1ac0424077f5d2c4d6f6f79",
+      "blob": "92a1f37cf32ec13a008b5e3befb5f611911265c6",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "museum-cues/map.wav",
+      "bytes": 480044,
+      "sha256": "c597662c73041ac1bc15fa0f5c962edf0a078c310ecff6699bb63f1870538b7f",
+      "blob": "034e618b46f516bff86ecf7cf20e8d893ad0a994",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "museum-cues/museum.gstudio",
+      "bytes": 3800,
+      "sha256": "44543a8bddaa8f45c011cdba4f9306922c1c00b5132a721e5c40b45fda407978",
+      "blob": "9f896b9d331345b2f5e8e73f2bb1abc061389e19",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "museum-cues/museum.mid",
+      "bytes": 2585,
+      "sha256": "6a966c82e2e4cd029e496057fd822497ac686088c99c370cca252f8d5ce6555b",
+      "blob": "2de98365b4eabe1d8b73c662faf80cf76127be1b",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "museum-cues/museum.wav",
+      "bytes": 3360044,
+      "sha256": "9601d19e493551d253432a08f652c6f62a5e4fd2a92081d0a15ba76c193a0110",
+      "blob": "55bc7106493c531baee12be590c50e52c99e71c6",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "museum-cues/open.wav",
+      "bytes": 480044,
+      "sha256": "c949d1f6dafc248665852503e070b4199db5625174918fd0415fd5bd7e83e827",
+      "blob": "fe114a39e9aeaac6e15ad3a0f0996328a512a058",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "museum-cues/rest.wav",
+      "bytes": 480044,
+      "sha256": "b53415ddbcc49986be9de70c6ed54d11647de38148ca3b4cb301f312fcc5b0ad",
+      "blob": "d99f9ccfbff8cb3228ac12a03f2b345e1850505d",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "museum-cues/score.py",
+      "bytes": 6766,
+      "sha256": "bab1174dd9ad6d180a9b10bf89b0d2339f5a7148683a953f64722d7522d89ae2",
+      "blob": "25e19ba3790a7a3f790e99f25612edbdde035e54",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "museum-cues/test.js",
+      "bytes": 1384,
+      "sha256": "efa6f59d250dd190523800b06321bc2fc31d86eb2c1f9fd531c8bf8e59ba3df9",
+      "blob": "e0ae86690fdda863a14f523d640d7be0773ce662",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "museum-cues/timing.json",
+      "bytes": 63098,
+      "sha256": "0da84acfab2d9a192ae60899f2e92832edf9f665cdb621d57654910e31ab1914",
+      "blob": "32372233e2813f1b209844abe405a1f253c50ea0",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "museum-cues/verify.py",
+      "bytes": 2064,
+      "sha256": "abf4c8aaa24ecdee608ab20d802019b69f6c0cf726e6c0b37f0cff642015e111",
+      "blob": "250b168cf5051ba30de815d57df3720894994d2e",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "seven-lily-pads/README.md",
+      "bytes": 1823,
+      "sha256": "f5e063def8a06f488b8931d874222848ce1cc0dfdda3c79838a04353ba37e09f",
+      "blob": "73cc3a0272548c6cd7ebf175bb7c63de276d2256",
+      "dates": [
+        "2026-12-23"
+      ]
+    },
+    {
+      "path": "seven-lily-pads/check-stems.py",
+      "bytes": 562,
+      "sha256": "a7b145535891bd1ef6bfc2fb77bf5533fac019779e2d9cc8dee8536cf3eeb3b1",
+      "blob": "92deb4553c218c0ff17d764bd8ff36e53ff91006",
+      "dates": [
+        "2026-12-23"
+      ]
+    },
+    {
+      "path": "seven-lily-pads/compose.py",
+      "bytes": 6917,
+      "sha256": "0d48e0e6dbf0d389adb359c953fbb506a3707def6ae4be06134629f873c9eb05",
+      "blob": "c3fe5d721ff57c4c3fef5aa58fbd5d0dc659caf0",
+      "dates": [
+        "2026-12-23"
+      ]
+    },
+    {
+      "path": "seven-lily-pads/cover.gpaint",
+      "bytes": 29955,
+      "sha256": "2c884aafe207819b3eab128e85c07c9e7d3b519801e37de1b8ef23d189f07f71",
+      "blob": "6a530a9d894b8522e3bb59bda7181745871a7370",
+      "dates": [
+        "2026-12-23"
+      ]
+    },
+    {
+      "path": "seven-lily-pads/cover.png",
+      "bytes": 20963,
+      "sha256": "32091bd6e67c3ecc0faaacf14f73fd50f2593913233820a176681c770daa8523",
+      "blob": "51371e6c8c4806d98673308099d98ebb175c8e59",
+      "dates": [
+        "2026-12-23"
+      ]
+    },
+    {
+      "path": "seven-lily-pads/cover.py",
+      "bytes": 5700,
+      "sha256": "d3cb16586cb964822cd290a5bbdbbfef07b8775235c06aac4a57ebc62f9343f1",
+      "blob": "9d2311b9f22b5bc57273e0ef4a5f30b9d24d594b",
+      "dates": [
+        "2026-12-23"
+      ]
+    },
+    {
+      "path": "seven-lily-pads/report.json",
+      "bytes": 2173,
+      "sha256": "313a78c5064d0bab82a7f4789e742d53e3689bc3df633a32efbf247772b2ede9",
+      "blob": "9e9dea1d02544ca0e50179f18ac4bae8433931ee",
+      "dates": [
+        "2026-12-23"
+      ]
+    },
+    {
+      "path": "seven-lily-pads/seven-lily-pads.flac",
+      "bytes": 793049,
+      "sha256": "f062775bbdd13b7d4df5b887cd73586d128f558eb813249df46184240ce3797e",
+      "blob": "1798ab2e965113662abe3833aa2e708592746d3b",
+      "dates": [
+        "2026-12-23"
+      ]
+    },
+    {
+      "path": "seven-lily-pads/seven-lily-pads.gstudio",
+      "bytes": 3441,
+      "sha256": "2e6f478db9f6c6d5d8af6762d234f3b14f8b153b3e67f99072482f9008c20697",
+      "blob": "e09c8063e395c316b38057a65dda08f291608c44",
+      "dates": [
+        "2026-12-23"
+      ]
+    },
+    {
+      "path": "seven-lily-pads/seven-lily-pads.mid",
+      "bytes": 2996,
+      "sha256": "0b9646984592511192ef9656be9ade9be5a61c4d61bf08ab6203b7c4d591fce4",
+      "blob": "20891491163c955466ee08a1ca97878f4b414538",
+      "dates": [
+        "2026-12-23"
+      ]
+    },
+    {
+      "path": "seven-lily-pads/timing.json",
+      "bytes": 74332,
+      "sha256": "c8889313dc7ebed5236b50174d94095c4228736cf37416a30d9ccd2dc241dfc2",
+      "blob": "1023c14aeaf2349358b9d22b5495e69203fa4422",
+      "dates": [
+        "2026-12-23"
+      ]
+    },
+    {
+      "path": "seven-lily-pads/voice-1.flac",
+      "bytes": 269949,
+      "sha256": "588801d4b00521aaa76b896e6c88476d4af28cfaebce4d142c6a9a95ea67f27b",
+      "blob": "d7292199e70e70631e4ac81d63522af289d9bcf2",
+      "dates": [
+        "2026-12-23"
+      ]
+    },
+    {
+      "path": "seven-lily-pads/voice-2.flac",
+      "bytes": 756142,
+      "sha256": "a8f49e1c1fff82e9fc2f8774b5fbff59f975fe911ecc9770c747229c00f00f37",
+      "blob": "6d7d541163a2b8d1c4a3fac8eb301ad476862dd1",
+      "dates": [
+        "2026-12-23"
+      ]
+    },
+    {
+      "path": "seven-lily-pads/voice-3.flac",
+      "bytes": 177132,
+      "sha256": "b06c2e31612ac07a0c5cc7263705a74812d7cf96c4ee34883dca407a5d532f70",
+      "blob": "2c9315e1426dece85c8c5b76c14a0cc7fbdf1168",
+      "dates": [
+        "2026-12-23"
+      ]
+    },
+    {
+      "path": "seven-lily-pads/voice-4.flac",
+      "bytes": 122278,
+      "sha256": "be7e256162f6016d5d062ab29aa2ff1ccc23f2df7bbb9c91b02c58772f2a31cd",
+      "blob": "4bd53e220ad8e7700f868e001d26f9eaf7a40d3d",
+      "dates": [
+        "2026-12-23"
+      ]
+    },
+    {
+      "path": "seven-lily-pads/voice-5.flac",
+      "bytes": 252735,
+      "sha256": "c56566deccc95b7000836a072680597ba061a93e1d0d9f26068e889a67b405b1",
+      "blob": "5151a86fd47684665b60c2acb13b2805bd3e0054",
+      "dates": [
+        "2026-12-23"
+      ]
+    },
+    {
+      "path": "six-stems/MANIFEST.json",
+      "bytes": 840,
+      "sha256": "2a4692ada8b07c93eb697593bad7841bf8128ebd94bd9b03164c5c3a08448af5",
+      "blob": "10008cdbca98cdec7bdcf23da612f8f423cd8cb2",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "six-stems/README.md",
+      "bytes": 1492,
+      "sha256": "c54119429cbfcb6b7c153a531a15788d311d2e7b3c7c68bf9f61cd97e4e355d2",
+      "blob": "2738d9be8347c01ade9e6164f269e2a537bab1cb",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "six-stems/build.py",
+      "bytes": 3869,
+      "sha256": "bd642686191b9b969a4165bdb9a0965319ddb350cdae49e38490c922554eb7cc",
+      "blob": "c6f0eac361a3b061e5d894125c0244b959d13a01",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "six-stems/garden.json",
+      "bytes": 9025,
+      "sha256": "7abbf8af1052c3627b0578d2d53371d56505193754bf32aa1abba30c7e4b127b",
+      "blob": "9b47e3d466be244205d0712e880eec1b7ef55313",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "six-stems/index.html",
+      "bytes": 3371211,
+      "sha256": "5a6cce6a60dba6d157ba220c761bdfe7345ff80a63f09a88660d81285fa6e2bd",
+      "blob": "c85cc22c57c594b6dccdb76536a3aa884109f68c",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "six-stems/score.py",
+      "bytes": 5015,
+      "sha256": "9ba4dff595cc443ded2219f59180e46b7df003303056a79a2aaeaeb46df391e2",
+      "blob": "8f5b89f358d4672d65c1f36f83123aca01fd7ea4",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "six-stems/stems.gstudio",
+      "bytes": 4272,
+      "sha256": "febf17849139456c96eca351d4b279ccd1d39fbc394b0103e0c7d58d686a59ed",
+      "blob": "84c2cc729568ff4101ca50c68acbd6c01abffcfd",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "six-stems/stems.mid",
+      "bytes": 2958,
+      "sha256": "bc3a375f9b5c60a8a711547d4188444a0a386298402e53b5786ac9c20bee871f",
+      "blob": "ba436d874433a3ce763e6fc272ced8b68b9d6255",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "six-stems/stems.wav",
+      "bytes": 2520044,
+      "sha256": "69a97fd4bfd45f9017003cb35ece5c5191489a3d87b8305ebfb6bff1bf29e904",
+      "blob": "b283f47681ecfadcce3d024258f99c9b58cbcf47",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "six-stems/timing.json",
+      "bytes": 64181,
+      "sha256": "1ebbae1b0475a5cf6254069fd00afc0cba29fadf7722f6369047adbab2e64cde",
+      "blob": "7f7c546b31c4596462d640935772fb89951e7efc",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "six-stems/verify.py",
+      "bytes": 2850,
+      "sha256": "ad02320c0172c8c34a963ac6fcb62a2c3c77a3b335dfa60fb5fc27d178905607",
+      "blob": "b3c7d7ccdbc3e89e932f27e1a320a242793bfd34",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "stocking-shuffle/README.md",
+      "bytes": 2726,
+      "sha256": "1e2a5557d8143bab6d975e640b4b138b8ff279034fddab0defb7e3ad3380f06f",
+      "blob": "95ad4715cd5239ae1d151358ae8f1a365162bdff",
+      "dates": [
+        "2026-12-23"
+      ]
+    },
+    {
+      "path": "stocking-shuffle/animate.py",
+      "bytes": 5316,
+      "sha256": "dfd4213e9e66e5aab05dfdc9a2b9e51d1986959a0144942ac29dac3b2223f74c",
+      "blob": "2f2171034448e963bc3d2738c40b524d236d9f70",
+      "dates": [
+        "2026-12-23"
+      ]
+    },
+    {
+      "path": "stocking-shuffle/animation.json",
+      "bytes": 1381,
+      "sha256": "ed4737fb91280e3c320843b2b5a6cbff87e645b50e113154d49ac2ee5bc9be0e",
+      "blob": "eefb133a626e1cf51cace62b672b93cf4a549898",
+      "dates": [
+        "2026-12-23"
+      ]
+    },
+    {
+      "path": "stocking-shuffle/compose.py",
+      "bytes": 5015,
+      "sha256": "caad4eca0d3fb691aff802a703a649b9ea8ad4e4a8a3e75f34914e25a37f706a",
+      "blob": "9ab4493278bab34a4fd9b824d303b1f05b24cdf8",
+      "dates": [
+        "2026-12-23"
+      ]
+    },
+    {
+      "path": "stocking-shuffle/part-1.flac",
+      "bytes": 248985,
+      "sha256": "a9758a7fc78303cf5583e7a645a75c7cb5e7e7bedbd6e001c5ad63f423eb775b",
+      "blob": "1eca490255c30db8bd9a3c656552f5f2de8c9865",
+      "dates": [
+        "2026-12-23"
+      ]
+    },
+    {
+      "path": "stocking-shuffle/part-2.flac",
+      "bytes": 580119,
+      "sha256": "775060b2ed1a4e0b81d7908f7ede7c76305484742f6216330055e6b8cccb3ad8",
+      "blob": "842522cf9e50dba1156b01d3e0eef55d0ddcad22",
+      "dates": [
+        "2026-12-23"
+      ]
+    },
+    {
+      "path": "stocking-shuffle/part-3.flac",
+      "bytes": 150988,
+      "sha256": "26217dfa2b9b9a716214b8d885fcf1c995377e9e2754a99bd50367a97c954e58",
+      "blob": "387c90f152e02311423eb33753cc1f9d185420da",
+      "dates": [
+        "2026-12-23"
+      ]
+    },
+    {
+      "path": "stocking-shuffle/part-4.flac",
+      "bytes": 146003,
+      "sha256": "5131e886ad073bac2c8c7e169002c5bc83bad65d0fac22215d1080e0759117c9",
+      "blob": "835877fdb507495756d24f84c0bda3cb0a1f4c84",
+      "dates": [
+        "2026-12-23"
+      ]
+    },
+    {
+      "path": "stocking-shuffle/pose-0.png",
+      "bytes": 6505,
+      "sha256": "6129631dbda963290654f166de2788d89bff43b1630d3b80ba497ab1e5c90f46",
+      "blob": "37ec776c858de7354f0ed28ea792a0f0199fa36d",
+      "dates": [
+        "2026-12-23"
+      ]
+    },
+    {
+      "path": "stocking-shuffle/pose-1.png",
+      "bytes": 6468,
+      "sha256": "c1908bce262b5a2f0bb57d1359ddba2711e55081a47f0eb06afcb4501b120157",
+      "blob": "80c3861c9de6f482089d8bcf6346fc0c5abfc7ab",
+      "dates": [
+        "2026-12-23"
+      ]
+    },
+    {
+      "path": "stocking-shuffle/pose-2.png",
+      "bytes": 6446,
+      "sha256": "495de760ca7b11a1720bb6456635b9e9ce1b2189b401d2d018699cfca41eefd9",
+      "blob": "d933a3794c7f9b85f43bd2cf455cc9bfe78b7aa9",
+      "dates": [
+        "2026-12-23"
+      ]
+    },
+    {
+      "path": "stocking-shuffle/pose-3.png",
+      "bytes": 6456,
+      "sha256": "22d066de84741d1a8c6236a5d6aba136f77379cb2fa311c40d4f23d1ebd24072",
+      "blob": "85ddd4e45e4c546677da9f1d1df10976c2cc23b6",
+      "dates": [
+        "2026-12-23"
+      ]
+    },
+    {
+      "path": "stocking-shuffle/pose-4.png",
+      "bytes": 6418,
+      "sha256": "667b0c946e67088d56b18ada038930845aef95b073671ee824e4fa66e1c957a1",
+      "blob": "f702dbf7c143c60a97c71e19bee5c765d45f7712",
+      "dates": [
+        "2026-12-23"
+      ]
+    },
+    {
+      "path": "stocking-shuffle/pose-5.png",
+      "bytes": 6461,
+      "sha256": "f080e20300cbd17095f7579e92771543870d159c68a8964639d1585429ae03c7",
+      "blob": "49a6017c07839f5d19bc895244f43a1d00598c02",
+      "dates": [
+        "2026-12-23"
+      ]
+    },
+    {
+      "path": "stocking-shuffle/poses.png",
+      "bytes": 20839,
+      "sha256": "ada4e5a7212eef1f1704a41a58c7033ee2e75e04fad21b17064cf996efa5f046",
+      "blob": "4b82560066b7c0997e40f2453b90be1186f10178",
+      "dates": [
+        "2026-12-23"
+      ]
+    },
+    {
+      "path": "stocking-shuffle/report.json",
+      "bytes": 396,
+      "sha256": "510c4103c281d040375e7157b85501c1ccefc60aa4b4503bf1e6e271ce1b8887",
+      "blob": "3feca1e20aeb70e12a6e9ce9dacae63875085ed2",
+      "dates": [
+        "2026-12-23"
+      ]
+    },
+    {
+      "path": "stocking-shuffle/score-timing.json",
+      "bytes": 51000,
+      "sha256": "c023a5968edc31e91d06619be1853c44bde1b2342c1c05cc95680f51c17272bd",
+      "blob": "f2e4fc1d6bdbe0d156d662ff8afaec1721abfba2",
+      "dates": [
+        "2026-12-23"
+      ]
+    },
+    {
+      "path": "stocking-shuffle/shuffle.apng",
+      "bytes": 38797,
+      "sha256": "f0fcc2e5ad5d00494ba2565dcc6e321f688775812799b6fb6d4c2387bebf33d1",
+      "blob": "dd7a8a462577d5afa01056af4bbd82229567cc63",
+      "dates": [
+        "2026-12-23"
+      ]
+    },
+    {
+      "path": "stocking-shuffle/shuffle.gpaint",
+      "bytes": 41765,
+      "sha256": "44ec6ff274019a891f4d3e3a9feb9620b516ce8c7d6012fc8045fe4c5b9fd952",
+      "blob": "5101f1b6fab3e478c5841141df223ef6bfb557d5",
+      "dates": [
+        "2026-12-23"
+      ]
+    },
+    {
+      "path": "stocking-shuffle/stems-report.json",
+      "bytes": 618,
+      "sha256": "9aeed209f638b9e4707126d7ea3315860f3b179fc608ebd5f5e0afdbfface91b",
+      "blob": "f5e1ead831f388e1da2e78ede4b7c0d2392eacd5",
+      "dates": [
+        "2026-12-23"
+      ]
+    },
+    {
+      "path": "stocking-shuffle/stems.py",
+      "bytes": 1261,
+      "sha256": "be8ffa070d19b79cbe837802e5c8a437d9bf1423c6a9015e2b35f5e2653c80bf",
+      "blob": "db3fc93c083fee731500251fa5feb4dc320b1b8c",
+      "dates": [
+        "2026-12-23"
+      ]
+    },
+    {
+      "path": "stocking-shuffle/stocking-shuffle.flac",
+      "bytes": 674365,
+      "sha256": "0d0c9b47291e5eb833f0655419ea51118d8a7319c153ed824660edf6a92fea3c",
+      "blob": "04d93d2d49535e98c321565480de90d3a27aaccc",
+      "dates": [
+        "2026-12-23"
+      ]
+    },
+    {
+      "path": "stocking-shuffle/stocking-shuffle.gstudio",
+      "bytes": 2707,
+      "sha256": "e6a5a58c92f57db6ab163661c2638a45d7103b60daaf61e21b6a157b147ef48c",
+      "blob": "9549246fdb89db903506a98020242c5692522fc5",
+      "dates": [
+        "2026-12-23"
+      ]
+    },
+    {
+      "path": "stocking-shuffle/stocking-shuffle.mid",
+      "bytes": 2277,
+      "sha256": "88511bbc7885d970a09a8c45e85f9fadca7a2616da3cf4de896249b4184e87bf",
+      "blob": "ae71884bc9622f7cc61a6fc225be26cc1529aa1e",
+      "dates": [
+        "2026-12-23"
+      ]
+    },
+    {
+      "path": "stocking-shuffle/stocking-shuffle.mp4",
+      "bytes": 588035,
+      "sha256": "d33a99cd9fc0a421f3af9f2c48ce8737bc1897bb9794d74680a13f7c59bc7365",
+      "blob": "ef23372bc3b7ce3c3218dc9b56c8d1227ba64ea0",
+      "dates": [
+        "2026-12-23"
+      ]
+    },
+    {
+      "path": "stocking-shuffle/video-report.json",
+      "bytes": 284,
+      "sha256": "e21e368751f2a3bc68ae7540ab8a2b66a52201e7ed0190fb6c5eef89c00ba95a",
+      "blob": "17631c3a4e611a9547dc41bfbf6b3ed1fd8adef7",
+      "dates": [
+        "2026-12-23"
+      ]
+    },
+    {
+      "path": "stocking-shuffle/video.py",
+      "bytes": 2085,
+      "sha256": "8e1bffc8e526cc9e89eb6be7292184d03f4ca9cd0d3912b3426973e7245a46a1",
+      "blob": "5e8d93790e5f36992321d9b82c668f8398841cc6",
+      "dates": [
+        "2026-12-23"
+      ]
+    },
+    {
+      "path": "tea-break-round/README.md",
+      "bytes": 1351,
+      "sha256": "78b12a1877212401ccfe73d4e03f7882d048b37453c4eed6af082ba5693f7b9e",
+      "blob": "44b17cc75559aa001cdb74ba6a57daef3fa0b79a",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "tea-break-round/build.py",
+      "bytes": 1038,
+      "sha256": "9f903206587370f4039db862799867534effd4d7b7ede8c208fa907d9c899af7",
+      "blob": "f0beec7c33d6e0cc3da6f40e3eb014339e200150",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "tea-break-round/check.json",
+      "bytes": 444,
+      "sha256": "52a7529f454781a5bd476bb3e96bf0d11500d84624a9e2131bd71c4dd35ca349",
+      "blob": "671fa553bafcd6820dba98032ed316a97103e281",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "tea-break-round/cup.wav",
+      "bytes": 1152044,
+      "sha256": "cc69e45c9ef28170702ec12f93af4b2ca83215b731b3173afdd2304c117fa8f7",
+      "blob": "215af5a444af524a86eff8e44085179b352c41ad",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "tea-break-round/listen.html",
+      "bytes": 4637599,
+      "sha256": "4b395ce177ad5624ad90fb09161e13592c459e2f32aa07a8a961d1875bbe440c",
+      "blob": "2605ecd16503c1cc314abed8283363455f8bd5ff",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "tea-break-round/round.wav",
+      "bytes": 1152044,
+      "sha256": "5bee7b2de2450d4576cd4b802022bdd32739be2cce5b5f57f49568ce492f6b64",
+      "blob": "f89734bb0ca777e9c9b60e4067573eba274d23e9",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "tea-break-round/score.py",
+      "bytes": 3240,
+      "sha256": "4fba473483d4c1045fb12c42118577310f4dea827991a4e5f39947c9322c09a1",
+      "blob": "53676c8ad0db794fb1161676973ffeb580205509",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "tea-break-round/stamp.wav",
+      "bytes": 1152044,
+      "sha256": "ace141b30ffb6211a7eff50edb6301aebf57a73e003570b792dad5d3cb68c50d",
+      "blob": "b8d88b2382596ee00bb7559b64aaa1d9c008f4d1",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "tea-break-round/tea-break-round.gstudio",
+      "bytes": 1457,
+      "sha256": "a8d02affded27da2c01f824e770e4db8f6dd01ac5bd88787dabe5a3669208ad8",
+      "blob": "a214f758c9750f747f2ed137647edb3d916d981d",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "tea-break-round/tea-break-round.mid",
+      "bytes": 697,
+      "sha256": "901a5856d3b1dff8b443968f1785ef8f76624be4cf15059898aef63f3c4f2681",
+      "blob": "04b4eeb9328b39ba433533fe32fff7408a034dc2",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "tea-break-round/tea.png",
+      "bytes": 15544,
+      "sha256": "1e0e5ecc6dad9c073fc3b8196b0aa385280d26be7e2fa5621d3f561a2cd5fa14",
+      "blob": "2c075e6b3cafb5a57addf3613d7fa9286c8d72a2",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "tea-break-round/template.html",
+      "bytes": 4742,
+      "sha256": "c5f0989b2e0e8eabc18ceff8771f0755d85a6eb1001128922ddf9a8bbd9c2bb4",
+      "blob": "ba42b304f3016f1768870f65ca13a9afebca05e1",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "tea-break-round/test.js",
+      "bytes": 1967,
+      "sha256": "ac2a61722dff0c045e85ebfbfa302f19ebcfc10562519bfda59156bc3aa42828",
+      "blob": "bdb2037b50b222ad848ccb2b0dce6a9f0648e028",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "tea-break-round/timing.json",
+      "bytes": 14443,
+      "sha256": "5988abb920bc301696c88ddff3811ca1e1fef6357d1e453ef54484dc1c847f78",
+      "blob": "2572be7ca54d37507855ffa4090b307363ad7a03",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "wormhole-waltz/build-desk.py",
+      "bytes": 884,
+      "sha256": "4f9eea3498d4bef949409bd13fe5b811ebb9c70ce930c87e35b2467da82fad8b",
+      "blob": "8f717208a4f1f3228594713144cc0189118e1930",
+      "dates": [
+        "2026-12-23"
+      ]
+    },
+    {
+      "path": "wormhole-waltz/check.json",
+      "bytes": 1404,
+      "sha256": "e689a095b38a4ae9268c10ce83c0568e102a584bfa4b4ef60870297449d024f3",
+      "blob": "09eeb28a8b6fda8994bc85d8fb37c1076fe673d7",
+      "dates": [
+        "2026-12-23"
+      ]
+    },
+    {
+      "path": "wormhole-waltz/compose.py",
+      "bytes": 5439,
+      "sha256": "1c4793221c00215591fe43e6fe7f9151436170dda3c974cf6613bf6ff12b9356",
+      "blob": "5e6278941fa7bed482abef57b8a144214f7d356c",
+      "dates": [
+        "2026-12-23"
+      ]
+    },
+    {
+      "path": "wormhole-waltz/desk-template.html",
+      "bytes": 5001,
+      "sha256": "e3f53650dc07e56a7b7e37b80b428d6901fd745ef95d935b786b81d2ddb88bcf",
+      "blob": "4fe96eb2400c5c1b818eba278170a3afd79da9e4",
+      "dates": [
+        "2026-12-23"
+      ]
+    },
+    {
+      "path": "wormhole-waltz/desk.js",
+      "bytes": 5133,
+      "sha256": "fcbfe91fec05218e0bac850f43b4d5ad542c60ad3b88a652d1f58d9cd6c9b12d",
+      "blob": "8468d27fa895e00eb67abd08c6413a83b73ff6d6",
+      "dates": [
+        "2026-12-23"
+      ]
+    },
+    {
+      "path": "wormhole-waltz/fixed-timing.json",
+      "bytes": 29917,
+      "sha256": "209549030e924a3e741b6ca63addbe17baa121a700ed47d66a0f7bd17b2bc020",
+      "blob": "333f821796c499703350603b0a825791fe21a3bc",
+      "dates": [
+        "2026-12-23"
+      ]
+    },
+    {
+      "path": "wormhole-waltz/fixed.flac",
+      "bytes": 283517,
+      "sha256": "5bdc7e7fd4b29efce81d9798bd4a0b8e5005b9787d1049faa7daac31729133fc",
+      "blob": "2a24778749c1eb8ae3957f88a5c675d1fc34f237",
+      "dates": [
+        "2026-12-23"
+      ]
+    },
+    {
+      "path": "wormhole-waltz/fixed.gstudio",
+      "bytes": 2187,
+      "sha256": "40d9a2f6d52352227ccec7d6ac9b308676daf627557debad65f538c1485c623d",
+      "blob": "c97e330dd68ce241a4f9bfb909efa318716c51f2",
+      "dates": [
+        "2026-12-23"
+      ]
+    },
+    {
+      "path": "wormhole-waltz/fixed.mid",
+      "bytes": 1398,
+      "sha256": "ecfd3fa70ae97e275795dbd64baccc187df64093c13b63c3ffdd999ce10babf6",
+      "blob": "6708358a09716be41c352578ba09515246b65b4b",
+      "dates": [
+        "2026-12-23"
+      ]
+    },
+    {
+      "path": "wormhole-waltz/listen.html",
+      "bytes": 865381,
+      "sha256": "02255570a2172a8d72965b46216915ba2335ec5de3b70c64890aae130633f148",
+      "blob": "793f8cf24e1f772744d0ea8afecff2e7473436d8",
+      "dates": [
+        "2026-12-23"
+      ]
+    },
+    {
+      "path": "wormhole-waltz/portal-timing.json",
+      "bytes": 29917,
+      "sha256": "209549030e924a3e741b6ca63addbe17baa121a700ed47d66a0f7bd17b2bc020",
+      "blob": "333f821796c499703350603b0a825791fe21a3bc",
+      "dates": [
+        "2026-12-23"
+      ]
+    },
+    {
+      "path": "wormhole-waltz/portal.flac",
+      "bytes": 283531,
+      "sha256": "e04a15f331440b62cea955a97367ccd3e679e705c9de3f1765e1155cb925b2c5",
+      "blob": "077f0af94715fae7eac6bfbbacd5ef5194a6c118",
+      "dates": [
+        "2026-12-23"
+      ]
+    },
+    {
+      "path": "wormhole-waltz/portal.gstudio",
+      "bytes": 2263,
+      "sha256": "d29c78321b4f92b9ea5e319198e306c1b53f9d50e38f52a2d677f13e39895462",
+      "blob": "94f46185a8edbbe15fd2412fed701a895c20cf48",
+      "dates": [
+        "2026-12-23"
+      ]
+    },
+    {
+      "path": "wormhole-waltz/portal.mid",
+      "bytes": 1473,
+      "sha256": "defa74964a13e4d018870f23c7df7a65967b15843694c0d43bf38a8daa9565a8",
+      "blob": "9828e36e56683f5021aa01bf1dc7586b510e1f03",
+      "dates": [
+        "2026-12-23"
+      ]
+    },
+    {
+      "path": "wormhole-waltz/test-desk.cjs",
+      "bytes": 4272,
+      "sha256": "05872e8dcb735a6832ea705e4c0db5304fdf8dd6192f65d0027d359f5805ffa5",
+      "blob": "97efc088be51c0ca40b6b8d8550774a531cc412d",
+      "dates": [
+        "2026-12-23"
+      ]
+    }
+  ]
+}

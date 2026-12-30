@@ -1,0 +1,33 @@
+{
+  "duration": 16,
+  "sample_rate": 24000,
+  "frames": 384000,
+  "shared_frames": 192000,
+  "same_note_events": true,
+  "same_bass": true,
+  "bass_sha256": "988f5f228b97f6a0d621025c825455291ff4f4c223d24b3359b6ff8a43c43fff",
+  "takes": {
+    "stay": {
+      "notes": 80,
+      "peak_pcm": 7351,
+      "rms_pcm": 1200.524,
+      "sha256": "034a4beb4e102977efe8664447f67a2b1e792d6ddf171802c96526fbeec2a859"
+    },
+    "trade": {
+      "notes": 80,
+      "peak_pcm": 7102,
+      "rms_pcm": 1235.03,
+      "sha256": "641d2202a3167795ce433f46bf1bf9f6dd508a9a1c8b7da169f18afef486ff95"
+    }
+  },
+  "chords": [
+    "Dm9",
+    "Gm6",
+    "Fmaj7",
+    "A7b9",
+    "Dm9",
+    "Bbmaj7",
+    "Gm \u2192 A7",
+    "Dm"
+  ]
+}

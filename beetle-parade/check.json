@@ -1,0 +1,25 @@
+{
+  "seconds": 14,
+  "frames": 336000,
+  "sample_rate": 24000,
+  "notes": 73,
+  "peak_pcm": 5473,
+  "rms_pcm": 791.211,
+  "sha256": "d7044f738e939a6c60e985047a164e5c328d418b7f59bd0d9d1dd202e96f1c79",
+  "chords": [
+    "Gmaj7",
+    "D/F#",
+    "Em7",
+    "Cmaj7",
+    "G/B",
+    "Am7",
+    "D7",
+    "G",
+    "Em",
+    "C",
+    "Am7",
+    "D7",
+    "G",
+    "G6"
+  ]
+}

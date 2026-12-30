@@ -1,0 +1,531 @@
+{
+  "title": "Six Stems / Seven Spaces",
+  "tempo": 96,
+  "meter": "3/4",
+  "seconds": 26.25,
+  "notes": 179,
+  "frames": 630000,
+  "peak": 18086,
+  "rms": 2974.05,
+  "sha256": "69a97fd4bfd45f9017003cb35ece5c5191489a3d87b8305ebfb6bff1bf29e904",
+  "generations": [
+    {
+      "bar": 1,
+      "chord": "Dm9",
+      "silent": "Root",
+      "newborn": "Dew",
+      "seeding": "Wood",
+      "voices": [
+        {
+          "name": "Root",
+          "age": null
+        },
+        {
+          "name": "Wood",
+          "age": 5
+        },
+        {
+          "name": "Reed",
+          "age": 4
+        },
+        {
+          "name": "Glass",
+          "age": 3
+        },
+        {
+          "name": "Pizzicato",
+          "age": 2
+        },
+        {
+          "name": "Petal",
+          "age": 1
+        },
+        {
+          "name": "Dew",
+          "age": 0
+        }
+      ]
+    },
+    {
+      "bar": 2,
+      "chord": "Bbmaj7",
+      "silent": "Wood",
+      "newborn": "Root",
+      "seeding": "Reed",
+      "voices": [
+        {
+          "name": "Root",
+          "age": 0
+        },
+        {
+          "name": "Wood",
+          "age": null
+        },
+        {
+          "name": "Reed",
+          "age": 5
+        },
+        {
+          "name": "Glass",
+          "age": 4
+        },
+        {
+          "name": "Pizzicato",
+          "age": 3
+        },
+        {
+          "name": "Petal",
+          "age": 2
+        },
+        {
+          "name": "Dew",
+          "age": 1
+        }
+      ]
+    },
+    {
+      "bar": 3,
+      "chord": "Gm9",
+      "silent": "Reed",
+      "newborn": "Wood",
+      "seeding": "Glass",
+      "voices": [
+        {
+          "name": "Root",
+          "age": 1
+        },
+        {
+          "name": "Wood",
+          "age": 0
+        },
+        {
+          "name": "Reed",
+          "age": null
+        },
+        {
+          "name": "Glass",
+          "age": 5
+        },
+        {
+          "name": "Pizzicato",
+          "age": 4
+        },
+        {
+          "name": "Petal",
+          "age": 3
+        },
+        {
+          "name": "Dew",
+          "age": 2
+        }
+      ]
+    },
+    {
+      "bar": 4,
+      "chord": "A7sus4",
+      "silent": "Glass",
+      "newborn": "Reed",
+      "seeding": "Pizzicato",
+      "voices": [
+        {
+          "name": "Root",
+          "age": 2
+        },
+        {
+          "name": "Wood",
+          "age": 1
+        },
+        {
+          "name": "Reed",
+          "age": 0
+        },
+        {
+          "name": "Glass",
+          "age": null
+        },
+        {
+          "name": "Pizzicato",
+          "age": 5
+        },
+        {
+          "name": "Petal",
+          "age": 4
+        },
+        {
+          "name": "Dew",
+          "age": 3
+        }
+      ]
+    },
+    {
+      "bar": 5,
+      "chord": "Dm(add9)",
+      "silent": "Pizzicato",
+      "newborn": "Glass",
+      "seeding": "Petal",
+      "voices": [
+        {
+          "name": "Root",
+          "age": 3
+        },
+        {
+          "name": "Wood",
+          "age": 2
+        },
+        {
+          "name": "Reed",
+          "age": 1
+        },
+        {
+          "name": "Glass",
+          "age": 0
+        },
+        {
+          "name": "Pizzicato",
+          "age": null
+        },
+        {
+          "name": "Petal",
+          "age": 5
+        },
+        {
+          "name": "Dew",
+          "age": 4
+        }
+      ]
+    },
+    {
+      "bar": 6,
+      "chord": "Fmaj7",
+      "silent": "Petal",
+      "newborn": "Pizzicato",
+      "seeding": "Dew",
+      "voices": [
+        {
+          "name": "Root",
+          "age": 4
+        },
+        {
+          "name": "Wood",
+          "age": 3
+        },
+        {
+          "name": "Reed",
+          "age": 2
+        },
+        {
+          "name": "Glass",
+          "age": 1
+        },
+        {
+          "name": "Pizzicato",
+          "age": 0
+        },
+        {
+          "name": "Petal",
+          "age": null
+        },
+        {
+          "name": "Dew",
+          "age": 5
+        }
+      ]
+    },
+    {
+      "bar": 7,
+      "chord": "C(add9)",
+      "silent": "Dew",
+      "newborn": "Petal",
+      "seeding": "Root",
+      "voices": [
+        {
+          "name": "Root",
+          "age": 5
+        },
+        {
+          "name": "Wood",
+          "age": 4
+        },
+        {
+          "name": "Reed",
+          "age": 3
+        },
+        {
+          "name": "Glass",
+          "age": 2
+        },
+        {
+          "name": "Pizzicato",
+          "age": 1
+        },
+        {
+          "name": "Petal",
+          "age": 0
+        },
+        {
+          "name": "Dew",
+          "age": null
+        }
+      ]
+    },
+    {
+      "bar": 8,
+      "chord": "Bbmaj7",
+      "silent": "Root",
+      "newborn": "Dew",
+      "seeding": "Wood",
+      "voices": [
+        {
+          "name": "Root",
+          "age": null
+        },
+        {
+          "name": "Wood",
+          "age": 5
+        },
+        {
+          "name": "Reed",
+          "age": 4
+        },
+        {
+          "name": "Glass",
+          "age": 3
+        },
+        {
+          "name": "Pizzicato",
+          "age": 2
+        },
+        {
+          "name": "Petal",
+          "age": 1
+        },
+        {
+          "name": "Dew",
+          "age": 0
+        }
+      ]
+    },
+    {
+      "bar": 9,
+      "chord": "Gm7",
+      "silent": "Wood",
+      "newborn": "Root",
+      "seeding": "Reed",
+      "voices": [
+        {
+          "name": "Root",
+          "age": 0
+        },
+        {
+          "name": "Wood",
+          "age": null
+        },
+        {
+          "name": "Reed",
+          "age": 5
+        },
+        {
+          "name": "Glass",
+          "age": 4
+        },
+        {
+          "name": "Pizzicato",
+          "age": 3
+        },
+        {
+          "name": "Petal",
+          "age": 2
+        },
+        {
+          "name": "Dew",
+          "age": 1
+        }
+      ]
+    },
+    {
+      "bar": 10,
+      "chord": "Dm/A",
+      "silent": "Reed",
+      "newborn": "Wood",
+      "seeding": "Glass",
+      "voices": [
+        {
+          "name": "Root",
+          "age": 1
+        },
+        {
+          "name": "Wood",
+          "age": 0
+        },
+        {
+          "name": "Reed",
+          "age": null
+        },
+        {
+          "name": "Glass",
+          "age": 5
+        },
+        {
+          "name": "Pizzicato",
+          "age": 4
+        },
+        {
+          "name": "Petal",
+          "age": 3
+        },
+        {
+          "name": "Dew",
+          "age": 2
+        }
+      ]
+    },
+    {
+      "bar": 11,
+      "chord": "Fmaj7",
+      "silent": "Glass",
+      "newborn": "Reed",
+      "seeding": "Pizzicato",
+      "voices": [
+        {
+          "name": "Root",
+          "age": 2
+        },
+        {
+          "name": "Wood",
+          "age": 1
+        },
+        {
+          "name": "Reed",
+          "age": 0
+        },
+        {
+          "name": "Glass",
+          "age": null
+        },
+        {
+          "name": "Pizzicato",
+          "age": 5
+        },
+        {
+          "name": "Petal",
+          "age": 4
+        },
+        {
+          "name": "Dew",
+          "age": 3
+        }
+      ]
+    },
+    {
+      "bar": 12,
+      "chord": "Gm9",
+      "silent": "Pizzicato",
+      "newborn": "Glass",
+      "seeding": "Petal",
+      "voices": [
+        {
+          "name": "Root",
+          "age": 3
+        },
+        {
+          "name": "Wood",
+          "age": 2
+        },
+        {
+          "name": "Reed",
+          "age": 1
+        },
+        {
+          "name": "Glass",
+          "age": 0
+        },
+        {
+          "name": "Pizzicato",
+          "age": null
+        },
+        {
+          "name": "Petal",
+          "age": 5
+        },
+        {
+          "name": "Dew",
+          "age": 4
+        }
+      ]
+    },
+    {
+      "bar": 13,
+      "chord": "A7",
+      "silent": "Petal",
+      "newborn": "Pizzicato",
+      "seeding": "Dew",
+      "voices": [
+        {
+          "name": "Root",
+          "age": 4
+        },
+        {
+          "name": "Wood",
+          "age": 3
+        },
+        {
+          "name": "Reed",
+          "age": 2
+        },
+        {
+          "name": "Glass",
+          "age": 1
+        },
+        {
+          "name": "Pizzicato",
+          "age": 0
+        },
+        {
+          "name": "Petal",
+          "age": null
+        },
+        {
+          "name": "Dew",
+          "age": 5
+        }
+      ]
+    },
+    {
+      "bar": 14,
+      "chord": "Dm",
+      "silent": "Dew",
+      "newborn": "Petal",
+      "seeding": "Root",
+      "voices": [
+        {
+          "name": "Root",
+          "age": 5
+        },
+        {
+          "name": "Wood",
+          "age": 4
+        },
+        {
+          "name": "Reed",
+          "age": 3
+        },
+        {
+          "name": "Glass",
+          "age": 2
+        },
+        {
+          "name": "Pizzicato",
+          "age": 1
+        },
+        {
+          "name": "Petal",
+          "age": 0
+        },
+        {
+          "name": "Dew",
+          "age": null
+        }
+      ]
+    }
+  ]
+}

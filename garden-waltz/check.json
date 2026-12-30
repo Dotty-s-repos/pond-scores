@@ -1,0 +1,9 @@
+{
+  "rate": 24000,
+  "frames": 288000,
+  "seconds": 12,
+  "notes": 66,
+  "peak_pcm": 7416,
+  "overlap_frames_each": 72000,
+  "native_wav_sha256": "bd1430b561469fc19033072d95cad628977cb1fae5675170960f021af259b5f9"
+}

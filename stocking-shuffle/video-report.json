@@ -1,0 +1,12 @@
+{
+  "width": 720,
+  "height": 480,
+  "fps": 24,
+  "frames": 432,
+  "duration": 18,
+  "cycles": 12,
+  "per_cel_frames": 6,
+  "all_decoded_frames_checked": 432,
+  "max_mean_rgb_delta": 2.0745225694444445,
+  "sha256": "d33a99cd9fc0a421f3af9f2c48ce8737bc1897bb9794d74680a13f7c59bc7365"
+}

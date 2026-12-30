@@ -1,0 +1,116 @@
+{
+  "bpm": 126,
+  "meter": [
+    7,
+    8
+  ],
+  "bars": 12,
+  "groups": [
+    [
+      3,
+      2,
+      2
+    ],
+    [
+      3,
+      2,
+      2
+    ],
+    [
+      3,
+      2,
+      2
+    ],
+    [
+      3,
+      2,
+      2
+    ],
+    [
+      2,
+      2,
+      3
+    ],
+    [
+      2,
+      2,
+      3
+    ],
+    [
+      2,
+      2,
+      3
+    ],
+    [
+      2,
+      2,
+      3
+    ],
+    [
+      3,
+      2,
+      2
+    ],
+    [
+      2,
+      2,
+      3
+    ],
+    [
+      3,
+      2,
+      2
+    ],
+    [
+      2,
+      2,
+      3
+    ]
+  ],
+  "duration_seconds": 20,
+  "expected_notes": {
+    "Pond croak": 36,
+    "Reed whistle": 64,
+    "Bubble bells": 36,
+    "Lily skin": 42,
+    "Marsh glow": 24
+  },
+  "mix": {
+    "frames": 480000,
+    "peak": 11671,
+    "sha256": "123f08c64539457670633e08ab9ef3b2f1ff13f80cb476029a20ecc666c0e3e3",
+    "flac_sha256": "f062775bbdd13b7d4df5b887cd73586d128f558eb813249df46184240ce3797e"
+  },
+  "stems": {
+    "Pond croak": {
+      "frames": 480000,
+      "peak": 4509,
+      "sha256": "746f235dc28ad9ccc9cd15ef6c89ff0b0a0cb406a6965289e0d761651c772a46",
+      "flac_sha256": "588801d4b00521aaa76b896e6c88476d4af28cfaebce4d142c6a9a95ea67f27b"
+    },
+    "Reed whistle": {
+      "frames": 480000,
+      "peak": 5946,
+      "sha256": "8ff996d90839d5762affa8cbf94c2696f03b2cf2c9650bbda609750154612f6b",
+      "flac_sha256": "a8f49e1c1fff82e9fc2f8774b5fbff59f975fe911ecc9770c747229c00f00f37"
+    },
+    "Bubble bells": {
+      "frames": 480000,
+      "peak": 3897,
+      "sha256": "cc91e088446706f06bc94c2e5940f18711c967f17efb99347a54f3b554caacf9",
+      "flac_sha256": "b06c2e31612ac07a0c5cc7263705a74812d7cf96c4ee34883dca407a5d532f70"
+    },
+    "Lily skin": {
+      "frames": 480000,
+      "peak": 3664,
+      "sha256": "ca0d307c7da85f2ac49f7e916f060c440e8028b3f382f4e689bdb7cd4ad39758",
+      "flac_sha256": "be7e256162f6016d5d062ab29aa2ff1ccc23f2df7bbb9c91b02c58772f2a31cd"
+    },
+    "Marsh glow": {
+      "frames": 480000,
+      "peak": 3344,
+      "sha256": "ab6ccae8696b42be5309aefabe1489ba70871a489d926c18d55c47185b76123d",
+      "flac_sha256": "c56566deccc95b7000836a072680597ba061a93e1d0d9f26068e889a67b405b1"
+    }
+  }
+}
