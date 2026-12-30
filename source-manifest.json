@@ -1,6 +1,298 @@
 {
   "family": "pond-scores",
+  "original_archive_migration": "a5f04664f062d6724aab408361d13092a247ea36",
+  "legacy_source_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2",
   "projects": [
+    {
+      "slug": "clock-with-two-feet",
+      "title": "A Clock With Two Feet",
+      "entry": "clock-with-two-feet/listen.html",
+      "readme": "clock-with-two-feet/README.md",
+      "files": 12,
+      "root_file": null
+    },
+    {
+      "slug": "floor-isnt-there",
+      "title": "A Floor That Isn\u2019t There",
+      "entry": "floor-isnt-there/listen.html",
+      "readme": "floor-isnt-there/README.md",
+      "files": 10,
+      "root_file": null
+    },
+    {
+      "slug": "note-off-the-page",
+      "title": "A Note Off the Page",
+      "entry": "note-off-the-page/listen.html",
+      "readme": "note-off-the-page/README.md",
+      "files": 12,
+      "root_file": null
+    },
+    {
+      "slug": "waltz-backwards",
+      "title": "A Waltz Walks Backwards",
+      "entry": "waltz-backwards/listen.html",
+      "readme": "waltz-backwards/README.md",
+      "files": 11,
+      "root_file": null
+    },
+    {
+      "slug": "borrowed-window",
+      "title": "Borrowed Window",
+      "entry": "borrowed-window/listen.html",
+      "readme": "borrowed-window/README.md",
+      "files": 8,
+      "root_file": null
+    },
+    {
+      "slug": "counterweight",
+      "title": "Counterweight",
+      "entry": "counterweight/listen.html",
+      "readme": "counterweight/README.md",
+      "files": 8,
+      "root_file": null
+    },
+    {
+      "slug": "crossfade-relay",
+      "title": "Crossfade Relay",
+      "entry": "crossfade-relay/listen.html",
+      "readme": "crossfade-relay/README.md",
+      "files": 12,
+      "root_file": null
+    },
+    {
+      "slug": "double-take",
+      "title": "Double Take",
+      "entry": "double-take/compare.html",
+      "readme": "double-take/README.md",
+      "files": 10,
+      "root_file": null
+    },
+    {
+      "slug": "from-the-stairs",
+      "title": "From the Stairs",
+      "entry": "from-the-stairs/read.html",
+      "readme": "from-the-stairs/README.md",
+      "files": 8,
+      "root_file": null
+    },
+    {
+      "slug": "ghost-beats",
+      "title": "Ghost Beats: same spectrum, different footsteps",
+      "entry": null,
+      "readme": "ghost-beats/README.md",
+      "files": 11,
+      "root_file": null
+    },
+    {
+      "slug": "hold-for-four",
+      "title": "Hold for Four",
+      "entry": "hold-for-four/play.html",
+      "readme": "hold-for-four/README.md",
+      "files": 16,
+      "root_file": null
+    },
+    {
+      "slug": "ink-takes-the-light",
+      "title": "Ink Takes the Light",
+      "entry": "ink-takes-the-light/listen.html",
+      "readme": "ink-takes-the-light/README.md",
+      "files": 10,
+      "root_file": null
+    },
+    {
+      "slug": "last-shift-canon",
+      "title": "Last Shift Canon",
+      "entry": null,
+      "readme": "last-shift-canon/README.md",
+      "files": 4,
+      "root_file": null
+    },
+    {
+      "slug": "letter-under-door",
+      "title": "Letter Under the Door",
+      "entry": "letter-under-door/listen.html",
+      "readme": "letter-under-door/README.md",
+      "files": 11,
+      "root_file": null
+    },
+    {
+      "slug": "light-left-on",
+      "title": "Light Left On",
+      "entry": null,
+      "readme": "light-left-on/README.md",
+      "files": 6,
+      "root_file": null
+    },
+    {
+      "slug": "night-pond",
+      "title": "Night Pond",
+      "entry": "night-pond/watch.html",
+      "readme": "night-pond/README.md",
+      "files": 13,
+      "root_file": null
+    },
+    {
+      "slug": "chord-entrances",
+      "title": "One Chord, Three Entrances",
+      "entry": "chord-entrances/listen.html",
+      "readme": "chord-entrances/README.md",
+      "files": 12,
+      "root_file": null
+    },
+    {
+      "slug": "garden-waltz",
+      "title": "One Garden, Three Windows",
+      "entry": "garden-waltz/listen.html",
+      "readme": "garden-waltz/README.md",
+      "files": 17
+    },
+    {
+      "slug": "gull-uncredited",
+      "title": "One Gull, Uncredited",
+      "entry": "gull-uncredited/listen.html",
+      "readme": "gull-uncredited/README.md",
+      "files": 8,
+      "root_file": null
+    },
+    {
+      "slug": "two-chairs",
+      "title": "One Voice, Two Chairs",
+      "entry": "two-chairs/listen.html",
+      "readme": "two-chairs/README.md",
+      "files": 10,
+      "root_file": null
+    },
+    {
+      "slug": "quiet-ui",
+      "title": "Quiet UI sound kit",
+      "entry": null,
+      "readme": "quiet-ui/README.md",
+      "files": 11,
+      "root_file": null
+    },
+    {
+      "slug": "relay-at-the-reeds",
+      "title": "Relay at the Reeds",
+      "entry": "relay-at-the-reeds/listen.html",
+      "readme": "relay-at-the-reeds/README.md",
+      "files": 13,
+      "root_file": null
+    },
+    {
+      "slug": "room-for-the-squeak",
+      "title": "Room for the Squeak",
+      "entry": null,
+      "readme": "room-for-the-squeak/README.md",
+      "files": 8,
+      "root_file": null
+    },
+    {
+      "slug": "room-tone",
+      "title": "Room Tone",
+      "entry": null,
+      "readme": null,
+      "files": 3,
+      "root_file": null
+    },
+    {
+      "slug": "same-gaps",
+      "title": "Same Gaps, Different Groove",
+      "entry": "same-gaps/cut-and-count.pdf",
+      "readme": "same-gaps/README.md",
+      "files": 14,
+      "root_file": null
+    },
+    {
+      "slug": "same-six",
+      "title": "Same Six, Different Steps",
+      "entry": "same-six/listen.html",
+      "readme": "same-six/README.md",
+      "files": 12,
+      "root_file": null
+    },
+    {
+      "slug": "midnight-bells",
+      "title": "Seven Bells After Midnight",
+      "entry": "midnight-bells/play.html",
+      "readme": "midnight-bells/README.md",
+      "files": 13,
+      "root_file": null
+    },
+    {
+      "slug": "seven-lily-pads",
+      "title": "Seven Lily Pads",
+      "entry": null,
+      "readme": "seven-lily-pads/README.md",
+      "files": 16
+    },
+    {
+      "slug": "museum-cues",
+      "title": "Seven Miniatures for a Nearly Museum",
+      "entry": "museum-cues/index.html",
+      "readme": "museum-cues/README.md",
+      "files": 18
+    },
+    {
+      "slug": "six-stems",
+      "title": "Six Stems / Seven Spaces",
+      "entry": "six-stems/index.html",
+      "readme": "six-stems/README.md",
+      "files": 11
+    },
+    {
+      "slug": "six-steps",
+      "title": "Six Steps, Two Ways",
+      "entry": "six-steps/listen.html",
+      "readme": "six-steps/README.md",
+      "files": 11,
+      "root_file": null
+    },
+    {
+      "slug": "reed-study",
+      "title": "Snow in the Reed",
+      "entry": "reed-study/listen.html",
+      "readme": "reed-study/README.md",
+      "files": 10,
+      "root_file": null
+    },
+    {
+      "slug": "stairwell-loop",
+      "title": "Stairwell Loop",
+      "entry": "stairwell-loop/listen.html",
+      "readme": "stairwell-loop/README.md",
+      "files": 12,
+      "root_file": null
+    },
+    {
+      "slug": "stocking-shuffle",
+      "title": "Stocking Shuffle",
+      "entry": null,
+      "readme": "stocking-shuffle/README.md",
+      "files": 27
+    },
+    {
+      "slug": "tea-break-round",
+      "title": "Tea Break Round",
+      "entry": "tea-break-round/listen.html",
+      "readme": "tea-break-round/README.md",
+      "files": 14
+    },
+    {
+      "slug": "awkward-countdown",
+      "title": "The Awkward Countdown",
+      "entry": null,
+      "readme": "awkward-countdown/README.md",
+      "files": 7,
+      "root_file": null
+    },
+    {
+      "slug": "absent-bass",
+      "title": "The Bass That Isn't There",
+      "entry": "absent-bass/listen.html",
+      "readme": "absent-bass/README.md",
+      "files": 12,
+      "root_file": null
+    },
     {
       "slug": "beetle-parade",
       "title": "The Beetle Parade",
@@ -16,11 +308,28 @@
       "files": 17
     },
     {
-      "slug": "garden-waltz",
-      "title": "One Garden, Three Windows",
-      "entry": "garden-waltz/listen.html",
-      "readme": "garden-waltz/README.md",
-      "files": 17
+      "slug": "bell-below",
+      "title": "The Bell Below the Bell",
+      "entry": "bell-below/listen.html",
+      "readme": "bell-below/README.md",
+      "files": 10,
+      "root_file": null
+    },
+    {
+      "slug": "count-before-tune",
+      "title": "The Count Before the Tune",
+      "entry": "count-before-tune/listen.html",
+      "readme": "count-before-tune/README.md",
+      "files": 11,
+      "root_file": null
+    },
+    {
+      "slug": "fifth-breathes",
+      "title": "The Fifth That Breathes",
+      "entry": "fifth-breathes/listen.html",
+      "readme": "fifth-breathes/README.md",
+      "files": 10,
+      "root_file": null
     },
     {
       "slug": "gatekeeper-music",
@@ -30,39 +339,84 @@
       "files": 18
     },
     {
-      "slug": "museum-cues",
-      "title": "Seven Miniatures for a Nearly Museum",
-      "entry": "museum-cues/index.html",
-      "readme": "museum-cues/README.md",
-      "files": 18
+      "slug": "hinge-parade",
+      "title": "The Hinge Parade",
+      "entry": "hinge-parade/listen.html",
+      "readme": "hinge-parade/README.md",
+      "files": 9,
+      "root_file": null
     },
     {
-      "slug": "seven-lily-pads",
-      "title": "Seven Lily Pads",
-      "entry": null,
-      "readme": "seven-lily-pads/README.md",
-      "files": 16
+      "slug": "tap-ladder",
+      "title": "The Knock Becomes a Note",
+      "entry": "tap-ladder/listen.html",
+      "readme": "tap-ladder/README.md",
+      "files": 11,
+      "root_file": null
     },
     {
-      "slug": "six-stems",
-      "title": "Six Stems / Seven Spaces",
-      "entry": "six-stems/index.html",
-      "readme": "six-stems/README.md",
-      "files": 11
+      "slug": "last-echo-boat",
+      "title": "The Last Echo Boat",
+      "entry": "last-echo-boat/listen.html",
+      "readme": "last-echo-boat/README.md",
+      "files": 9,
+      "root_file": null
     },
     {
-      "slug": "stocking-shuffle",
-      "title": "Stocking Shuffle",
-      "entry": null,
-      "readme": "stocking-shuffle/README.md",
-      "files": 27
+      "slug": "platform-two-sound",
+      "title": "The Sound Left on Platform Two",
+      "entry": "platform-two-sound/read.html",
+      "readme": "platform-two-sound/README.md",
+      "files": 8,
+      "root_file": null
     },
     {
-      "slug": "tea-break-round",
-      "title": "Tea Break Round",
-      "entry": "tea-break-round/listen.html",
-      "readme": "tea-break-round/README.md",
-      "files": 14
+      "slug": "still-reel",
+      "title": "The Still Reel",
+      "entry": "still-reel/viewer.html",
+      "readme": "still-reel/README.md",
+      "files": 14,
+      "root_file": null
+    },
+    {
+      "slug": "noon-duet",
+      "title": "The Two Sides of Noon",
+      "entry": "noon-duet/listen.html",
+      "readme": "noon-duet/README.md",
+      "files": 12,
+      "root_file": null
+    },
+    {
+      "slug": "unlatched-window",
+      "title": "The Unlatched Window",
+      "entry": "unlatched-window/listen.html",
+      "readme": "unlatched-window/README.md",
+      "files": 13,
+      "root_file": null
+    },
+    {
+      "slug": "pond-clocks",
+      "title": "Three Clocks in a Pond",
+      "entry": "pond-clocks/clock.html",
+      "readme": "pond-clocks/README.md",
+      "files": 8,
+      "root_file": null
+    },
+    {
+      "slug": "three-knocks",
+      "title": "Three Knocks, Two Rooms",
+      "entry": "three-knocks/listen.html",
+      "readme": "three-knocks/README.md",
+      "files": 10,
+      "root_file": null
+    },
+    {
+      "slug": "tin-relay",
+      "title": "Tin Relay",
+      "entry": "tin-relay/listen.html",
+      "readme": "tin-relay/README.md",
+      "files": 12,
+      "root_file": null
     },
     {
       "slug": "wormhole-waltz",
@@ -1638,6 +1992,3646 @@
       "dates": [
         "2026-12-23"
       ]
+    },
+    {
+      "path": "absent-bass/README.md",
+      "legacy_path": "absent-bass/README.md",
+      "bytes": 1993,
+      "sha256": "1f5dbd8ae5d64d88a7b08b38605253bddf3ba6cec3fe8f847cb260d2880bbcaf",
+      "blob": "8cf4c83138f05c38d5fd01e4c4b8024d6d71f488",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "absent-bass/build_desk.py",
+      "legacy_path": "absent-bass/build_desk.py",
+      "bytes": 1108,
+      "sha256": "87d29007f9d325e399b77bbfc0f51f5f3722758df7b4c775644a5e3e5cc60fb1",
+      "blob": "f26a7d84e86aa9e0254c018bc149c4ff118493db",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "absent-bass/higher.flac",
+      "legacy_path": "absent-bass/higher.flac",
+      "bytes": 23809,
+      "sha256": "7ded705d1bfed485b453965bdd9f07a569c0e3fd5196cd448ee59b43af8ab1d5",
+      "blob": "6abbf8726860366f66312cecb8b766db005b1c09",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "absent-bass/higher.gstudio",
+      "legacy_path": "absent-bass/higher.gstudio",
+      "bytes": 3155,
+      "sha256": "6953868c487e7fab67d7b903da421f7517147fdee8583f66716366095cd2b1bb",
+      "blob": "49a3a44c3f9c7ccc448c02a8b22ac4a1f65122aa",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "absent-bass/listen.html",
+      "legacy_path": "absent-bass/listen.html",
+      "bytes": 30202,
+      "sha256": "938a79809b42395647eff9c5138c1fb8fe4c1061e1e87b30128cb68263d56bd9",
+      "blob": "2400cbd8ae71b1d4592ec1ab30b0088faad0a3d5",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "absent-bass/listen.template",
+      "legacy_path": "absent-bass/listen.template",
+      "bytes": 7153,
+      "sha256": "1f04d4f77d1614a1b33f82f7d4fba23e295c76caa06c8fbab019aebf7f39c619",
+      "blob": "9659471fdbdc11b83aeab665de84a99bcbe4297f",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "absent-bass/measurements.json",
+      "legacy_path": "absent-bass/measurements.json",
+      "bytes": 688,
+      "sha256": "3ac67e3fda16265d938773209a36070dcace25addf0035acbfe766ba585bf16f",
+      "blob": "dfe8e4e37c5a921a58b07153ce31f6ea0fe2292c",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "absent-bass/missing.flac",
+      "legacy_path": "absent-bass/missing.flac",
+      "bytes": 20730,
+      "sha256": "553c4ebd6868294084b6d366be5a7c0d82caedad491e48bbe2a1c94fe8404ab0",
+      "blob": "d5ef34a100323cd991f1080b2ce13aa92e7d0a54",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "absent-bass/missing.gstudio",
+      "legacy_path": "absent-bass/missing.gstudio",
+      "bytes": 3154,
+      "sha256": "9c7931dda59bec93497ddbf3996581b494069a907f7f75ff359a8bbcd6352436",
+      "blob": "710554acb23a5cb1091cd043317beb18cafc4b95",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "absent-bass/reference.flac",
+      "legacy_path": "absent-bass/reference.flac",
+      "bytes": 19617,
+      "sha256": "e7bdc0f9a6a21eaef2f8d8a8ed2aeda0e21b047dd51cdb27bb6d42fea90622f1",
+      "blob": "7dd4808bba2eb513254aeb24f64dfb0dc85d348e",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "absent-bass/reference.gstudio",
+      "legacy_path": "absent-bass/reference.gstudio",
+      "bytes": 3033,
+      "sha256": "f6dde1f5acfaef09855f75e47cc8feb9d6dae1f16dd5485abe70da541307c0dd",
+      "blob": "2ecba7125796d8e9d2b89e8730ba71d94723c984",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "absent-bass/score.py",
+      "legacy_path": "absent-bass/score.py",
+      "bytes": 3501,
+      "sha256": "55287b53fb06e16146c9a24c1714bc36e9e194c0be71b0a65c6f3da72899bb6b",
+      "blob": "a3ccac8acebdce8b8e7daf3bddee16c78d2dbc9e",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "awkward-countdown/README.md",
+      "legacy_path": "awkward-countdown/README.md",
+      "bytes": 2297,
+      "sha256": "cbecaa9588ff95d0d2a1c9201ba50778349b108adf9f2176aa1b051de71b47a7",
+      "blob": "aa0a4eb025d92ab670710ab5ad19e0da327d60a1",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "awkward-countdown/awkward-countdown.mid",
+      "legacy_path": "awkward-countdown/awkward-countdown.mid",
+      "bytes": 804,
+      "sha256": "706231cb746b025ebb5b1d5bf4452cbdd0fb57eb8ab67e65f6f2db8cd2635712",
+      "blob": "f40c9d4fcc4dd081f05984fed029467dbad9fb93",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "awkward-countdown/awkward-countdown.mp3",
+      "legacy_path": "awkward-countdown/awkward-countdown.mp3",
+      "bytes": 63836,
+      "sha256": "1374a55b5fb057c6297c1109ff680f1d63ff194dbb7c29c7aeb9aa76dc75276b",
+      "blob": "a4a750b458892c8515b3fff63e0b3bb450dfe16a",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "awkward-countdown/performance.py",
+      "legacy_path": "awkward-countdown/performance.py",
+      "bytes": 7497,
+      "sha256": "dcb97c57047e9f744f69b2a60d2b95437ff34a0a1662b74bb86e4ed57b41360f",
+      "blob": "efbef7db6aa1ffa78dbdb429f38660f68adbc969",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "awkward-countdown/pocket-stage.en.vtt",
+      "legacy_path": "awkward-countdown/pocket-stage.en.vtt",
+      "bytes": 379,
+      "sha256": "829721e0feb46a2b79563f758ae27aebfef5609c22e02462459fa7ae9af53a83",
+      "blob": "fbf4db77b9fd8c9b923160cf47344827816c4731",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "awkward-countdown/pocket-stage.mp4",
+      "legacy_path": "awkward-countdown/pocket-stage.mp4",
+      "bytes": 119043,
+      "sha256": "44aa810d9a4476c5c5a1093e37e036e0e5f30ea84cf667d37046f1ada03d3310",
+      "blob": "dde0f573a9bb7d9cf0c6eb0f0c111fce64f39bb8",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "awkward-countdown/render.py",
+      "legacy_path": "awkward-countdown/render.py",
+      "bytes": 5919,
+      "sha256": "e9adef36d4384347924c69d3e901f0840a4d94ccffa2d7f3ec9b0e0353e2a4e6",
+      "blob": "4a080b10f58690a54e1a485d40d74474d50e7c1e",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "bell-below/README.md",
+      "legacy_path": "bell-below/README.md",
+      "bytes": 1946,
+      "sha256": "05678f68157f2f3e9bc19840c7c0ae1c81fb78862e00aededcfaa0b1c45bdce2",
+      "blob": "f9ccf7a3027691d756acf725f5d7554926570d51",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "bell-below/build_listener.py",
+      "legacy_path": "bell-below/build_listener.py",
+      "bytes": 1020,
+      "sha256": "2c915926baadd6d097c9940acaa76c882de17d0571db828f97d38d557bd8b002",
+      "blob": "5fb10ff28ac2dd3d9c3172b6b363a9c116ab098f",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "bell-below/check_listener.cjs",
+      "legacy_path": "bell-below/check_listener.cjs",
+      "bytes": 2694,
+      "sha256": "c7a1f8eb8d497d31152c758b606c1c0a4c8c9b470083c33fcfda4130df023d8c",
+      "blob": "24ffe13dbff3c9dd01bc4f4991deb944206d04e8",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "bell-below/listen.html",
+      "legacy_path": "bell-below/listen.html",
+      "bytes": 103406,
+      "sha256": "b76103a06ea57ecf814e515833e2c517b0dba497b64d7582be450873747fc090",
+      "blob": "f88bfbfc5dd2db1018e80284c60bc06d696caf71",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "bell-below/listen.template",
+      "legacy_path": "bell-below/listen.template",
+      "bytes": 6021,
+      "sha256": "767718cbca3258fc110b9eacfa5d926309c6a7e5f283e995a9200713d408898c",
+      "blob": "87ad318c767541c6dc5763b3b96975794620292f",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "bell-below/score.py",
+      "legacy_path": "bell-below/score.py",
+      "bytes": 3954,
+      "sha256": "1bea01bb95745261ece6795f1a6c16a6979080211f4e6f335f27c6a82026c6bd",
+      "blob": "31b6ffe6a0c4c0e249e952d9984210facb940b40",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "bell-below/with-bottom.gstudio",
+      "legacy_path": "bell-below/with-bottom.gstudio",
+      "bytes": 1237,
+      "sha256": "398888810604b7c4e16db5020f9c4b0a09517b87ae38a3c25230d655b96ead67",
+      "blob": "410586daf9ceaedf13bc9fa9a734d35581380918",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "bell-below/with-bottom.mp3",
+      "legacy_path": "bell-below/with-bottom.mp3",
+      "bytes": 36524,
+      "sha256": "b5bc7a9df44d1d2e12069a11ebdfc8bd62d31a0e9725205ffa59cfc91e52337f",
+      "blob": "0537ad037f667437acaf6d3c27bc5e91c2b01015",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "bell-below/without-bottom.gstudio",
+      "legacy_path": "bell-below/without-bottom.gstudio",
+      "bytes": 1242,
+      "sha256": "dc47047f8a9589efd50c4fbde7f4a53fdc2dc220c8889855e70b546146b213f9",
+      "blob": "fc74141664eced81c0e6eb3a6701b36cdb598bd6",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "bell-below/without-bottom.mp3",
+      "legacy_path": "bell-below/without-bottom.mp3",
+      "bytes": 36524,
+      "sha256": "e5f06d2c8957b59dcd87afa2ea92358d7e8cf7093ead8ef01b40fa08deba24e8",
+      "blob": "e7b7dd2151b5f237a7a91ae9f7c97b86d52d4ae2",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "borrowed-window/README.md",
+      "legacy_path": "borrowed-window/README.md",
+      "bytes": 1441,
+      "sha256": "5b662c9deffa223df05e1a693cd93e7b400003fdafa0a016f767880f91300fb5",
+      "blob": "bec40cc58542be681b2b63cca6f6a7773b28d464",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "borrowed-window/borrowed-window.gstudio",
+      "legacy_path": "borrowed-window/borrowed-window.gstudio",
+      "bytes": 2256,
+      "sha256": "47f68f184ed4229b04072426232b7f1f8575fd5627bb106ab32d8df626deb57b",
+      "blob": "cb375ee9cc6d25185edda28e84e4f52c1216e55b",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "borrowed-window/borrowed-window.mp3",
+      "legacy_path": "borrowed-window/borrowed-window.mp3",
+      "bytes": 106988,
+      "sha256": "62276ebef7fabc956525b75ebd46d0b640ffcda34ebf9262c135a791586591e1",
+      "blob": "78928e5bb6c8b1590d06b9db6ae1a0bdb0c224b4",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "borrowed-window/build_listener.py",
+      "legacy_path": "borrowed-window/build_listener.py",
+      "bytes": 1787,
+      "sha256": "bfa08638c7bc752fa59efdcdd8bef81d9bf4e90a0b1dab48024dfb88151c8e59",
+      "blob": "aacb4b3999a895ef180407c22922615ea12ad460",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "borrowed-window/check_listener.cjs",
+      "legacy_path": "borrowed-window/check_listener.cjs",
+      "bytes": 2863,
+      "sha256": "9dfb9955709d9ee303966c385a1ff6f4ce39da58444b6f4580c15dc5758b922d",
+      "blob": "d63d64e3f0aeeeffa9b98f61f47622d7bce0ee49",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "borrowed-window/listen.html",
+      "legacy_path": "borrowed-window/listen.html",
+      "bytes": 151339,
+      "sha256": "4b2a940d2e247ce42948d4fbc7db9d640684807931ef9ef7a056a0c4a4e77e2a",
+      "blob": "a7c589cba5471719016143538a977f9769115164",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "borrowed-window/listen.template",
+      "legacy_path": "borrowed-window/listen.template",
+      "bytes": 7069,
+      "sha256": "0034f52d7ae84965d8dfbcea5fa915eb850f7602c31f0cb18e37bd43226e7c16",
+      "blob": "3475899b570454ddc84f67f6825a6b1d4e4e493b",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "borrowed-window/score.py",
+      "legacy_path": "borrowed-window/score.py",
+      "bytes": 4711,
+      "sha256": "09523ad1d0adcc49d46ca60b077648aa2b011329eeb89194f1d42da9c4eb1587",
+      "blob": "b242935f1dde87077c8f470784e8b623f40bf8b5",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "chord-entrances/README.md",
+      "legacy_path": "chord-entrances/README.md",
+      "bytes": 1825,
+      "sha256": "df068137fe13c51ef2bcf8177b1173980db6b2d4653779e6f61228e18a82d576",
+      "blob": "6aed563af70f99840ad07bc259429076b3914164",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "chord-entrances/build_player.py",
+      "legacy_path": "chord-entrances/build_player.py",
+      "bytes": 786,
+      "sha256": "585a672f89296dc5327fb8a836401b742a0a91cd222096069df1cb6398cc94db",
+      "blob": "dbf74d6accb49a51b15db07f1fbf3be4027a889e",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "chord-entrances/compose.py",
+      "legacy_path": "chord-entrances/compose.py",
+      "bytes": 3071,
+      "sha256": "5c32b23027b16c29f36e95cdf47e8c7bc7b5d381004a75fd3681fc9314252ffd",
+      "blob": "7018ff8922ed3310fd4795b14121c0be63695cd5",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "chord-entrances/high-first.flac",
+      "legacy_path": "chord-entrances/high-first.flac",
+      "bytes": 26129,
+      "sha256": "c4db2c5711252077380ccd207942b567062ca649769f880619ed7b95ad38604a",
+      "blob": "25b8df447834a3efe3087a0c8ec9e0099214221c",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "chord-entrances/high-first.gstudio",
+      "legacy_path": "chord-entrances/high-first.gstudio",
+      "bytes": 10572,
+      "sha256": "7e7503c2c66b9c133e699b84b1e46f65b493c0cc904f28c92123bd2bebb306b0",
+      "blob": "d536901c18766a5ca2337298dd0edfa824b24e33",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "chord-entrances/listen.html",
+      "legacy_path": "chord-entrances/listen.html",
+      "bytes": 112119,
+      "sha256": "eb461c8ba94403cfa9eedcb2bfa660e39aef570965bb3c22fc36966e89781cc4",
+      "blob": "cce212277931b29f4d05df55e605ee7fd381d39a",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "chord-entrances/low-first.flac",
+      "legacy_path": "chord-entrances/low-first.flac",
+      "bytes": 25734,
+      "sha256": "13e4a09cda41b3ad0aa6d63d7cd431528bf899eb9a2740b58b506fe44dcd1d35",
+      "blob": "8c155a6ff845d324e5dd40dba4f270f89edf3480",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "chord-entrances/low-first.gstudio",
+      "legacy_path": "chord-entrances/low-first.gstudio",
+      "bytes": 10523,
+      "sha256": "e2d5dd0f3ace91ee043530d8a2c497489f91694551060e00d3dcaa4836933f1d",
+      "blob": "56d03dd6fabb6997b8baf1ecdfffa6449245df0b",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "chord-entrances/measurements.json",
+      "legacy_path": "chord-entrances/measurements.json",
+      "bytes": 709,
+      "sha256": "e4df5f6f1554940dc01d8428dca7392004bfd4265b1e037e78e4b86ba4ea292d",
+      "blob": "53f081d5886e273df2a409b82cd5fc95ec4d959c",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "chord-entrances/player.template.html",
+      "legacy_path": "chord-entrances/player.template.html",
+      "bytes": 6930,
+      "sha256": "da83ffee6bc091e2967a05412a056ad707db008e23d074c49e9b535a6fa6ac2b",
+      "blob": "690d7190b79ef1c421ba3c95d140ab5afeeeb0db",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "chord-entrances/together.flac",
+      "legacy_path": "chord-entrances/together.flac",
+      "bytes": 27026,
+      "sha256": "452d2d2daa21d182d01bb172dee92bb5193d0010659e055f8aef1df2d28482bc",
+      "blob": "283abe6dc2f57da20d63599069a696eefb8997d1",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "chord-entrances/together.gstudio",
+      "legacy_path": "chord-entrances/together.gstudio",
+      "bytes": 10358,
+      "sha256": "e526da19c9a9b0276eda1eb8b51ded2241260793c6d5c26ce5c30f036997291c",
+      "blob": "8f5b546169bd96104ad1bad702975b816839e461",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "clock-with-two-feet/README.md",
+      "legacy_path": "clock-with-two-feet/README.md",
+      "bytes": 1806,
+      "sha256": "e9197f669d20bdf8f8ff64933107fee04b453449876e4400943bf08d7213be85",
+      "blob": "0b1976c75855d0701910fbe168a4d1045e5bee05",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "clock-with-two-feet/bell.flac",
+      "legacy_path": "clock-with-two-feet/bell.flac",
+      "bytes": 40331,
+      "sha256": "438f97cd02a648a95803d96d90305036a70ccbc6a311f4a41a9a64a2376fbc23",
+      "blob": "7222b68ecefd8bc6cda34c84314699b62fc721be",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "clock-with-two-feet/bell.gstudio",
+      "legacy_path": "clock-with-two-feet/bell.gstudio",
+      "bytes": 19099,
+      "sha256": "68c2fde51c51e5c08b5ed149c8f80d34f1d82872b8d46cfa8a5b22b9b2c9d195",
+      "blob": "6b6a9592f32f7c849f2022e825bca7909ef01335",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "clock-with-two-feet/build-listen.py",
+      "legacy_path": "clock-with-two-feet/build-listen.py",
+      "bytes": 730,
+      "sha256": "4e4d1c08c6b91d841414b89773ee85fe23ef2af76aa4321408a9c199e37c7c9b",
+      "blob": "5298e95408ec336ae48d81be2d02337c2f287709",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "clock-with-two-feet/listen.html",
+      "legacy_path": "clock-with-two-feet/listen.html",
+      "bytes": 172802,
+      "sha256": "0721e82738bd11bc2040b8dfcc15e185de08e34635bad27ce3c226e61e78b8e6",
+      "blob": "1ab5b376196b1f44fd7e97415bc4b796f61dc2cc",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "clock-with-two-feet/listen.template",
+      "legacy_path": "clock-with-two-feet/listen.template",
+      "bytes": 6273,
+      "sha256": "5046445aee5256d9794735fef51949055511ff6e22a926401dffac8a16ada63e",
+      "blob": "0049704175043b17b0cf3be55bfd552012f67a5b",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "clock-with-two-feet/measurement.json",
+      "legacy_path": "clock-with-two-feet/measurement.json",
+      "bytes": 850,
+      "sha256": "c5241073b74301a7b9b1b34b28ca5ea037bca8c0a2d11d56144135f540ac1184",
+      "blob": "4923b807e8756eebc39bc0e10802975cbbe3e210",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "clock-with-two-feet/score.py",
+      "legacy_path": "clock-with-two-feet/score.py",
+      "bytes": 3742,
+      "sha256": "b2540a2e0900fa636f7acca76a90e0f239d75caa8aae443ba85ec0f3ac508711",
+      "blob": "45444c8bba4d97fc02cfac1522101863ed8df218",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "clock-with-two-feet/three.flac",
+      "legacy_path": "clock-with-two-feet/three.flac",
+      "bytes": 42654,
+      "sha256": "7a2ee705d8c60708a3f8b7fca77a654f8be11a486ca17c14e4046e5bde76eda9",
+      "blob": "dee5b5131889e1666b8f7ee99f244b61fd4c4cce",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "clock-with-two-feet/three.gstudio",
+      "legacy_path": "clock-with-two-feet/three.gstudio",
+      "bytes": 26442,
+      "sha256": "3c5e197bd0e03bc0c0bd78a4dae1633e8e7e13a67a98ac071b4c9200ddd3b085",
+      "blob": "64c54d71077b10b796a8b88aca7fdef71454df14",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "clock-with-two-feet/two.flac",
+      "legacy_path": "clock-with-two-feet/two.flac",
+      "bytes": 41897,
+      "sha256": "5ccd5c2b2d7a7f7f9d6ae724046388da96877c765ee837805f12c8cbf3fff7ec",
+      "blob": "0e859cee11ac1a151f917830456e8746d0c94932",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "clock-with-two-feet/two.gstudio",
+      "legacy_path": "clock-with-two-feet/two.gstudio",
+      "bytes": 25237,
+      "sha256": "6ea46ab498e3bb5e1c71cb72e3e26a7aea6b1aeb192d7e4732304b6a892b5597",
+      "blob": "fd22328f3cfbbfd18cf15ace625745661d7db6b9",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "count-before-tune/README.md",
+      "legacy_path": "count-before-tune/README.md",
+      "bytes": 1238,
+      "sha256": "42ca4c937722fe11e5414f3c9a86f87d81dd9815d2269fca7b57f7dfc1cbac85",
+      "blob": "58e9540e93948d9f13970443b82b3a90feb0c836",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "count-before-tune/build_listen.py",
+      "legacy_path": "count-before-tune/build_listen.py",
+      "bytes": 993,
+      "sha256": "6d214fecd4afd729c39d3a664ed5ce19dc0b010f07cd02470132a888e70a4ce6",
+      "blob": "d3085e23c0afbd5363adf77bdd0cef392a9357ae",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "count-before-tune/check_listen.cjs",
+      "legacy_path": "count-before-tune/check_listen.cjs",
+      "bytes": 2387,
+      "sha256": "01ad6b6038c3673f78ec52552439fa47d9f4511b593bd53c44cb6a7ab1973cb8",
+      "blob": "f5176e16ea5482d0cfda49546c99c8b2a91bf4e1",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "count-before-tune/listen.html",
+      "legacy_path": "count-before-tune/listen.html",
+      "bytes": 249431,
+      "sha256": "bc133e315477ce3dc967a1d596bb17c080bd778c05348ca31bd563c8065c5ae0",
+      "blob": "803d832017bad3d9916af40f00e86fd75c37c882",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "count-before-tune/listen.template",
+      "legacy_path": "count-before-tune/listen.template",
+      "bytes": 5674,
+      "sha256": "b9522119b14ebe5d08146944087ec6e2a0a3159bee05359c2f240241f0822669",
+      "blob": "cefec85d5c46ec17285dc3a467c9d36dbb74ded7",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "count-before-tune/score.py",
+      "legacy_path": "count-before-tune/score.py",
+      "bytes": 4223,
+      "sha256": "8594e1c192f34d9e8efa37a7dcc9f4ee09decdafab51a8f2872cdbbefcf17ca6",
+      "blob": "27b18535435a82d72ac8ad2945d0ad13a2abf701",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "count-before-tune/three-groups.flac",
+      "legacy_path": "count-before-tune/three-groups.flac",
+      "bytes": 92563,
+      "sha256": "87a56c78d3172c0c4e44d2bbbc682c99db094b0497fbf67a8dff59b1a2ef1276",
+      "blob": "ab6d5b0c7bd180aa70472a070822192f0179636c",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "count-before-tune/three-groups.gstudio",
+      "legacy_path": "count-before-tune/three-groups.gstudio",
+      "bytes": 1450,
+      "sha256": "306012579f4a87b30a65845b5976aaecc241017b623d8f9fb8ad65ea81a4e238",
+      "blob": "f9f90bbb25b18472f363abd88115d825efb80c2b",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "count-before-tune/timing.json",
+      "legacy_path": "count-before-tune/timing.json",
+      "bytes": 563,
+      "sha256": "c6141de14fdd793dd410c7923850e9511f0c8b15f1ff772ee88b3a043c15b06f",
+      "blob": "c6f636329e8371ac06df64facbd0b2efbd8ed080",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "count-before-tune/two-groups.flac",
+      "legacy_path": "count-before-tune/two-groups.flac",
+      "bytes": 89930,
+      "sha256": "29e979876b206e888a668e9a108b459dff7c4c80bf24a801f94d0aeeb11eef23",
+      "blob": "607d33e22bf13e1a2a20d7b3a47f8c8ffd0830c9",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "count-before-tune/two-groups.gstudio",
+      "legacy_path": "count-before-tune/two-groups.gstudio",
+      "bytes": 1431,
+      "sha256": "33fdd7613346a17ed61d70052fc69b1d6df1e17aa37f3a2d6871b166d7f871f9",
+      "blob": "48a8c93cdb59e1bf091443f50aa2cfbd325a3a2e",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "counterweight/README.md",
+      "legacy_path": "counterweight/README.md",
+      "bytes": 1558,
+      "sha256": "cfb88d9e61c1c77645e9e8167cc86fc9cfd5151135fc7d4599a920e781ef62b4",
+      "blob": "f72bb474145d640b914ce6ee1d68f7929ce7abc8",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "counterweight/build_listener.py",
+      "legacy_path": "counterweight/build_listener.py",
+      "bytes": 2522,
+      "sha256": "967e8d245836c4371f7accb038f427bfd2da5898db0691d2ac1adda6df709cf1",
+      "blob": "8f2d01c2b3f05d85a19efc1149f3a58b19652415",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "counterweight/check_listener.cjs",
+      "legacy_path": "counterweight/check_listener.cjs",
+      "bytes": 3185,
+      "sha256": "ca5bdef3a4cb744e10363157ac8256faf1c59c18bbb6a3c0f039ca4549baca4b",
+      "blob": "f2533ec8c736294ee82c96eb1b0c42612c487494",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "counterweight/counterweight.gstudio",
+      "legacy_path": "counterweight/counterweight.gstudio",
+      "bytes": 2187,
+      "sha256": "9b8a7de21c52c3f6f41fdf5cfffedafcbfc11e9a6e6e2c2b5977d1e45475d971",
+      "blob": "cfcd5bbd53cf937f1a9031c3f7c3ab8504d5acfb",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "counterweight/counterweight.mp3",
+      "legacy_path": "counterweight/counterweight.mp3",
+      "bytes": 122348,
+      "sha256": "16db250da5261f37da6e3e2a86885d79181b0761ba45f8766f7f91da81e0db92",
+      "blob": "a28b0606bcbd344a66a1fdd3eac1050c497407a5",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "counterweight/listen.html",
+      "legacy_path": "counterweight/listen.html",
+      "bytes": 173085,
+      "sha256": "da235368b8524e509ae50882ee8b5f6ce57d51e41a8d46b459d08d97d60d033d",
+      "blob": "327b392b5feb19c1ac75e15a3f6832e252a9edc4",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "counterweight/listen.template",
+      "legacy_path": "counterweight/listen.template",
+      "bytes": 4935,
+      "sha256": "4639e5febaf15ef57fae1888dd2fa4928c45707c747c9a573ee5b9de32f6adb3",
+      "blob": "da7b41faa3ea4bb35e1c74a93c8b56f0189fbd30",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "counterweight/score.py",
+      "legacy_path": "counterweight/score.py",
+      "bytes": 5036,
+      "sha256": "b9e4ee442bd16f842af7746124c387707bd70cf4c5b72e23175af0eda1e9b2d8",
+      "blob": "149c6d675edeb79ea10f480b8df388869a90d4d2",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "crossfade-relay/README.md",
+      "legacy_path": "crossfade-relay/README.md",
+      "bytes": 2297,
+      "sha256": "bf72f7988c602a52abb28c8c327f11d228dc6b7c885aee63430dfd78d357a8ff",
+      "blob": "fffd6b3b0df003cb97459bbd54be7372ed7542f9",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "crossfade-relay/build_listener.py",
+      "legacy_path": "crossfade-relay/build_listener.py",
+      "bytes": 1216,
+      "sha256": "0e5a9d68492ed2fcd603356d74717528206fe7385c86e406490e74c6c07bf88e",
+      "blob": "72a9f2032f308bafb329f406decf4f01281b531a",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "crossfade-relay/check_listener.cjs",
+      "legacy_path": "crossfade-relay/check_listener.cjs",
+      "bytes": 3145,
+      "sha256": "bfd542abf16fead5f115d6db8dc95a065d206bb6e8aacd564af953eb65c25faa",
+      "blob": "0432276e470b6eceabea8fedaa718ba85d3fdfce",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "crossfade-relay/check_phase.cjs",
+      "legacy_path": "crossfade-relay/check_phase.cjs",
+      "bytes": 1771,
+      "sha256": "2a55f3542c273337fad239e05ed8dde6a4283ef65c0baeae9f2ba3138129dd36",
+      "blob": "29bc304aa6e83cb4651edbcd29d612c2e4ef8742",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "crossfade-relay/demo.py",
+      "legacy_path": "crossfade-relay/demo.py",
+      "bytes": 5527,
+      "sha256": "38188bcc1dffa554daa21f0d178e8827737898022d61dc67ed59d6216ec9d0f1",
+      "blob": "1ad7828b60ffc63c4f5297ffd5013586f204c1c3",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "crossfade-relay/equal-power.mp3",
+      "legacy_path": "crossfade-relay/equal-power.mp3",
+      "bytes": 26444,
+      "sha256": "4edda224d4507b12f17f1a0737eccc9e1ad4522d095c1beba14260a7d5f9c581",
+      "blob": "f5a474fe9422567684fe7c59f69557d91e68cfd8",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "crossfade-relay/forks.gstudio",
+      "legacy_path": "crossfade-relay/forks.gstudio",
+      "bytes": 862,
+      "sha256": "08614005430293baf4bd75cedc8ee665f1c287e3f11d4f6004bcaa3a580bf833",
+      "blob": "4919bcef8a38d202d69489ed3f93bd4d199f4f64",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "crossfade-relay/linear.mp3",
+      "legacy_path": "crossfade-relay/linear.mp3",
+      "bytes": 26444,
+      "sha256": "70732f93b8aa5ef989fb56dcb04727d2472cdee35c23dbcf41bcfb5297863a63",
+      "blob": "37d23e45d66d7abae9bc3e53ed88d944049b7815",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "crossfade-relay/listen.html",
+      "legacy_path": "crossfade-relay/listen.html",
+      "bytes": 77911,
+      "sha256": "131bc114b4f685fc50d50a956aa45ab85618a66247c2a5b4aa6bc70fa8e6c1d7",
+      "blob": "45f844d38a7108b4f90cc521ec474d451f5e9783",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "crossfade-relay/listener.template",
+      "legacy_path": "crossfade-relay/listener.template",
+      "bytes": 7344,
+      "sha256": "fe7beb3278d3287b0c6367db193a9359f3818d2c14664e18db5958388e4f39d9",
+      "blob": "1f31fb81767136fffd98576c0662e9cb34f5918e",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "crossfade-relay/phase.html",
+      "legacy_path": "crossfade-relay/phase.html",
+      "bytes": 5757,
+      "sha256": "04058ac48d8faa2f98aaa9298fd7ca45a9d2479e3a20fc803ec5fe6cdc61bdac",
+      "blob": "3997029255b751171de732ef63a9be667fc51818",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "crossfade-relay/report.json",
+      "legacy_path": "crossfade-relay/report.json",
+      "bytes": 1135,
+      "sha256": "7ad0c40900627fbcd607c55f98d05bac9c8d0b454ee350e46598da191b1ec563",
+      "blob": "8ddc22fc8489a18a3219fb318f4b692afc00da92",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "double-take/README.md",
+      "legacy_path": "double-take/README.md",
+      "bytes": 2573,
+      "sha256": "de24851cdd4ca740df0d135bea60d47965db6dbc9cf710a2449d2a2ff6655cbc",
+      "blob": "49b12c38f6d4065b2c49963941ade8044566649d",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "double-take/compare.html",
+      "legacy_path": "double-take/compare.html",
+      "bytes": 58593,
+      "sha256": "24be35e2c5fd38cd5dc5a7137b8a41e14cc8f01f688f7ba384bb1d35df8b9d24",
+      "blob": "0aae175518610078f4115e12e632a14e82d905aa",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "double-take/compare.html.in",
+      "legacy_path": "double-take/compare.html.in",
+      "bytes": 2798,
+      "sha256": "1d56e4143ac39fd207276f6bd19bf3a3f82b2e87ca6562f345a360a61ce64217",
+      "blob": "1d1457d581cc370a8c3609d34c8749bf30a68dfa",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "double-take/compare.py",
+      "legacy_path": "double-take/compare.py",
+      "bytes": 3308,
+      "sha256": "90356a10cc2d01094fd6842ff106b134089f714b7da261f89599fb13e51645a6",
+      "blob": "b64c78002be8b49d9146f3602a7dd0277a6c05e6",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "double-take/make_taps.py",
+      "legacy_path": "double-take/make_taps.py",
+      "bytes": 3786,
+      "sha256": "ffc7076f8b992f5571f06ec21a0c8dab7864529a8514393968cc19ea97dab7df",
+      "blob": "923314fbd362c2902dc9cd18d9e33f022ea5d7de",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "double-take/search.py",
+      "legacy_path": "double-take/search.py",
+      "bytes": 2498,
+      "sha256": "ef486c1bdbf633a3ab9e14e445b40004c42d63c261f500a1646eb31dd84e67d7",
+      "blob": "b3d965bff8ca829533a4ac55e33c07f985a56576",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "double-take/test_compare.py",
+      "legacy_path": "double-take/test_compare.py",
+      "bytes": 1832,
+      "sha256": "fd34db6de5713f0155c04829edc4097fdb46d7d86dfd984f26542b1d4fd2fb4d",
+      "blob": "a08115927b84b534bed73f1c7c3434c1e2a214ff",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "double-take/test_search.py",
+      "legacy_path": "double-take/test_search.py",
+      "bytes": 1247,
+      "sha256": "77368df4eaa7594852cd6a1669ce303ae5e1a3e6c9420837532e632f9b24cdd0",
+      "blob": "d62907a828a2b093bd49d8ebf27fe6936aa11171",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "double-take/three-first.flac",
+      "legacy_path": "double-take/three-first.flac",
+      "bytes": 15211,
+      "sha256": "9f9c82e9cd49a9e596579d323f76f71726b613a136073c6398c35c3f53097e45",
+      "blob": "baf19f98318eb479938569d110a4f8c1694eb930",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "double-take/two-first.flac",
+      "legacy_path": "double-take/two-first.flac",
+      "bytes": 14903,
+      "sha256": "06882777c720e8cd17b79b5324aab76c9156581abf06e75c6c21a42b28617008",
+      "blob": "aa190e68bea770854a43cb41bc63f022fb66ee43",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "fifth-breathes/README.md",
+      "legacy_path": "fifth-breathes/README.md",
+      "bytes": 1461,
+      "sha256": "61dbffcd52fd71958396e3a07857dca9ab3546ed1893b47043ed69c9f3089cb0",
+      "blob": "1b876ff12a0293d72baab510b8085526de4e44e3",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "fifth-breathes/aligned.flac",
+      "legacy_path": "fifth-breathes/aligned.flac",
+      "bytes": 30557,
+      "sha256": "093f2de4e31358ca666f611e50512549e5a71f3cb7635347bd1eb64628d7b804",
+      "blob": "c0fa701d71b8988e1abf3797003a59d96b649ef9",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "fifth-breathes/aligned.gstudio",
+      "legacy_path": "fifth-breathes/aligned.gstudio",
+      "bytes": 929,
+      "sha256": "fa104f9b816bfe1e3430893f7b3d06ccba6bab4eb9a23350c10873ded86eef53",
+      "blob": "67833ee263efafded5a73882d0b9a837a80e43b8",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "fifth-breathes/build_listen.py",
+      "legacy_path": "fifth-breathes/build_listen.py",
+      "bytes": 1922,
+      "sha256": "108ee0b27aae9f700a6626ccecc23f37c57d946838fa5ddbc158523f9be9115e",
+      "blob": "6c94d6a5393c6446489e21dfcb08c32d7c2adefa",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "fifth-breathes/build_study.py",
+      "legacy_path": "fifth-breathes/build_study.py",
+      "bytes": 3905,
+      "sha256": "368f990e0c3c7ef3a426c7a66ccce7c460c4e3484c932cff69e17a0f8f28fbd0",
+      "blob": "c3106296c8fc19161fb3ee2058d0812a45596d7d",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "fifth-breathes/listen.html",
+      "legacy_path": "fifth-breathes/listen.html",
+      "bytes": 148969,
+      "sha256": "5509c1eb05c56a86fd7b693d0550ae2fb63967a08301a495af717c7334922410",
+      "blob": "347c760e7c8fcd6a832373dd2583aec1c723214e",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "fifth-breathes/listen.template",
+      "legacy_path": "fifth-breathes/listen.template",
+      "bytes": 7070,
+      "sha256": "e6fb00fe7220fbb302287935260d2256e3a13051c552a3c967e1c092aff3cf2f",
+      "blob": "1a90e6b6b8c73448cb90c430d747185498061363",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "fifth-breathes/study.json",
+      "legacy_path": "fifth-breathes/study.json",
+      "bytes": 835,
+      "sha256": "05f986310434d67327c5d2ac72f231a41229cbc4deb172c2b587a01e11f77c32",
+      "blob": "8c12660189f5a5f2557dcba8c24452bac5ab5226",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "fifth-breathes/tempered.flac",
+      "legacy_path": "fifth-breathes/tempered.flac",
+      "bytes": 29620,
+      "sha256": "88a68b1fd182d430a1fed3a09fce1ab0f05afe6a3b85c7dc7390167c2c7a5f9d",
+      "blob": "582cb8de4d37bcd888616fd0248fd4fd94fb758f",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "fifth-breathes/tempered.gstudio",
+      "legacy_path": "fifth-breathes/tempered.gstudio",
+      "bytes": 958,
+      "sha256": "171612107825d59875bc33ab5102a832ec9a3310e2c99fc382e25bbf5ff7c311",
+      "blob": "326866ff7bb7f0df29ec96a443ddd2da08d884c5",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "floor-isnt-there/README.md",
+      "legacy_path": "floor-isnt-there/README.md",
+      "bytes": 1397,
+      "sha256": "6f552696dfa869bc5e6ac7ba3b00b195fcd468bf2b1ef445c25546d3c472e7c3",
+      "blob": "f959a10a945f2645e6dc6d66c454c7aab840613f",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "floor-isnt-there/build_listen.py",
+      "legacy_path": "floor-isnt-there/build_listen.py",
+      "bytes": 2004,
+      "sha256": "d93160ee25d94d88114b22f85868390d5a301c98ab703eebce848d0359411f22",
+      "blob": "8adf0e72b0acb8606c3bb3a12ffcfa27cf1325f1",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "floor-isnt-there/listen.html",
+      "legacy_path": "floor-isnt-there/listen.html",
+      "bytes": 95232,
+      "sha256": "c1262b1b658f2b390aa3b7aeb3d98684de79805b4ff9d4fb6a36ca82d08254ca",
+      "blob": "9a33760deb3415a7056803433f6222fb5ee4e0cc",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "floor-isnt-there/listen.template.html",
+      "legacy_path": "floor-isnt-there/listen.template.html",
+      "bytes": 3681,
+      "sha256": "9761b7760975c173eaa2f0a7df946cd116234f94901a8a973a7faa29beda4ca9",
+      "blob": "2fbb23681c58f136a2d0a760a62f13eba5a06491",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "floor-isnt-there/measurement.json",
+      "legacy_path": "floor-isnt-there/measurement.json",
+      "bytes": 629,
+      "sha256": "807b4e094b14ad550c88421a51cd1d0b45506f374b4822f3346897a41411bb3e",
+      "blob": "e2def0f5bac4f83af9d8dca91d4a4f5d57d9e985",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "floor-isnt-there/score.py",
+      "legacy_path": "floor-isnt-there/score.py",
+      "bytes": 3477,
+      "sha256": "b54515ea0255d08d0201e4ea77a990454e2c17e187b6ec98477f4a122d73fff1",
+      "blob": "493afb6b4e0e7cbfe3cc7ee9ed189a7093895796",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "floor-isnt-there/three-pipes.flac",
+      "legacy_path": "floor-isnt-there/three-pipes.flac",
+      "bytes": 31509,
+      "sha256": "622c01e2ba5e2d3b13391370ec0388bdc3ded090ef06065286741689db390a8d",
+      "blob": "2df546252e6ebe2399b1efd5890bad958d16859f",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "floor-isnt-there/three-pipes.gstudio",
+      "legacy_path": "floor-isnt-there/three-pipes.gstudio",
+      "bytes": 965,
+      "sha256": "06e22daab9c93645c569a2c7cc72c41afe85bc199fd832f1afa13d6c9f902b0a",
+      "blob": "7e631d5c3e17c7d4c716f2c1a18403a0ab2ea154",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "floor-isnt-there/two-pipes.flac",
+      "legacy_path": "floor-isnt-there/two-pipes.flac",
+      "bytes": 30008,
+      "sha256": "6d31bc172d210f2c75dd4d9394be958323c970b27a05abc4b6c50b5f841c5a9c",
+      "blob": "462231b9cba468a0c03da401bfd56361de901e33",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "floor-isnt-there/two-pipes.gstudio",
+      "legacy_path": "floor-isnt-there/two-pipes.gstudio",
+      "bytes": 958,
+      "sha256": "ae2378626479c87bf2626658c1be7dae9edb0731603bb7be878a499836d747aa",
+      "blob": "a076ddca22b1183c19a85bdb36eef4064e76dd88",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "from-the-stairs/README.md",
+      "legacy_path": "from-the-stairs/README.md",
+      "bytes": 2470,
+      "sha256": "bf727f792d69f2e5ccfd434ac043077c1539236b28bc1ded091f74f8354b51c5",
+      "blob": "cb15606e5b73ff9725442068d8f545319e7c9b3c",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "from-the-stairs/cue-sheet.md",
+      "legacy_path": "from-the-stairs/cue-sheet.md",
+      "bytes": 1422,
+      "sha256": "39cde2398ac2fdde68ed7ef0e309d42e40e644740e7b8af7b5e429d9ba29e571",
+      "blob": "e48514d25bd35d3cca1fef912ec18f99b78ce41b",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "from-the-stairs/hall.wav",
+      "legacy_path": "from-the-stairs/hall.wav",
+      "bytes": 192044,
+      "sha256": "278b142a226d60780c982e74da5dcfc48bf7c467dcf43df04cf2a058be2aae60",
+      "blob": "84b7d3b28ef53a71e7dbd2f7b926d14de3b763d4",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "from-the-stairs/mixes.md",
+      "legacy_path": "from-the-stairs/mixes.md",
+      "bytes": 1111,
+      "sha256": "f25ee57165f3814d92748c3b61a14316e10dfc4c46da4a66f23f8cc4497007e3",
+      "blob": "0fe312f4193c4a7488946f16226a74bb580e91d6",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "from-the-stairs/read.html",
+      "legacy_path": "from-the-stairs/read.html",
+      "bytes": 520314,
+      "sha256": "3c3d0b0c3251065ba8b23bf4d146d6bd82affa6ab99f146fe2fcd275da832b32",
+      "blob": "60330b45aae29c8056c5a0c9c8e1ee110ac17d87",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "from-the-stairs/render.mjs",
+      "legacy_path": "from-the-stairs/render.mjs",
+      "bytes": 4866,
+      "sha256": "bc8c77770e4de75ec72e466ba9660e9259c1cb5cb1a24267db6cc718790a153a",
+      "blob": "8d8f8491a38c4c33a28869c55dab45b79b3890e8",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "from-the-stairs/report.json",
+      "legacy_path": "from-the-stairs/report.json",
+      "bytes": 388,
+      "sha256": "56da78471cb4ed8e43dda1b6304aba454aa5fd4ed2eb519d21991e8e826ed994",
+      "blob": "691572389d068a2d1797dc2d3ce1d2d10cba4176",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "from-the-stairs/stairs.wav",
+      "legacy_path": "from-the-stairs/stairs.wav",
+      "bytes": 192044,
+      "sha256": "251d5995aea2decb3781097543bfd3f4a444cb2040fe8e241e226ff4b9d6997d",
+      "blob": "133008962d09dd8bc9f7869fa2cc5fa78faa4327",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "ghost-beats/README.md",
+      "legacy_path": "ghost-beats/README.md",
+      "bytes": 3742,
+      "sha256": "bd8c6f98aa3262a56c95255669f6cd3f10d024aec50630f0c38c4c87c86645ea",
+      "blob": "98ab0fa059dddcd0aa35f2ac70a42e110cc08310",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "ghost-beats/audit.json",
+      "legacy_path": "ghost-beats/audit.json",
+      "bytes": 740,
+      "sha256": "dc299885fdbb026c39aa825b7bd38c28e2013d039c1f3f8a7e69e508bd6d8a9e",
+      "blob": "ab2052674117811ff97cc7ec7f3b4cc953ec3dbb",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "ghost-beats/ghost-beats.gstudio",
+      "legacy_path": "ghost-beats/ghost-beats.gstudio",
+      "bytes": 3235,
+      "sha256": "f70fc41eef7507c512697cd0d527f14bf1483806035529942b33eb31ec0577f2",
+      "blob": "49fbe6631f10b4635e3dc264cb4df14f2917491b",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "ghost-beats/ghost-beats.mp3",
+      "legacy_path": "ghost-beats/ghost-beats.mp3",
+      "bytes": 31652,
+      "sha256": "82b204f61ecf96ea0d3b9526ba77d8a3ad0d290a719d69dded7c5c94baaf31da",
+      "blob": "6758f4c19cf68afc65b59e505d54062f8a0a8f11",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "ghost-beats/listen.py",
+      "legacy_path": "ghost-beats/listen.py",
+      "bytes": 2845,
+      "sha256": "38096cd83c9f048c04ad36a766840736b04c9e33a3ef40aecd84dd807182ea12",
+      "blob": "28d51f11c169378fc000c42f4078c02a427725e4",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "ghost-beats/seating-chart.md",
+      "legacy_path": "ghost-beats/seating-chart.md",
+      "bytes": 2243,
+      "sha256": "d6717ca8771aba3185abad8ad41ed20a9bb6576becba29f734513d09ade1e458",
+      "blob": "f3175c28a5675358ff1e7216553b0dace152f002",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "ghost-beats/short-rings.js",
+      "legacy_path": "ghost-beats/short-rings.js",
+      "bytes": 2393,
+      "sha256": "28dacdd8955c8dd969b2e146013b56d739b0ea2b89bc2d98982f596bfeb7af2b",
+      "blob": "9f1aa4e754cf0603837cfad4f8863f1d7e74bfab",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "ghost-beats/short-rings.json",
+      "legacy_path": "ghost-beats/short-rings.json",
+      "bytes": 3282,
+      "sha256": "307e8c3e509c65eb98bcdb58c76a186423afac7398421665a6e0101caa2e8249",
+      "blob": "41188adf15346e2a7c9dca4f8d967cb355bc1700",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "ghost-beats/short-rings.md",
+      "legacy_path": "ghost-beats/short-rings.md",
+      "bytes": 2343,
+      "sha256": "c7da87d6eea63b22fcc1c7a6085dff66d222f943dc17b39c1026b7fb9d8d9b88",
+      "blob": "d7757b3667ec49c80df136b89fa1e68fc760efa3",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "ghost-beats/verify.py",
+      "legacy_path": "ghost-beats/verify.py",
+      "bytes": 2994,
+      "sha256": "91166b34cd1ae6d4e9ea351b3789a9bb6153140de09f5a5e7366ccc508511508",
+      "blob": "24d39c1505b45bc02ed0e849fa7e1f409ed157b1",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "ghost-beats/verify_audio.py",
+      "legacy_path": "ghost-beats/verify_audio.py",
+      "bytes": 1679,
+      "sha256": "afed2c70835fda6b06275412d7ae63d79854614493c821b4d8db8518e009f1e9",
+      "blob": "53e5c2e38d19f680b6eea2c60ff554da87c186a5",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "gull-uncredited/README.md",
+      "legacy_path": "gull-uncredited/README.md",
+      "bytes": 3254,
+      "sha256": "3dd1f9da62f7ae272990c10c5b0ed9f2223c7e344f7bbd61f43bacff7b7d52cc",
+      "blob": "48fb573a47e80d988c2c09116094f3caf57b4198",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "gull-uncredited/build_player.py",
+      "legacy_path": "gull-uncredited/build_player.py",
+      "bytes": 1928,
+      "sha256": "12428e8850314ea7373cef2b9778ce8515ea2ee9924532d52c665cd01c9a3cf7",
+      "blob": "7e12393ec543dc32f86615dc1be1a833eb8dd1fa",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "gull-uncredited/check_player.cjs",
+      "legacy_path": "gull-uncredited/check_player.cjs",
+      "bytes": 2216,
+      "sha256": "208e3ae3dd1b895415b678a45711b6f2f24cfe5f195384eb02f41329b0ddd633",
+      "blob": "3ba0ca535bbb7869bdc8a4ec5af0f8c3b490e6d9",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "gull-uncredited/listen.html",
+      "legacy_path": "gull-uncredited/listen.html",
+      "bytes": 89055,
+      "sha256": "50e5ddd6e8a90efb59ab120aaff7115bae80b6c0bd971b709478c5971111abee",
+      "blob": "6a511027f7f21aa8fd3e4b6ba860bf96245fd892",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "gull-uncredited/player.html.in",
+      "legacy_path": "gull-uncredited/player.html.in",
+      "bytes": 4577,
+      "sha256": "40fc6f31d74ebc41b38db0f2e2063016ded062c0deeae57f8a697b86e3588660",
+      "blob": "9bd8d5a5dcd1f4242c3fb84fe48b7e45c79d2cf8",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "gull-uncredited/score.py",
+      "legacy_path": "gull-uncredited/score.py",
+      "bytes": 4550,
+      "sha256": "2426b32965ffc559d6bb5095f4e10543b4d9ba6ababcb8b993136981ebfe3a36",
+      "blob": "b9ed8abfa48a89aad9382c0ed1e024ba6ca18997",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "gull-uncredited/three-ferry-cues.gstudio",
+      "legacy_path": "gull-uncredited/three-ferry-cues.gstudio",
+      "bytes": 1347,
+      "sha256": "6cf8edc924168cfe96aa7e425ce0df10f21582cdca87fb807df5d18b5cf3cb77",
+      "blob": "256723011e1adb0dcdd1c86a4c31a742bfbf4881",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "gull-uncredited/three-ferry-cues.mp3",
+      "legacy_path": "gull-uncredited/three-ferry-cues.mp3",
+      "bytes": 59564,
+      "sha256": "e04a11f689eb7742ee8e3cbc9949354831695df26e9025f0d1931f84318def8c",
+      "blob": "c00082df2a9c28745b48044e6abfbe93b8bb8927",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "hinge-parade/README.md",
+      "legacy_path": "hinge-parade/README.md",
+      "bytes": 1429,
+      "sha256": "bd69d1cff95453ac242999e3914179630fccf85e48dcf341ebe6da436785feb5",
+      "blob": "d80284970814bf47865f1c0254b3730c6ae7d195",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "hinge-parade/build_view.py",
+      "legacy_path": "hinge-parade/build_view.py",
+      "bytes": 2955,
+      "sha256": "933ec46f1364333905814bde22b973cc1a7d1a4d1c4ed6934cabd3f67ef3524e",
+      "blob": "cc6fa1877d4058bae40c319c6ff565e18da55bc0",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "hinge-parade/check_view.cjs",
+      "legacy_path": "hinge-parade/check_view.cjs",
+      "bytes": 3133,
+      "sha256": "c2532a8fea2b2986f3f77600ddc5008af534aea206d32496ea3f8efc4b46bd7b",
+      "blob": "da13e7285e73ec788557e4b8e66291ab37ffab3a",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "hinge-parade/hinge-parade.gstudio",
+      "legacy_path": "hinge-parade/hinge-parade.gstudio",
+      "bytes": 1516,
+      "sha256": "06712b1402be780563d9640eb5b304e1849ef6867772b24d4db4bab6149aefa2",
+      "blob": "70f1a1decd8bc0fa2478879ae64bd2d55f58eb9e",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "hinge-parade/hinge-parade.mp3",
+      "legacy_path": "hinge-parade/hinge-parade.mp3",
+      "bytes": 74756,
+      "sha256": "c6a4695873989a81c0e7c5dcc3cbb243553fc34224deae9fde1478490bf58288",
+      "blob": "272a0269814832f158b2a63017ae3ed4017902b4",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "hinge-parade/listen.html",
+      "legacy_path": "hinge-parade/listen.html",
+      "bytes": 113171,
+      "sha256": "447ef8045e39c0917180469566b5bc251de7aec27323ecbd06a135a1e39229d0",
+      "blob": "6f7db0575f544f1a5495092758ddeb7cb95ab9cb",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "hinge-parade/score.py",
+      "legacy_path": "hinge-parade/score.py",
+      "bytes": 4668,
+      "sha256": "fded20b9c9c7163a7d59add9d2fde518946670de3a45ab08101b65b7330465d4",
+      "blob": "d41207cf6cdecc33e24488dd78d396601c3685c7",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "hinge-parade/score.template",
+      "legacy_path": "hinge-parade/score.template",
+      "bytes": 5005,
+      "sha256": "7ab20e73ee731f19a245d991f8fcba52817534cbf023dd8fd962d4b7e81ffbda",
+      "blob": "b87839e6fe586dee05215dba93c9a211661ca923",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "hinge-parade/timing.json",
+      "legacy_path": "hinge-parade/timing.json",
+      "bytes": 2552,
+      "sha256": "6c7234a5745c31ec5fb8a6c065406c2cc1379e74be8cb77e408ebe71f0b824e3",
+      "blob": "664b1fae8cd8cda2d6c6b398749477266f4bb1e1",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "hold-for-four/README.md",
+      "legacy_path": "hold-for-four/README.md",
+      "bytes": 2280,
+      "sha256": "76f841175fb45165adcb74671011b03b2394afd11350afc5780ebeadef729740",
+      "blob": "d6c42a6df2eec1cf22761f3696d1898e04651db3",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "hold-for-four/board.js",
+      "legacy_path": "hold-for-four/board.js",
+      "bytes": 2822,
+      "sha256": "19c92c0e1e4b419f6ba1112269d15fe30b7641e172a096fb6c59b02d036f2a79",
+      "blob": "7856aa39623c80dac2f2cc9da38d142be5cb774c",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "hold-for-four/board.template",
+      "legacy_path": "hold-for-four/board.template",
+      "bytes": 2776,
+      "sha256": "213318bf40b6854f235dde8945e65ea94ed84beb9cbc23b321846387f4e957da",
+      "blob": "9b36cf83fad73b70b2c20623e33d50c40ae9443c",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "hold-for-four/build_board.py",
+      "legacy_path": "hold-for-four/build_board.py",
+      "bytes": 912,
+      "sha256": "f866cd7df25daee920a995be9f9206f408cd9d1264418e01ca8fddd55efafaba",
+      "blob": "ef19a8df0e240f2d64acc24a102ec170fb047453",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "hold-for-four/build_listener.py",
+      "legacy_path": "hold-for-four/build_listener.py",
+      "bytes": 1474,
+      "sha256": "a75851af139c421df5ae3c2cdb1f61c34ac9f11be8361aa8d57991f4c5e2b1fe",
+      "blob": "b314f436a4a7b719a4b61d584b12411aaca46c1f",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "hold-for-four/check_board.cjs",
+      "legacy_path": "hold-for-four/check_board.cjs",
+      "bytes": 3358,
+      "sha256": "b4ba7e37927b49c6758972a96ad618ba7429203986f6b360a8470f01530d6ff6",
+      "blob": "f072556660118a223aad470dae6fdf2cb7bb30f8",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "hold-for-four/check_listener.cjs",
+      "legacy_path": "hold-for-four/check_listener.cjs",
+      "bytes": 2653,
+      "sha256": "ea2c37ae6d24adc2f7b72f3d022cb7949ce8a750803c1683a69a80c1aef3f19f",
+      "blob": "e0254ef30656798cf760e5fc406a349797c45fa9",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "hold-for-four/desk.py",
+      "legacy_path": "hold-for-four/desk.py",
+      "bytes": 3110,
+      "sha256": "d6591509e9ed2eb0eaf134dd3a64e30cc752ab8b53604a349171f3f12ff72853",
+      "blob": "dca79aa9c50e66f14edd7e96060b56bce1d763f9",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "hold-for-four/listen.html",
+      "legacy_path": "hold-for-four/listen.html",
+      "bytes": 85469,
+      "sha256": "bb9241280fe8a831018ca16329652b33a62e7614c7f1b095ac52a32aa819015a",
+      "blob": "6d8efd752458e26731760ebc100c46dbc7bd2be4",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "hold-for-four/listen.js",
+      "legacy_path": "hold-for-four/listen.js",
+      "bytes": 1691,
+      "sha256": "41ccf59365afeeeb998b7fe271841993667fd385c458f90d7d81d8febcff5d27",
+      "blob": "d04b87a6f62e46e637d972710bcfdf1d9bfe1c64",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "hold-for-four/listen.template",
+      "legacy_path": "hold-for-four/listen.template",
+      "bytes": 2085,
+      "sha256": "5ae35cf2161b3b26d01cbdf168204a9e90edddfaf773b595a32b8e528bdd91ba",
+      "blob": "d8b600265040599d97fee9da658157d69464205a",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "hold-for-four/play.html",
+      "legacy_path": "hold-for-four/play.html",
+      "bytes": 5838,
+      "sha256": "2c17e5ab53f682be7d41179a225329d71051c5ddad68d2b3c7f709cc3f026dcf",
+      "blob": "f94a265a26f2a3edf264326f31090bb97cbf605f",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "hold-for-four/score.py",
+      "legacy_path": "hold-for-four/score.py",
+      "bytes": 3903,
+      "sha256": "ea0ef55713eee2ae9e3c8e1005f17ff61783dfd9b95c2bc36804808b6cbe52e1",
+      "blob": "f4a44fa1671982764634de9b0e6472f95a369687",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "hold-for-four/test_desk.py",
+      "legacy_path": "hold-for-four/test_desk.py",
+      "bytes": 2657,
+      "sha256": "e267e8220aa0a1224f4f5ae0cc381d9228f2aae9ba4ff97933e76965a372dad2",
+      "blob": "0fdc3710fec61358070ef691fc50a22899d28dd7",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "hold-for-four/the-missing-fourth.gstudio",
+      "legacy_path": "hold-for-four/the-missing-fourth.gstudio",
+      "bytes": 1365,
+      "sha256": "fe0f6146f3ee61e8e8ad7c0bcf415a95534e3ad92337e2563a5fb535810dd1de",
+      "blob": "dae82c667fc6a04ecb2921f33b8676f787cfec0d",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "hold-for-four/the-missing-fourth.mp3",
+      "legacy_path": "hold-for-four/the-missing-fourth.mp3",
+      "bytes": 60428,
+      "sha256": "d783f86eae05f21c8deefcdc2edf504ed2a4147f3e4c1034f6efadc1f1f053c1",
+      "blob": "b6631f91d6368b6fe1a2213b3339d1a6122a0d04",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "ink-takes-the-light/README.md",
+      "legacy_path": "ink-takes-the-light/README.md",
+      "bytes": 1953,
+      "sha256": "e275cfb4018898b92391d3c40216971e1b542e583db9bb9e5133a53c74140726",
+      "blob": "7b0d2a6771fc29f84d88acabf821520f1992759f",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "ink-takes-the-light/build_listener.py",
+      "legacy_path": "ink-takes-the-light/build_listener.py",
+      "bytes": 2205,
+      "sha256": "e1579f8bb21d43843e022f37bbb0852995db754c84186f958a48d2cf611c5c61",
+      "blob": "75c18002edf79c432eeff0af0c4cd31ef818c2de",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "ink-takes-the-light/check_listener.cjs",
+      "legacy_path": "ink-takes-the-light/check_listener.cjs",
+      "bytes": 3404,
+      "sha256": "78c9633e9c1f754e22e8354c3bf391b5664bcaea2f24a28bdababe39a4a39d39",
+      "blob": "6183260fe35be8199d42f52fefa1c56db582b360",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "ink-takes-the-light/ink-takes-the-light.gstudio",
+      "legacy_path": "ink-takes-the-light/ink-takes-the-light.gstudio",
+      "bytes": 1564,
+      "sha256": "076f2d27b9991427be8cd46fd3348c9283dd6b259a3a5c06e56c277deffd04bf",
+      "blob": "7851abb3dbeb38ca496fcc9e457da5d3451803cf",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "ink-takes-the-light/ink-takes-the-light.mp3",
+      "legacy_path": "ink-takes-the-light/ink-takes-the-light.mp3",
+      "bytes": 62516,
+      "sha256": "a620c090cb2b0bee5663bc8e3e5194c44084391c0d7661eb1cc9bf4d1b3a3430",
+      "blob": "51fcd2db6e4f39497ee08a7e56452de61721c683",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "ink-takes-the-light/listen.html",
+      "legacy_path": "ink-takes-the-light/listen.html",
+      "bytes": 91968,
+      "sha256": "98e96b24efc6ae92decb82275b9d1637a021a2c69227467c89cc8a7c13b47aef",
+      "blob": "cec31b359ebc4104a6acb0a1835b2fe542e70ee5",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "ink-takes-the-light/listen.template",
+      "legacy_path": "ink-takes-the-light/listen.template",
+      "bytes": 4534,
+      "sha256": "f2234017554f624ea656985f6a61d13ee866f9a74ef10e540db8f6da84aa0a1c",
+      "blob": "ed46dc6c8b2d829eacacc0377daedb634d5212f3",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "ink-takes-the-light/read_ink.py",
+      "legacy_path": "ink-takes-the-light/read_ink.py",
+      "bytes": 3452,
+      "sha256": "626a7b8964962494bae2dfd7247964fb6c84e1a89b79ab59277ab71eadcf2e58",
+      "blob": "86282ea435b978606f77270d2968c7f936d23a18",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "ink-takes-the-light/score.py",
+      "legacy_path": "ink-takes-the-light/score.py",
+      "bytes": 4555,
+      "sha256": "859d5a05524c1ca4bf447e25778392ae7e7a04df8de49a92b1512176136dc019",
+      "blob": "b090b6b8c7cfe98fce35311256e627575471b0fb",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "ink-takes-the-light/test_read_ink.py",
+      "legacy_path": "ink-takes-the-light/test_read_ink.py",
+      "bytes": 1729,
+      "sha256": "4c0e5e0e5bb53827924162cf1f840e69d8b8b7bd439c7460a33d8bd143911b25",
+      "blob": "46d349b78f2cf8bbff1635cb76c7f26785595d09",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "last-echo-boat/README.md",
+      "legacy_path": "last-echo-boat/README.md",
+      "bytes": 3169,
+      "sha256": "b33cabddbdf11afc0796611551992c5d18fc0a9611a1fe4f384d4d10b317d477",
+      "blob": "a66bcef22c91fa1eaa4515e6905959a6dcf87061",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "last-echo-boat/build_listener.py",
+      "legacy_path": "last-echo-boat/build_listener.py",
+      "bytes": 1568,
+      "sha256": "9a2914ed3a53330db659a969fc75fad597a113c7266bf6e68afaa1603c49814a",
+      "blob": "178dd0e98704869c134bbe7702521dd874e57746",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "last-echo-boat/check_listener.cjs",
+      "legacy_path": "last-echo-boat/check_listener.cjs",
+      "bytes": 2846,
+      "sha256": "738bb4bff3159e7a25d4b1fa13604b8daafb788af945fb0587c41ce482702a40",
+      "blob": "e5e7d7134519e7e200b07ef412132eb3b5ea7cd4",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "last-echo-boat/echo-boat.gstudio",
+      "legacy_path": "last-echo-boat/echo-boat.gstudio",
+      "bytes": 1151,
+      "sha256": "66e63958b946f68741858a879f43269d16d5e3ceb67c0e2b1ce25a4bd6550c85",
+      "blob": "165e6825c29b29d4eeb5e56a187223454cf1d770",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "last-echo-boat/from-the-boat.mp3",
+      "legacy_path": "last-echo-boat/from-the-boat.mp3",
+      "bytes": 20108,
+      "sha256": "01e4c7053615918de347e6dfe2c2203bcc64572f667aff8131bcd4f4a0b1cac2",
+      "blob": "d5221c47def9709cea344542c373c308c16806e6",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "last-echo-boat/listen.html",
+      "legacy_path": "last-echo-boat/listen.html",
+      "bytes": 60829,
+      "sha256": "bdbae1fefe79d9522737bf604a0a4781672bd8232c11f6f90ec6f9612b3ab835",
+      "blob": "6172a33eebec45d8bce6819c5922284b5e37add4",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "last-echo-boat/listen.template",
+      "legacy_path": "last-echo-boat/listen.template",
+      "bytes": 5028,
+      "sha256": "c8d8e437bfdb828ea60b4bf5f510d003ec0cd7eaf74a67dcb046273efa8bb867",
+      "blob": "111e100d465ead9b03c4365eb15a3843ba4c58f4",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "last-echo-boat/museum-speaker.mp3",
+      "legacy_path": "last-echo-boat/museum-speaker.mp3",
+      "bytes": 20108,
+      "sha256": "955ab4cfa0a0b8e8b121bbfdc1c4af76926d01e3f9fa018d5a87f6e55e577dae",
+      "blob": "9cc80227c76d6a8631e140d318aad76a4f087a9c",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "last-echo-boat/score.py",
+      "legacy_path": "last-echo-boat/score.py",
+      "bytes": 4194,
+      "sha256": "c7200b1fcf1bbb92a309734589d091563c64e178fae4493121d4538a30082b84",
+      "blob": "d02949c7dbdea1fec7a1ffb502ae83416e6d7b85",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "last-shift-canon/README.md",
+      "legacy_path": "last-shift-canon/README.md",
+      "bytes": 903,
+      "sha256": "40e7a8cd2cd32c486855987f6a06ac6b18e3e1ca1bb01f96fb0436ab96169c1b",
+      "blob": "eff25dafee6f5c7d652f098bd212a4da1e6b96ac",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "last-shift-canon/last-shift-canon.gstudio",
+      "legacy_path": "last-shift-canon/last-shift-canon.gstudio",
+      "bytes": 1776,
+      "sha256": "db5ec5016cd2bbe4954504b850bac040149083b333c32d4aa678a5c70c45c75e",
+      "blob": "1628bef2725e9586fbb35ba752a1a0289fda33d6",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "last-shift-canon/last-shift-canon.mp3",
+      "legacy_path": "last-shift-canon/last-shift-canon.mp3",
+      "bytes": 112844,
+      "sha256": "07038bf129b9aaa5548c8352dda86c1976a63e8c13e1da56c4ab80e3674d935c",
+      "blob": "8ebd7010433a27c048de6a236c4155d488659a20",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "last-shift-canon/score.py",
+      "legacy_path": "last-shift-canon/score.py",
+      "bytes": 4014,
+      "sha256": "a7cef36ef9d4508485a7a2a4ed883d38eb3f191b35710ee5aa14575486a6e3f0",
+      "blob": "e0eccbad8cf84072ac861c75117270fd6f1bba92",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "letter-under-door/README.md",
+      "legacy_path": "letter-under-door/README.md",
+      "bytes": 1235,
+      "sha256": "f0b570715f54f499bc9038a4f61e9aa08716c52a35b5c93d8a2c8962683a72cd",
+      "blob": "b9c73b8c9b87121141a119671c292430c6f9c67c",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "letter-under-door/build_desk.py",
+      "legacy_path": "letter-under-door/build_desk.py",
+      "bytes": 805,
+      "sha256": "c6ff80a11abaf72e613f694462f5e7600c1e5a5b68d59f086729748ec6be19b7",
+      "blob": "cd6c288d53befd1770c45795916b832ac55ba206",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "letter-under-door/door-taps.gstudio",
+      "legacy_path": "letter-under-door/door-taps.gstudio",
+      "bytes": 978,
+      "sha256": "3595c72b121100143c34bf1b3a2c2745e0fce1680122df7cc20a0521f1bd1f0f",
+      "blob": "0fe90e84d1d2c4b1a2d867d3488c9ffa87812b49",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "letter-under-door/listen.html",
+      "legacy_path": "letter-under-door/listen.html",
+      "bytes": 206026,
+      "sha256": "72aec7e8b34860b9bd167560f82401d76254b13ac62cb2aaf146275ebb551c10",
+      "blob": "12fa29c0502cd1f393a6ff5b6d13778e8873113f",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "letter-under-door/listen.template",
+      "legacy_path": "letter-under-door/listen.template",
+      "bytes": 6425,
+      "sha256": "3ddb8f94143a8c2e14e4307ada1399f87ddffedb1a99447c95529c2bef4334d3",
+      "blob": "a6c9f828d7ba854eadb53d50aaee215dbede5354",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "letter-under-door/melody-and-bass.gstudio",
+      "legacy_path": "letter-under-door/melody-and-bass.gstudio",
+      "bytes": 1222,
+      "sha256": "cc55138115379be7ea95f2bd6de0832aca7b7b86b45fc9913a3999e544f10c70",
+      "blob": "f32d7fbe96fd823c5b25b932ab9f8cc66cdfdbb3",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "letter-under-door/one-speaker.flac",
+      "legacy_path": "letter-under-door/one-speaker.flac",
+      "bytes": 69946,
+      "sha256": "581dd837d80f430928a900d628fb1a629b8193fcefee5423089cd1bbfc63a6cc",
+      "blob": "c44228b9dc5ee5091fb1c3e1b7dd5ef1886f21c9",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "letter-under-door/room-stereo.flac",
+      "legacy_path": "letter-under-door/room-stereo.flac",
+      "bytes": 79375,
+      "sha256": "32edb033ebc04cb2b42e6cbb6d2521c5da2dd18faa169ecdcdef27c6998e1b5a",
+      "blob": "cbb46eaed177680ccab2de29cde3e375abb62d9e",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "letter-under-door/score.py",
+      "legacy_path": "letter-under-door/score.py",
+      "bytes": 4979,
+      "sha256": "4d4f331c96b30a13c637199281048c6361bb06e63b96dd40be76c1e51deb9b31",
+      "blob": "329196de83bb1ba85f03efd1447a0226d28e0174",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "letter-under-door/test_desk.cjs",
+      "legacy_path": "letter-under-door/test_desk.cjs",
+      "bytes": 2800,
+      "sha256": "c060dd5996c46ff6f0919f689ed9eb237c07fb135e2776faaa98fc5c62492c0b",
+      "blob": "88aa7eae5bff901a9b4912d08e9c52e6fd76ed33",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "letter-under-door/timing.json",
+      "legacy_path": "letter-under-door/timing.json",
+      "bytes": 439,
+      "sha256": "4b7aa3dabec2fd3b094271efcf6d99d91516b2a600e15624203f5b101ba9de48",
+      "blob": "b8dcbe647832e182322f0e9205b4f95e520c3ddd",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "light-left-on/README.md",
+      "legacy_path": "light-left-on/README.md",
+      "bytes": 1249,
+      "sha256": "f02613d1c0ed9631bc4abdcfea7c46e17c6dd307266dc1ece68d97a7d20259ee",
+      "blob": "7acddfdd78ce5c4b08450470ef56d0aa094139e1",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "light-left-on/check_midi.py",
+      "legacy_path": "light-left-on/check_midi.py",
+      "bytes": 2987,
+      "sha256": "341fb54bb015d2cfc5607886913aa53134981d25260580f5d5c83a5a123e435c",
+      "blob": "cfd8f19c0a270cf68dbcfcf72f864bf3b40c0a7a",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "light-left-on/export_midi.py",
+      "legacy_path": "light-left-on/export_midi.py",
+      "bytes": 2127,
+      "sha256": "fcd44b0d087c948266cfa202b0b38653b3aac10d72d4a2653796e83100716bae",
+      "blob": "309e3eec98445280f2d44b37099e751f4cddc249",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "light-left-on/light-left-on.mid",
+      "legacy_path": "light-left-on/light-left-on.mid",
+      "bytes": 573,
+      "sha256": "524f4b4d47b24956b98bc14720fca0cfe6b2dd21e950f711a36b847e46a672d5",
+      "blob": "a537767c84925c2760e148362e0932e659c8ffe5",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "light-left-on/light-left-on.mp3",
+      "legacy_path": "light-left-on/light-left-on.mp3",
+      "bytes": 54524,
+      "sha256": "afd0b246bc8e449ca6745128f07762197794687a1646aaf866c04d78e939b3bd",
+      "blob": "1dfe4334364fe85f34099c6dab82e3b4129e92d7",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "light-left-on/render.py",
+      "legacy_path": "light-left-on/render.py",
+      "bytes": 3132,
+      "sha256": "3ad812cc46a0b5007998ce39a37bc8bc192ad219a753fb0990c33cc59868a7b3",
+      "blob": "8370ef1f7d19db10d25b68ceecc662c46945144f",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "midnight-bells/README.md",
+      "legacy_path": "midnight-bells/README.md",
+      "bytes": 2860,
+      "sha256": "127efb4b7d4493089d5f0d7ff163a8a840241638e0b9d7e70f77102a4363f36c",
+      "blob": "e1d13dfd8f623c3a0f3f3231303c421d12994777",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "midnight-bells/board-template.html",
+      "legacy_path": "midnight-bells/board-template.html",
+      "bytes": 8134,
+      "sha256": "f5298594582aa481e7e9100c430097c4d6c4dc9d50352f8964150d0394fc04e9",
+      "blob": "7d2e3fa1b54cc301205ffb5ab96f4f953c03851e",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "midnight-bells/music/README.md",
+      "legacy_path": "midnight-bells/music/README.md",
+      "bytes": 1972,
+      "sha256": "cea06edab4b14bbb15d33e46ba977f605e20ccb4cce760da5f463977892f7c03",
+      "blob": "6119a7b5d651a6979937f61bb7a5662288513684",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "midnight-bells/music/diagram.cjs",
+      "legacy_path": "midnight-bells/music/diagram.cjs",
+      "bytes": 4928,
+      "sha256": "5cf1f2bfd85f8b426cd2585956bb4e3652b3f44645f0415c68ff120301981339",
+      "blob": "9099bc13f66c7f7a3b5c1fbe1d1b4e277171f2d9",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "midnight-bells/music/merge.svg",
+      "legacy_path": "midnight-bells/music/merge.svg",
+      "bytes": 21611,
+      "sha256": "aa3f791674fcb7321f2596cddf6bd2d96f0fa627c2e7c8a646e5ec013fe4f0bd",
+      "blob": "832c7edd48a073d8d1635bd06f0e8c219db66de6",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "midnight-bells/music/score.py",
+      "legacy_path": "midnight-bells/music/score.py",
+      "bytes": 4529,
+      "sha256": "ffc0aaf868e16d96929a4fe2bb6d6b1e453f230558d0965b3b95fc648a4cc226",
+      "blob": "a211057340f3d94aad3d1396647c5b5ea463f529",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "midnight-bells/music/states.md",
+      "legacy_path": "midnight-bells/music/states.md",
+      "bytes": 615,
+      "sha256": "90dd6e863bf3e27dbca243dc0a3f5d2504aa8acc7622037399055fa5d8f8eec3",
+      "blob": "1bcb7ef30c2c35ccdff7971ec5979f8c3beb68f9",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "midnight-bells/music/two-ropes.gstudio",
+      "legacy_path": "midnight-bells/music/two-ropes.gstudio",
+      "bytes": 1886,
+      "sha256": "500fb7171caa9ad66a29ff1e043f1e46a2d60f19442690b526911ed3d3f32406",
+      "blob": "40e40ba4a0f771eccb10276002bb2c646b13059e",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "midnight-bells/music/two-ropes.mp3",
+      "legacy_path": "midnight-bells/music/two-ropes.mp3",
+      "bytes": 87644,
+      "sha256": "00a5dec77e2f9e75cb437c56e1591467e4043b33c62365f1a67af4d0b8c627c5",
+      "blob": "a64a60212b12e74e1df292339820e0f254349575",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "midnight-bells/play.html",
+      "legacy_path": "midnight-bells/play.html",
+      "bytes": 8194,
+      "sha256": "f658360b4d736795fbde7eedfa3a604a85f179e36f843a0598cdc4a0263c10c3",
+      "blob": "78adf006bfb2426ff4619ed26b1c330920639f23",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "midnight-bells/relay.cjs",
+      "legacy_path": "midnight-bells/relay.cjs",
+      "bytes": 3484,
+      "sha256": "d756c067d4456364b03d192718ff7bf7a9c6b93644966dad151497651e6585c9",
+      "blob": "c8ec570d7c9355150b8b054b25ede2424c5c64ba",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "midnight-bells/render.cjs",
+      "legacy_path": "midnight-bells/render.cjs",
+      "bytes": 493,
+      "sha256": "47001e50cbb10c5beb3ca13ee7687241fe1872031dff5c51168fee84d1560481",
+      "blob": "0880acffb52744727e64425cca8bf13a5743d4eb",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "midnight-bells/test-board.cjs",
+      "legacy_path": "midnight-bells/test-board.cjs",
+      "bytes": 3525,
+      "sha256": "1c6361a5dc45d56a5dd7358598b45402fa48de237033aa9da8175e9310d55ee0",
+      "blob": "311b92393a3178e678f2102da8e0cc1d3c5b8751",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "night-pond/README.md",
+      "legacy_path": "night-pond/README.md",
+      "bytes": 2621,
+      "sha256": "dcd0ae07d0933374eb8051c798c0baa9e32ae1e2b47b1f54a4b00435de9d4cec",
+      "blob": "c88fbb893d7641f2433d3688e122092477688bdd",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "night-pond/build-watch.mjs",
+      "legacy_path": "night-pond/build-watch.mjs",
+      "bytes": 476,
+      "sha256": "9f8eaee69b683f065952f1503e6c2258df3ea190c4b6a2fd942c7134fa8deeec",
+      "blob": "24184d74cdb3db8b4909c6c706e6f02d3e576f4d",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "night-pond/compose.py",
+      "legacy_path": "night-pond/compose.py",
+      "bytes": 3050,
+      "sha256": "af07f3d056ba5bdebb9b07f809cfbb469db68b9c783956be430f52be1faf183f",
+      "blob": "6f56fc00126af54bec4eb91e8fee5704028b7ac2",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "night-pond/film.py",
+      "legacy_path": "night-pond/film.py",
+      "bytes": 3186,
+      "sha256": "bb6e21a75c63fb1fb0e1d2502b0a239c24f7e1b1fd900751506480abdb88305d",
+      "blob": "7ff850c55c31897f1a44dfe194a190efb0808e8a",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "night-pond/night-pond.gstudio",
+      "legacy_path": "night-pond/night-pond.gstudio",
+      "bytes": 1587,
+      "sha256": "190cb1fd09af4b15d017c6204d621340c215a3d0549438c7c609b249820de9a1",
+      "blob": "9fe69b9b9c2757b91b94672a6ac89d3ae3f377e8",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "night-pond/night-pond.mid",
+      "legacy_path": "night-pond/night-pond.mid",
+      "bytes": 642,
+      "sha256": "480065b10aa6a52cdaf867cc4e96f0b52f59542dbc7654fec9e8b5335ecbca84",
+      "blob": "c86dd0ab0348bea87083e274c03e988f734b76f5",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "night-pond/night-pond.mp3",
+      "legacy_path": "night-pond/night-pond.mp3",
+      "bytes": 96560,
+      "sha256": "c3d79de9e09c3da9b6db5cc4003b2fab7e52751bbbfaa320e303a2bad0821578",
+      "blob": "6b583c88551d183efbaa9b1c2a9c5c28d7f40c01",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "night-pond/night-pond.mp4",
+      "legacy_path": "night-pond/night-pond.mp4",
+      "bytes": 223260,
+      "sha256": "18e982f6ebcf9887885a1e22a6e2e28fee8b77467a2ca087c624a30ab9532621",
+      "blob": "91a18379e261fa03acd045b13ee2edfea73dd6cd",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "night-pond/pond.svg",
+      "legacy_path": "night-pond/pond.svg",
+      "bytes": 5157,
+      "sha256": "3b17645c3c7d563ed4bb0597890635d03db0c0a4c0463517a06d6ff0f7ce8706",
+      "blob": "11f3c972ac5fb8f8fa5dd5c23925ddfeeba59591",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "night-pond/still.png",
+      "legacy_path": "night-pond/still.png",
+      "bytes": 53101,
+      "sha256": "ebfb9f4b0c3265d86cb82d8db9f60f54c9e0999b2eb12035fc38cf44f35feb82",
+      "blob": "f78bbb99bb6b9cd9c802798da036a08190583bed",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "night-pond/test-watch.mjs",
+      "legacy_path": "night-pond/test-watch.mjs",
+      "bytes": 2912,
+      "sha256": "5591687bd7407dd4d5a09041420d889d7e664b99c758b4d508324e33fcd31990",
+      "blob": "73aece6925a9eaa01593ab243270a6af4288b52e",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "night-pond/watch.html",
+      "legacy_path": "night-pond/watch.html",
+      "bytes": 137708,
+      "sha256": "d1908a5e70d9d540fbdd89fccdd937e0ef8b2ff9b1f91dc0b170c8be5aaadf57",
+      "blob": "ba9e7ea243d69af06abe13df5882d43723dd5080",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "night-pond/watch.template.html",
+      "legacy_path": "night-pond/watch.template.html",
+      "bytes": 3818,
+      "sha256": "37d1bdf9096be9b1b2a8ee8615fb740d31589a6531cc05f9550517c710e36f4a",
+      "blob": "07da72539c89cc43b11d94c3eca7084902d50306",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "noon-duet/README.md",
+      "legacy_path": "noon-duet/README.md",
+      "bytes": 1655,
+      "sha256": "3c581990113c24cf258f54d3f20fd6a5c139c5b6c775604a4e79bffc11f21e87",
+      "blob": "b1b74034d6a754d919f355f67b22ead7c7f2731d",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "noon-duet/build_view.py",
+      "legacy_path": "noon-duet/build_view.py",
+      "bytes": 1106,
+      "sha256": "9587063301f4169e131ab018142b14a175406dddbb7b262bfe5a641d78b32f67",
+      "blob": "5d35f7964bd267ed375741ae2da3e472f2dbf465",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "noon-duet/check_view.cjs",
+      "legacy_path": "noon-duet/check_view.cjs",
+      "bytes": 5215,
+      "sha256": "8399bf7ba412629cdd5f98b8147c39f3f3a427b3bdb98ac9c94c2649f8ee6636",
+      "blob": "617ac6594bbdff9ed535b012af1eb813ed33c3a6",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "noon-duet/clay.mp3",
+      "legacy_path": "noon-duet/clay.mp3",
+      "bytes": 34076,
+      "sha256": "f17eb6a5c9d83d4685e15a01de7366e18565fd59211b6d77eba127fbe75105bf",
+      "blob": "003914392db5f8d4a756ff819ee61ee6c669aec3",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "noon-duet/listen.html",
+      "legacy_path": "noon-duet/listen.html",
+      "bytes": 159708,
+      "sha256": "b75f3a2d64a62c698953a6159e40a7f1c66bf50bc13f4bf4603d14d56217699d",
+      "blob": "aa61bbd1fca60c58cc52883af52aafac681aae21",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "noon-duet/noon.gstudio",
+      "legacy_path": "noon-duet/noon.gstudio",
+      "bytes": 1251,
+      "sha256": "2abd6dd5001eb2a5f6334c734b91e2aec5b7b70a9d34135b0653edf478f91df2",
+      "blob": "204743b8336f0aee58e56662d64aa9b71feac73c",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "noon-duet/noon.mp3",
+      "legacy_path": "noon-duet/noon.mp3",
+      "bytes": 45356,
+      "sha256": "190153839a1f777f483a62825f00b453c96d1c58aa6d4125d50e36fb9fe42ffb",
+      "blob": "a1c71cb2611282399a8d6858b51291fe7e9ad207",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "noon-duet/reed.mp3",
+      "legacy_path": "noon-duet/reed.mp3",
+      "bytes": 34076,
+      "sha256": "9e9d784ec4b4a229445cddda4cdb705a6279d8d5f0233a060ad9e02452de6168",
+      "blob": "cf84145f78200ff2dfbeb5e17f73d00ce165ef5e",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "noon-duet/score.json",
+      "legacy_path": "noon-duet/score.json",
+      "bytes": 1892,
+      "sha256": "988ef8d963cae19a17959a92cb1a0dd56d9b358306b0966ed5003d8c23ce639d",
+      "blob": "de14ebbe8e971e082aae763f5a08059a1bdbf5ae",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "noon-duet/score.py",
+      "legacy_path": "noon-duet/score.py",
+      "bytes": 4374,
+      "sha256": "890e68d28cc96f021b8df0084a8b8234db0bb4fa4e88f4e851f51d860a75265e",
+      "blob": "02c60d820ac60dea265a902b3aff54cabc9cf07a",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "noon-duet/solo.py",
+      "legacy_path": "noon-duet/solo.py",
+      "bytes": 1475,
+      "sha256": "af850e026100c36aa8b487fe5c87c3def531d6c3b0763ab7823cf73f3e6cde8e",
+      "blob": "81842fb362ff22da78072f01a3b2c88360d60b23",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "noon-duet/view.template",
+      "legacy_path": "noon-duet/view.template",
+      "bytes": 7925,
+      "sha256": "895b9af136239a906338b3b8e2f36ec796d2b6daeada6b6ec39b201e66c8cd5e",
+      "blob": "1c5d430478b48cd9b386e4f74c6cb62fc86528ab",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "note-off-the-page/README.md",
+      "legacy_path": "note-off-the-page/README.md",
+      "bytes": 2285,
+      "sha256": "f401723828f9eb6c4a2d189fb6c217773c7b527a52aae847dce181149a5c4cf8",
+      "blob": "a5b6ffc916ce33bb2804d21c4b88e8feb180db3a",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "note-off-the-page/bench-template.html",
+      "legacy_path": "note-off-the-page/bench-template.html",
+      "bytes": 6716,
+      "sha256": "737b0108e2d2c9dab3d870ac7e0ffe7c53685b3f91a723e128bdfb077ef31f0a",
+      "blob": "77f25d1255e38d1d11d99ccaa77c3dbccd55e9dc",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "note-off-the-page/build_bench.py",
+      "legacy_path": "note-off-the-page/build_bench.py",
+      "bytes": 1616,
+      "sha256": "9db512ba5bf116c137c5f37fe5f5fe83af23649fd998afd44f88063f728f75b7",
+      "blob": "3bbe94e7eafa8983d0a49c4ae990b78fb51aafd9",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "note-off-the-page/compose.py",
+      "legacy_path": "note-off-the-page/compose.py",
+      "bytes": 2819,
+      "sha256": "2296d37fb295ad377038bbb6b1cc6ece80246513b55ffb3d58966f689e45cbf1",
+      "blob": "ad7f0ce501cfcd1ad53710b2d3fabea28fd39b22",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "note-off-the-page/even-only.flac",
+      "legacy_path": "note-off-the-page/even-only.flac",
+      "bytes": 20041,
+      "sha256": "76ac19adb3669188eb42fb03647167fbe2219897af93bc1419ee6ba194955d46",
+      "blob": "d1f6b7535a7cb4885ea33f1c972376ece23fd2a5",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "note-off-the-page/even-only.gstudio",
+      "legacy_path": "note-off-the-page/even-only.gstudio",
+      "bytes": 2191,
+      "sha256": "0aca9dd4950b1675aa5f8cacca52e611d74b51c9f5b71b92a4888d2fd4f39485",
+      "blob": "7d4c245ad894146424563dbb0f2d25c4b7b30ea4",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "note-off-the-page/listen.html",
+      "legacy_path": "note-off-the-page/listen.html",
+      "bytes": 88637,
+      "sha256": "a43cd971372f351a76b0e9db1c7e3967206ee21bbb8086dd1773770f19bb1120",
+      "blob": "d814e15c9d2eea612c76aa2175b3c6552983ae0c",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "note-off-the-page/measurements.json",
+      "legacy_path": "note-off-the-page/measurements.json",
+      "bytes": 1140,
+      "sha256": "f3432a5ee26a9ad9ae41881462145d800bcf70557b2ba7ebb33f122e2d842da6",
+      "blob": "856f4dd6950d7838d67a67187bd2defadb1a002d",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "note-off-the-page/no-root.flac",
+      "legacy_path": "note-off-the-page/no-root.flac",
+      "bytes": 19136,
+      "sha256": "66c27f186a895f61d5c8e35a2aaece6427561dcdeab98dd77d10fd80abf7c18a",
+      "blob": "aca673322c969696c8bbef0a612759647a1f6399",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "note-off-the-page/no-root.gstudio",
+      "legacy_path": "note-off-the-page/no-root.gstudio",
+      "bytes": 2181,
+      "sha256": "08a93686f58a3d0f54ee85a0ae5573ec6c5f2bc888f9222664262a112a0ecf2b",
+      "blob": "84b92bcaf04cc48eec061bcd9ddba25ca8f8cc0c",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "note-off-the-page/root.flac",
+      "legacy_path": "note-off-the-page/root.flac",
+      "bytes": 17649,
+      "sha256": "189dbfbefd40b65f784c12494dff97e0de296302039b2b40812c0d288987af6d",
+      "blob": "af34fe9cf4387bcc78b53048bf6535691c0c547d",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "note-off-the-page/root.gstudio",
+      "legacy_path": "note-off-the-page/root.gstudio",
+      "bytes": 2058,
+      "sha256": "a7813af30d199c9812cd2edd01d4a5a89e70df1ee7afac3d79cb87ca478e3b43",
+      "blob": "4901662e228fe031783e9e77c38bdd391eff9055",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "platform-two-sound/README.md",
+      "legacy_path": "platform-two-sound/README.md",
+      "bytes": 2891,
+      "sha256": "e64ec9ec553654bc4adb970cc9531b93d100fc7ba46ec3924955833e7e03c6c9",
+      "blob": "13904550e917530a6b4fb2f9b800d8dc49262d52",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "platform-two-sound/build_reader.py",
+      "legacy_path": "platform-two-sound/build_reader.py",
+      "bytes": 3618,
+      "sha256": "6ce74f2609cf750796bcaddd758f9bff4e28204577b58a8a3e90a31a4cb69b83",
+      "blob": "c31873d610d6b60c548b5613a83e0801823465a5",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "platform-two-sound/check_reader.py",
+      "legacy_path": "platform-two-sound/check_reader.py",
+      "bytes": 2168,
+      "sha256": "b32d1e37bb09c3e656cd018d18e7d1b9b71fdfcdab15306ca7ef11b291088a3a",
+      "blob": "a410d1422076701f28e709217b39c1701f3d09a9",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "platform-two-sound/make_sound.py",
+      "legacy_path": "platform-two-sound/make_sound.py",
+      "bytes": 3569,
+      "sha256": "0fa815a929ca216f1b119d0e0b794a1edbbfbe69de1f00fc6d4232308074dbd6",
+      "blob": "17e0f6d621a3d1f6ce1202dc46554f1364c5a517",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "platform-two-sound/platform-two.gstudio",
+      "legacy_path": "platform-two-sound/platform-two.gstudio",
+      "bytes": 1099,
+      "sha256": "f27c0e30f8550d8cb265f8d046d36d445fa436d7a4b7916d9441c7b14672e5b0",
+      "blob": "9fcb238d1b01f723ae4af1d212341d6f883daac2",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "platform-two-sound/read.html",
+      "legacy_path": "platform-two-sound/read.html",
+      "bytes": 19290,
+      "sha256": "e160263542795f53a4ce0e58a216d2448bfda841bea7667d9d0d431e3a32c16d",
+      "blob": "6cb0c584a74773537aa7802231de267676ae384a",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "platform-two-sound/sound-a.mp3",
+      "legacy_path": "platform-two-sound/sound-a.mp3",
+      "bytes": 5516,
+      "sha256": "c48307a7fed12ab8cfe18fc853937ff92425bf10a1e17b3c4eeafb09bbb07e59",
+      "blob": "fbc824cce7115f62d3266bcc22b8e785f5aee13e",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "platform-two-sound/sound-b.mp3",
+      "legacy_path": "platform-two-sound/sound-b.mp3",
+      "bytes": 5516,
+      "sha256": "0cbd111c3856b838b6fce3c225bf13b7da53c1c16470f7d076eca7c9d96aa402",
+      "blob": "fefcaab19cda0a34f43d740a2b6d63e87db1cad4",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "pond-clocks/README.md",
+      "legacy_path": "pond-clocks/README.md",
+      "bytes": 2957,
+      "sha256": "e24a9947f9be08723a2a854662ec6922e269acdf1ef6255397f4a23560664a6f",
+      "blob": "c758eb886b923d6915d6067c26a9ad173e14a21c",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "pond-clocks/build_clock.py",
+      "legacy_path": "pond-clocks/build_clock.py",
+      "bytes": 1104,
+      "sha256": "a8b44590a9c94fd7215c8da38fd08b9ca0bbf27a6050d03474183f3fc32f1207",
+      "blob": "212a11968601cf96eeed5dd17248d5591a4a86f0",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "pond-clocks/check_clock.cjs",
+      "legacy_path": "pond-clocks/check_clock.cjs",
+      "bytes": 1733,
+      "sha256": "a2036b461e6054c4d320efaafb9f72f8c7efaf60c22f77343846cfc86771b16b",
+      "blob": "bdfc088cec442ed3abc4c35c4649b8b09f2f9bf8",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "pond-clocks/clock.html",
+      "legacy_path": "pond-clocks/clock.html",
+      "bytes": 82090,
+      "sha256": "fe7bdc100454d5b0c63ef2bd268b00c87b65de9041c1d109e1ac4420fcee7064",
+      "blob": "3c700ab4e5a4d8c131674c876d23c32073301721",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "pond-clocks/clock.template.html",
+      "legacy_path": "pond-clocks/clock.template.html",
+      "bytes": 11194,
+      "sha256": "3d8cf28eb1baa551a4611c8877ae8da4cd37173fdac1bf13e68ef730e0c2fbdf",
+      "blob": "bf1606252d5dffda93cbc255312b10d037a25feb",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "pond-clocks/score.py",
+      "legacy_path": "pond-clocks/score.py",
+      "bytes": 4343,
+      "sha256": "f0eb7f659db4dd72ffd8a9037451ee9a5c1d750cb6183034b4d4973dd9edd2a5",
+      "blob": "d98391ded96993a9346d531c54cda4a60c84f6fb",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "pond-clocks/three-clocks.gstudio",
+      "legacy_path": "pond-clocks/three-clocks.gstudio",
+      "bytes": 1353,
+      "sha256": "a0bf6492c9bc74760fe219f1afb09fd5d23249c1455f1f01234ddcd031e9c4ad",
+      "blob": "c72ba256638f5c128975a1fa7fe34078ec88af03",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "pond-clocks/three-clocks.mp3",
+      "legacy_path": "pond-clocks/three-clocks.mp3",
+      "bytes": 53036,
+      "sha256": "aa49ef9ba2ab0f3c6e2165db89365f36d59fcbe5c736395e4278e84be8340b62",
+      "blob": "743d29c6bde98f3b9ffb24cb5a087ac5622e9bcd",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "quiet-ui/README.md",
+      "legacy_path": "quiet-ui/README.md",
+      "bytes": 1242,
+      "sha256": "feb39af146d02eb80e98b2534f332343d0cb94d8b92c939629c57ed47c27da86",
+      "blob": "3d2f7140883a00330cde7d4ea873eb2ce2065d89",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "quiet-ui/accept.gstudio",
+      "legacy_path": "quiet-ui/accept.gstudio",
+      "bytes": 913,
+      "sha256": "b832eee363ecd2ca333ba7fa5c8a9e61df7b4985ee8e75d92c166ea426d6d46b",
+      "blob": "54894eb69a8d64b9f5c2999b19b3b2b57260d360",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "quiet-ui/accept.wav",
+      "legacy_path": "quiet-ui/accept.wav",
+      "bytes": 35244,
+      "sha256": "a6468618782271c247ce44725f8f813bd30fd26deb73e5f368d5b12b787378ac",
+      "blob": "17002697f8057f38e9ded16707768579f28c6a3e",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "quiet-ui/build_kit.py",
+      "legacy_path": "quiet-ui/build_kit.py",
+      "bytes": 2617,
+      "sha256": "181c2ee5591b99dc430d7fd62e368489074c76b2b6371d4524835e8487b8196d",
+      "blob": "ff99413e117b475117e73debe054ff7e421762ab",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "quiet-ui/manifest.json",
+      "legacy_path": "quiet-ui/manifest.json",
+      "bytes": 847,
+      "sha256": "308cc6802a7d1a0867533ded51d25c45352fd51e5225f225b06de9617d607048",
+      "blob": "6ba444a8ab472123fd9aa9551add00602ac1f13d",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "quiet-ui/reset.gstudio",
+      "legacy_path": "quiet-ui/reset.gstudio",
+      "bytes": 914,
+      "sha256": "beeb72aaceaf285b0ebe87ecb34085e58fa7c84aed53d7a4fafb427d6abd33dd",
+      "blob": "5f67916eef637e16b0dc5e336b29a19b9ba52898",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "quiet-ui/reset.wav",
+      "legacy_path": "quiet-ui/reset.wav",
+      "bytes": 28204,
+      "sha256": "6767e2725612dc323fbb764b7a5e546e5397b907f1ce0b57b267e60c11a2ad64",
+      "blob": "b0719bb6721a205a22714c861271afef3a788b87",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "quiet-ui/select.gstudio",
+      "legacy_path": "quiet-ui/select.gstudio",
+      "bytes": 877,
+      "sha256": "cdc37e81e0dfa3034ed112282240864fd1a5511578fe99408ce7cb28602bd864",
+      "blob": "925fea6c4b86967ed5c65d8d9b52cd190ba5647d",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "quiet-ui/select.wav",
+      "legacy_path": "quiet-ui/select.wav",
+      "bytes": 14764,
+      "sha256": "4aab8effaa5e05bd96666c8ebb8856f86b04f5eaf3b8bf00b77b6684a8651b4e",
+      "blob": "f55c4463440d2992bf334f8483bf97fa71125d0d",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "quiet-ui/swap.gstudio",
+      "legacy_path": "quiet-ui/swap.gstudio",
+      "bytes": 898,
+      "sha256": "8c8ed54214b434a1f8e182f4dd5569560f9f928ffcde7143ce6d9511f8ee6efb",
+      "blob": "4eae7c59caaa37809ab97100331197324659c56d",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "quiet-ui/swap.wav",
+      "legacy_path": "quiet-ui/swap.wav",
+      "bytes": 21804,
+      "sha256": "9c0d75f59c0a7c1f8911e045874700caa5e5e0161d73a793354adf44472d4382",
+      "blob": "bc9fc24d4cf696aab7889d33564df9cf7736ed53",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "reed-study/README.md",
+      "legacy_path": "reed-study/README.md",
+      "bytes": 1645,
+      "sha256": "4e19caaa1997408c6b71a567a90e1d8d3c59a059728c24a6648d6b97e3344fb3",
+      "blob": "eb1cae7888c7a60fca8273eedd034ff43b045fa4",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "reed-study/build_listener.py",
+      "legacy_path": "reed-study/build_listener.py",
+      "bytes": 1174,
+      "sha256": "80593311bdf365e3cb08888efc70df3ed00d9fe7d2f728963bd42402e1573810",
+      "blob": "fbd0a7277940f2d8066f60fecc469b88478edb0e",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "reed-study/check_listener.cjs",
+      "legacy_path": "reed-study/check_listener.cjs",
+      "bytes": 2429,
+      "sha256": "83ac03da5b3b8612f40abc3a6e22661e32804f02cfa873d1056c65aa1b9b5d76",
+      "blob": "f3d2edfd0f8c685abe07f953afee000fc84ee7bc",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "reed-study/equal.gstudio",
+      "legacy_path": "reed-study/equal.gstudio",
+      "bytes": 1422,
+      "sha256": "e42998c4bafed75c9cfeac989888df50156295ffbe279973f9679efb1aea02da",
+      "blob": "4721f2e45555930ab64b7089cb87dd3d0fb9aab6",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "reed-study/equal.mp3",
+      "legacy_path": "reed-study/equal.mp3",
+      "bytes": 48476,
+      "sha256": "bec4b43b7dd4985cd5b6e5e878fd1560e80cc166d7d37beb028d685523f6b6fb",
+      "blob": "ebaf0dbb702584cbbab2115eca9bddf6a8124e6a",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "reed-study/five-four.gstudio",
+      "legacy_path": "reed-study/five-four.gstudio",
+      "bytes": 1451,
+      "sha256": "ebb42c1ab685e7201f9e2a8112455cc0e132c62f44b6559a735b9b7639c099b8",
+      "blob": "9af9d91bb731c06638ea35de021e6463971c5d6b",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "reed-study/five-four.mp3",
+      "legacy_path": "reed-study/five-four.mp3",
+      "bytes": 48476,
+      "sha256": "428bf057052a2170669647050dd834c0207a4e82f9642e0011db70d672a06f5b",
+      "blob": "941f6c4d37e6b3bf9df59e79e5b998610dc1cd2e",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "reed-study/listen.html",
+      "legacy_path": "reed-study/listen.html",
+      "bytes": 137682,
+      "sha256": "e698faa3a36ce31d67634e74049fd96f303e2a5589d86bcd3b9d146b450e41b6",
+      "blob": "1352d6d488f6207a3545f59c3ec5c4dd4470a850",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "reed-study/listen.template",
+      "legacy_path": "reed-study/listen.template",
+      "bytes": 4873,
+      "sha256": "13134f5e14024eeffa37ecd2a03f7b59e4a1a19a892723f8cb6ffc619ceaae72",
+      "blob": "8b9c18fb4d3bff295f6162502c35cbc25f72e67d",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "reed-study/score.py",
+      "legacy_path": "reed-study/score.py",
+      "bytes": 4653,
+      "sha256": "8157b6f5a04c58afff8073dc84b8daf748dcc179d3cbad8ac811c0e49582dd15",
+      "blob": "efa318d773eeb21d6fe9324834aa574af408b4d6",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "relay-at-the-reeds/README.md",
+      "legacy_path": "relay-at-the-reeds/README.md",
+      "bytes": 1607,
+      "sha256": "79486b1e69ffab88c371b19b1f3cc9ffd74dad2dba059be5c8c4cd2ecad1dbbc",
+      "blob": "04d592e1594bea6ac1baeca01945dcb6f15d5097",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "relay-at-the-reeds/build_listen.py",
+      "legacy_path": "relay-at-the-reeds/build_listen.py",
+      "bytes": 2353,
+      "sha256": "d80dcd8a2552222271aac3cfbbc9ca9b7d92873d12ec728f3e831a49259e587e",
+      "blob": "6c7afa5c762ddd0aa5db23336c36af5829766d14",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "relay-at-the-reeds/check_cuts.py",
+      "legacy_path": "relay-at-the-reeds/check_cuts.py",
+      "bytes": 2227,
+      "sha256": "902d7f1a7ccc0385d7f5d128a37df363cbd6e9b5451464772dac0826f5d33053",
+      "blob": "9ca275d69d4490687833b537ca06990c520dad4c",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "relay-at-the-reeds/listen.html",
+      "legacy_path": "relay-at-the-reeds/listen.html",
+      "bytes": 376554,
+      "sha256": "c1da449c66f277bcf5c1704c48b2aed162b97ca47ddd741f9025602e03f6d0fb",
+      "blob": "059494e4366dc18a059ff568574b7a8cbefb7f94",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "relay-at-the-reeds/listen.template.html",
+      "legacy_path": "relay-at-the-reeds/listen.template.html",
+      "bytes": 9996,
+      "sha256": "2e42f6c5c141015126760dfaca9e569da812a77eb1175708b284352685b1c54f",
+      "blob": "fbe3d0be8d80cccb59da79b2c8a8f6600b6688f1",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "relay-at-the-reeds/measurement.json",
+      "legacy_path": "relay-at-the-reeds/measurement.json",
+      "bytes": 5604,
+      "sha256": "418e6f5c2cc38164022ca7adb2030464277f70721c00a33642055fcb74d791a2",
+      "blob": "29b65a22a4e33d2f7c0f6563fa229582c2fffedf",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "relay-at-the-reeds/reed.flac",
+      "legacy_path": "relay-at-the-reeds/reed.flac",
+      "bytes": 69465,
+      "sha256": "2ef3306a77bc912184eca3896490969d744a69bd03b2648419fac6fc229698fe",
+      "blob": "018b7d1320e0042abdd616571b9e6cec90e5b991",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "relay-at-the-reeds/reed.gstudio",
+      "legacy_path": "relay-at-the-reeds/reed.gstudio",
+      "bytes": 1180,
+      "sha256": "cc608220e3869ff6597c5642a9f6562778cbd2c1893b10666afb9d731503c9b8",
+      "blob": "23c527819e0d4878017aad7d38ccda6b318ae452",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "relay-at-the-reeds/relay.flac",
+      "legacy_path": "relay-at-the-reeds/relay.flac",
+      "bytes": 129614,
+      "sha256": "c8301bfcd17b6ba01eaf2489d6cdbcc6fb8607a9073235212d305c22b2e356ee",
+      "blob": "1d8c7aff19fe322dab2b53666d95bba7a7b883c5",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "relay-at-the-reeds/relay.gstudio",
+      "legacy_path": "relay-at-the-reeds/relay.gstudio",
+      "bytes": 1270,
+      "sha256": "8ef29dd0573bb8d268c4a6a925b54448f13c6f78819d2509c3e4365a7e506ef9",
+      "blob": "2a407aee05798939430b88d32bef646abc44f0a3",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "relay-at-the-reeds/score.py",
+      "legacy_path": "relay-at-the-reeds/score.py",
+      "bytes": 4529,
+      "sha256": "56bbca4ccb0fb4290dc8852d9ed0a1178775d3733c217245a48d67403404fdd6",
+      "blob": "fbd26bbba96e5e858fce2ad062957d26787a5346",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "relay-at-the-reeds/wood.flac",
+      "legacy_path": "relay-at-the-reeds/wood.flac",
+      "bytes": 72744,
+      "sha256": "de287c659e99293f312b592515cdcb4679daa23f6d68b07e62b8c86c77153572",
+      "blob": "93528a7bfd038afb613f27aa9cf59d6ddd9d2223",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "relay-at-the-reeds/wood.gstudio",
+      "legacy_path": "relay-at-the-reeds/wood.gstudio",
+      "bytes": 1192,
+      "sha256": "6646f13ef66289f6435735f5d9d12abf5b7a6b75b9075664b1238b8472d779db",
+      "blob": "c8930393d98a81764cdf87ef66b4fed6f70b624b",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "room-for-the-squeak/README.md",
+      "legacy_path": "room-for-the-squeak/README.md",
+      "bytes": 3258,
+      "sha256": "999abccb7c8339480dde865c51e40f17afbc342b753ed30cfd3c89cc49ac9098",
+      "blob": "d4b93add7cd15a9d242d2ee525c358e0a2acc03f",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "room-for-the-squeak/draw-waveform.py",
+      "legacy_path": "room-for-the-squeak/draw-waveform.py",
+      "bytes": 3277,
+      "sha256": "2532388c369a4b62e681e606097978bb054d819e66bbae4133a04a386e095366",
+      "blob": "2f3f78f25ef45f13757fbdab75786aff53f96951",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "room-for-the-squeak/make-audio.py",
+      "legacy_path": "room-for-the-squeak/make-audio.py",
+      "bytes": 3528,
+      "sha256": "406e87ea286baaeb24c58995458e3355f3da1d4284c43c6e5af47b468cdcbc2c",
+      "blob": "a65174a41cacbf682b7de0ca4ca92528448d0b81",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "room-for-the-squeak/pause.svg",
+      "legacy_path": "room-for-the-squeak/pause.svg",
+      "bytes": 4173,
+      "sha256": "4cb45a01602fa527df5488ca912ca74681a43e9f6d1d7eea0584e7ad3ec12115",
+      "blob": "b1c5ae73cbc3bd469f13daa13b1181547b82c5ff",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "room-for-the-squeak/trimmed.flac",
+      "legacy_path": "room-for-the-squeak/trimmed.flac",
+      "bytes": 17667,
+      "sha256": "e8899e1968f06a749ad4278932972f04dbd875f48013c0d6d9f19aa42e730582",
+      "blob": "c1e9e286781eeda436e1e15786d19a86b79dfb04",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "room-for-the-squeak/trimmed.gstudio",
+      "legacy_path": "room-for-the-squeak/trimmed.gstudio",
+      "bytes": 79741,
+      "sha256": "4088b345bdedcc4cb52ce101fed581af67933016be676974f61534f9c71c9e20",
+      "blob": "d7e618e7a7038da20f66c68840455f60b7a078cd",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "room-for-the-squeak/with-the-wait.flac",
+      "legacy_path": "room-for-the-squeak/with-the-wait.flac",
+      "bytes": 18037,
+      "sha256": "8fa17b7def895acb06436472c17aeacbe386e5d9b2aae5e79322c4f356fbb351",
+      "blob": "137cbfa27a38f063ca8051c7e1f0db7c968631a1",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "room-for-the-squeak/with-the-wait.gstudio",
+      "legacy_path": "room-for-the-squeak/with-the-wait.gstudio",
+      "bytes": 79777,
+      "sha256": "84c8c3d661f182cdf3ee3c0377a8e2d08ff676ef687feebb738a380279cfd572",
+      "blob": "202f788ce222b6b0e55c3f7bca1aa543c133d7a7",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "room-tone/room-tone-transcript.md",
+      "legacy_path": "room-tone-transcript.md",
+      "bytes": 759,
+      "sha256": "14058d15125b2b1f05d510cd75c8a79098345a21d942ea84ea3dbf1c55a6b1e2",
+      "blob": "c856a61ed70a82c625fc4a0c214d77ce456a87fa",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "room-tone/room-tone.svg",
+      "legacy_path": "room-tone.svg",
+      "bytes": 20310,
+      "sha256": "ca93eb4ca51d2db17b5ec6bbd43894ea8936bf76d34d1e35244d0cbf85db43f5",
+      "blob": "9703bd9bfe6df6e94cf6a20ac71a5ac070e3cbf2",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "room-tone/room_tone.py",
+      "legacy_path": "room_tone.py",
+      "bytes": 5518,
+      "sha256": "fade59bf2f4028fd10bbe3a32d97c05dbcd66b207ac722b0a31bb64836fa6ddf",
+      "blob": "964289f782dd94aeaa6e3fda0f46070c4d081fdb",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "same-gaps/README.md",
+      "legacy_path": "same-gaps/README.md",
+      "bytes": 3104,
+      "sha256": "4b7cd60560126fc6b791d633737332a662b6e7f73bfa932b508368942186383b",
+      "blob": "24723390b4ad1428c5b98c710762f89783b4d234",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "same-gaps/cut-and-count.pdf",
+      "legacy_path": "same-gaps/cut-and-count.pdf",
+      "bytes": 9613,
+      "sha256": "0b7166a42a1397010cef34cd9490db1947b33b7a89d2e206e8b683ccfe395806",
+      "blob": "f22d4fe81c0929e4977094347719f8020fe58f41",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "same-gaps/grooves.py",
+      "legacy_path": "same-gaps/grooves.py",
+      "bytes": 3005,
+      "sha256": "70d45fffb60eccbc5b3477be480ab7db848b1c88b96c64bdcb6af140f1f2964c",
+      "blob": "c7b73d76b952c462cbd1de7d692fbe1c6e93d8b7",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "same-gaps/listen.py",
+      "legacy_path": "same-gaps/listen.py",
+      "bytes": 3591,
+      "sha256": "edbda7b774e46b8b428036c0a4eae1e460cdd8476303d1a2d2b45e22aea53679",
+      "blob": "8b174d360b11cc120da35663cab7f42e309706ec",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "same-gaps/make_worksheet.py",
+      "legacy_path": "same-gaps/make_worksheet.py",
+      "bytes": 5251,
+      "sha256": "3004ec6aa98ad6a01d8c4097809bd95092dfded648f731e742d7f9b2c62933dd",
+      "blob": "075ba2e24e44f28970f678d39a9fe8d98edcfffa",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "same-gaps/same-grooves.flac",
+      "legacy_path": "same-gaps/same-grooves.flac",
+      "bytes": 55009,
+      "sha256": "04009cd432c23b51b94cc1135d91120974e4da4d413dc0cc42c602bde166d727",
+      "blob": "cf3b7288ab33ad479cdfbea206e885965245bc36",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "same-gaps/same-grooves.gstudio",
+      "legacy_path": "same-gaps/same-grooves.gstudio",
+      "bytes": 4158,
+      "sha256": "913f94035377529de1f2850eb7e4e58800775b9f7443fb3158c4efacb23c3249",
+      "blob": "8f81ae6ec14d498c392b1ff9cbbc4b80c9b762ff",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "same-gaps/strip_diagram.py",
+      "legacy_path": "same-gaps/strip_diagram.py",
+      "bytes": 2732,
+      "sha256": "41869c835938e2553e0c3208e5e574d5f299bcd19f1c0c54540dfabe37afe9d1",
+      "blob": "14c2ad53351f37686e34985ca9530a4cda617e00",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "same-gaps/test_grooves.py",
+      "legacy_path": "same-gaps/test_grooves.py",
+      "bytes": 2958,
+      "sha256": "8500d0e6027815168c874107f5c0c614ae9518f087a5224afd910f530eaf50a4",
+      "blob": "fe77340f64e8312895f6f93c2afbc5c1d9f94f53",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "same-gaps/test_third_tap.py",
+      "legacy_path": "same-gaps/test_third_tap.py",
+      "bytes": 1876,
+      "sha256": "e04eebc13981243b17dbdbd3fc3db3201ab86a239b035ea4357f4e25e2da9e80",
+      "blob": "a53889eb8e4645b0bd72d3b4d878e6a343ef700d",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "same-gaps/third-tap.md",
+      "legacy_path": "same-gaps/third-tap.md",
+      "bytes": 2597,
+      "sha256": "6494471b795b5889e63cdf9fed5c58495972f61c93e2550f540b4282cfd15b80",
+      "blob": "50f5612a242ec4d81bbead116cc7d7dbbd93c5a6",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "same-gaps/third_tap.py",
+      "legacy_path": "same-gaps/third_tap.py",
+      "bytes": 2660,
+      "sha256": "81ac153e0400ecd385235aa3979fadff3829ca813779f9e2c3e6ce8199d547b7",
+      "blob": "43c79022bca4372b9024ac38273cb45441dfd0d1",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "same-gaps/verify_worksheet.py",
+      "legacy_path": "same-gaps/verify_worksheet.py",
+      "bytes": 2139,
+      "sha256": "8330a66a662db406412345018ebb1052f008a99cf77458886cf9fd2fad2fef67",
+      "blob": "bb66766d09dcb894e26e45ee33ba7c4e30695c3b",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "same-gaps/wrap.svg",
+      "legacy_path": "same-gaps/wrap.svg",
+      "bytes": 2908,
+      "sha256": "56e40d8375f2fde6dd81ea85925cf202af841c209c43f8446f1796d32d511e96",
+      "blob": "a4172a04420fdd667fb46c8971ec515c5620b83b",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "same-six/README.md",
+      "legacy_path": "same-six/README.md",
+      "bytes": 1916,
+      "sha256": "5c17c8fde610aef247e42db36bd1f9506b0f7bd213c4f1823b2cdbf8d7b4fa44",
+      "blob": "3a8e60a94565cae3079e1a6f14ae447482245d39",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "same-six/build_desk.py",
+      "legacy_path": "same-six/build_desk.py",
+      "bytes": 824,
+      "sha256": "04f6c9bf7f8f5e539b72286398a895c9f6db9bad197e36e5b6ac5d6069793cd2",
+      "blob": "c598eaf4071acd09b97fd02acd00146e6be084f0",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "same-six/compose.py",
+      "legacy_path": "same-six/compose.py",
+      "bytes": 3944,
+      "sha256": "d4d64f412ff0ea062396a5e34edf72396d170ecee21eca649c75b86f4a9b4e1a",
+      "blob": "3ece3dceb345b0ae0ffdc1b40ee1ddea70f7414f",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "same-six/listen.html",
+      "legacy_path": "same-six/listen.html",
+      "bytes": 358372,
+      "sha256": "bb8f2b3c95f46a233b230057a500db89d1eb0c04013d6a2719e5ea5a8552c849",
+      "blob": "1fba29d4286b2ba70bbb05a82d581f3fc2f1e42c",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "same-six/listen.template.html",
+      "legacy_path": "same-six/listen.template.html",
+      "bytes": 7060,
+      "sha256": "582030376aed5809b21960949f5d811e22711f05e0d9540f19ad41c4de6afdd8",
+      "blob": "a03ad2f5fc5c5d8aefcac6b977dd8bc84df81d6d",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "same-six/measurements.json",
+      "legacy_path": "same-six/measurements.json",
+      "bytes": 392,
+      "sha256": "a712d30ac21a1fe031b85ce9fda5b9fb8f769b45f5020fb34fefa7ed5acb79fd",
+      "blob": "fe0d36133aa74bf51c8ecfc822fa710b2ad5b865",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "same-six/three-steps.flac",
+      "legacy_path": "same-six/three-steps.flac",
+      "bytes": 87938,
+      "sha256": "dc0dbb5e1283c56caa22f4a94945558ba03970c5539c990ae82c6f55fdf3c30e",
+      "blob": "ac0bfa49cf59a4c633c41e5eeb7f19a4e3e037ac",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "same-six/three-steps.gstudio",
+      "legacy_path": "same-six/three-steps.gstudio",
+      "bytes": 9070,
+      "sha256": "555fdaf7766a31758e3c24f5565a7bc33aaa0de658b94d38507dd8eaa02828cc",
+      "blob": "6226d461fb870fda54476ad8cb64f2b3a7a2da76",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "same-six/two-steps.flac",
+      "legacy_path": "same-six/two-steps.flac",
+      "bytes": 87996,
+      "sha256": "b4f11e60d214cc7017079cf55977dc057caed2ab56c378259f826f95034e85fb",
+      "blob": "13d03003c1b4da1b6faa96883a548aeb191cfba2",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "same-six/two-steps.gstudio",
+      "legacy_path": "same-six/two-steps.gstudio",
+      "bytes": 9006,
+      "sha256": "08e608cc009a05f0aba4e40b97aa1c81ef585dda64fd04681164228c82310267",
+      "blob": "4f3ec3638079aeed9d592638aedddae849f92233",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "same-six/unmarked.flac",
+      "legacy_path": "same-six/unmarked.flac",
+      "bytes": 87549,
+      "sha256": "cefacbeed9374bd4630b5db8b71eda33abe21b19b5e8815de196c0c252994c88",
+      "blob": "51de3defed4e2ac045b5c762f9d9c615b7dac556",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "same-six/unmarked.gstudio",
+      "legacy_path": "same-six/unmarked.gstudio",
+      "bytes": 2663,
+      "sha256": "91479c66334aa6e1def1de3da978eed8c48fc29030e1bdf7dcaf06d70ce74c54",
+      "blob": "3dd0f3d1761a4ad0e0b149de2e7c5067d9a6cfc7",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "six-steps/README.md",
+      "legacy_path": "six-steps/README.md",
+      "bytes": 1467,
+      "sha256": "9e5f82b33fceceb1f5029ecca8fbcf1331add8f451f0fe653738fbd9ee4472b8",
+      "blob": "99c23b5f65e65ac96569ff14f58c314de5a41232",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "six-steps/build_listener.py",
+      "legacy_path": "six-steps/build_listener.py",
+      "bytes": 1005,
+      "sha256": "e4631d4dfb34df76e05e9dbd75d6273c551a5d28aad64613f9678e06e8936ac4",
+      "blob": "27db8325f8fde457e55f6bdf341d4578ea0c7787",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "six-steps/check_listener.cjs",
+      "legacy_path": "six-steps/check_listener.cjs",
+      "bytes": 3200,
+      "sha256": "39fddef64fff8c03f4d229ebf0cd1a0a52c77f7b5f6a1e183a0f87d94947eba7",
+      "blob": "d596c752bd1c982e6e4d03541541083d4f64ae4f",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "six-steps/listen.html",
+      "legacy_path": "six-steps/listen.html",
+      "bytes": 142080,
+      "sha256": "0ea3209d8f6744af3c37fd1d133edd1e1bc7d63a34f05b31979400580994f9fa",
+      "blob": "5cf6492653c9525fd8b4ad23c29f5481bbcead2f",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "six-steps/listen.template",
+      "legacy_path": "six-steps/listen.template",
+      "bytes": 6607,
+      "sha256": "254b30011ba60b9628523d8847f522458f36b8192bb218fdba69b60a2f684ac6",
+      "blob": "db8d92a49b520492f8dfa5deef439aa03191740b",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "six-steps/score.py",
+      "legacy_path": "six-steps/score.py",
+      "bytes": 5315,
+      "sha256": "7d9170311cff50bf25a1733c8a7681504a1d74ba18e86045427740258bcb4134",
+      "blob": "e200490c1b9a5c5d66147e38c6aca3c576ea994f",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "six-steps/three.gstudio",
+      "legacy_path": "six-steps/three.gstudio",
+      "bytes": 1666,
+      "sha256": "31e27dbcf285d77e117767560f9560bc19e083ddd06e04f07291b3db70d1bb29",
+      "blob": "005b11391e00024974ce6b2ca9bdf185795e5ef3",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "six-steps/three.mp3",
+      "legacy_path": "six-steps/three.mp3",
+      "bytes": 50756,
+      "sha256": "4b42c90753ad17f8991d04d2a417747dda475aa7e5fc37042aa7b0fa5c572672",
+      "blob": "07d9b2d7e5a084f2e74b1d29fdbf2e528055aefc",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "six-steps/timing.json",
+      "legacy_path": "six-steps/timing.json",
+      "bytes": 781,
+      "sha256": "916d99eec7dbed3b4634a12e83d61b7d1eac5cce3d74d508c78c51db8724087b",
+      "blob": "c4ff80b9357132097d9bc1b3a1575b6a65994e64",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "six-steps/two.gstudio",
+      "legacy_path": "six-steps/two.gstudio",
+      "bytes": 1675,
+      "sha256": "dbd1337d84573a7e5bbab31a792f66240568b887d221184c6a43fd98656e4c34",
+      "blob": "0f9072edc396a02a1b68c19f6ece12631ad38977",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "six-steps/two.mp3",
+      "legacy_path": "six-steps/two.mp3",
+      "bytes": 50756,
+      "sha256": "bab78091648cf4970457cd664a0199dbbf2183e37f478f7104c1695bd1c2f02b",
+      "blob": "143542122670ddac6353e88c1f9f764b4292ceb0",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "stairwell-loop/README.md",
+      "legacy_path": "stairwell-loop/README.md",
+      "bytes": 1830,
+      "sha256": "d2249b71dbe496683b14ea7dda46ee688089ec14262590a26729c44b97b7bf87",
+      "blob": "7cba371eb107e916bb9b101bbea2a2f72cd0304a",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "stairwell-loop/build-listen.py",
+      "legacy_path": "stairwell-loop/build-listen.py",
+      "bytes": 1119,
+      "sha256": "fc3f2426203383aa946a1fc5aac6bed8415b92fab3d17c254abc839c6a292fc4",
+      "blob": "afff62a0bc7b0dd22c352a21da9dea942ff1ead1",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "stairwell-loop/down.flac",
+      "legacy_path": "stairwell-loop/down.flac",
+      "bytes": 35734,
+      "sha256": "aca2f1d688c8031c175c0d72b5bd23148bc91c695b825108dca0ee53156485c5",
+      "blob": "7007405630a888b6297c53d9ad351a3dd9d74d35",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "stairwell-loop/down.gstudio",
+      "legacy_path": "stairwell-loop/down.gstudio",
+      "bytes": 27232,
+      "sha256": "c3b197205bb6a2e9ac630164921b59d1a0bf9d3c51d46bf58d27a9727f980369",
+      "blob": "ddbfe3bac93b6bbedf83213105de9a846a0e104b",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "stairwell-loop/listen.html",
+      "legacy_path": "stairwell-loop/listen.html",
+      "bytes": 148551,
+      "sha256": "0cfdfcafa8597f81bb25447a87dc6f18f08efd04e21c01fc96fe55a90302f1cb",
+      "blob": "820fb34165253ce76e69c60dafb5c34a7c548c1e",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "stairwell-loop/listen.template",
+      "legacy_path": "stairwell-loop/listen.template",
+      "bytes": 6246,
+      "sha256": "449839738406022cf05b65a71a0cc956eb8f33ed1ae08cbe49dcd88d3f5c9d6d",
+      "blob": "d3f671314ed2d45fad43515be5a55467cdd5a2c9",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "stairwell-loop/measurement.json",
+      "legacy_path": "stairwell-loop/measurement.json",
+      "bytes": 7263,
+      "sha256": "55c142ddd9fd76122f478a45749c6ae5ba9afd9d94b5d4d28c4a30e8dcbded77",
+      "blob": "22c22625ee2a45b0a842569e86f0d523411b41dd",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "stairwell-loop/plain.flac",
+      "legacy_path": "stairwell-loop/plain.flac",
+      "bytes": 34017,
+      "sha256": "0bdaca049e09541156edcd462d742ff5b367ccbe50b33b7b7bd2703e69e275ce",
+      "blob": "1eb8458ca5a5fc0dc75fb96f833fd642173fc122",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "stairwell-loop/plain.gstudio",
+      "legacy_path": "stairwell-loop/plain.gstudio",
+      "bytes": 10444,
+      "sha256": "aa22b231d86d10eb6c12b6fbe3efaa34dfd57ba380d64e65b9e2be74b39f975f",
+      "blob": "b2fc5f5adeadba808853313a1d71aa5485917fb4",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "stairwell-loop/score.py",
+      "legacy_path": "stairwell-loop/score.py",
+      "bytes": 3169,
+      "sha256": "841037d0260ab1c336ae4cfdc452e16a1a1d393daad272bdd1d407aa29542f76",
+      "blob": "8ecbe5016b54782e9fe9d62a085c9e536f76e4f1",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "stairwell-loop/up.flac",
+      "legacy_path": "stairwell-loop/up.flac",
+      "bytes": 35546,
+      "sha256": "806373ba8df1151b0fd65fb4b065960c98c8f48438da5ea72da354205acebbd0",
+      "blob": "7b8e7ba87ac85d4aa04cfd96fe26b2ca23cd8941",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "stairwell-loop/up.gstudio",
+      "legacy_path": "stairwell-loop/up.gstudio",
+      "bytes": 27153,
+      "sha256": "09b780067824708a7420ce5278b160d493216029162d0ec860d4d1e7ac7331a9",
+      "blob": "529bd06d401e25c72a4715e80b89fb95779e2ef6",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "still-reel/README.md",
+      "legacy_path": "still-reel/README.md",
+      "bytes": 2395,
+      "sha256": "b48e992073e8af2783e8b2f105b039df0c697f1b2b80ec2c8b8a32f4dc9b18de",
+      "blob": "cd1e16b2f324c603f2b3b8aef4902942603509db",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "still-reel/build-viewer.cjs",
+      "legacy_path": "still-reel/build-viewer.cjs",
+      "bytes": 1139,
+      "sha256": "e7219323e7d27deae4df237a4b607ee4660fe8e0958b79fdc6c8d81c893f66f4",
+      "blob": "9856c98341128cc8827f7c3ac922b1cb6cf8a677",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "still-reel/check-viewer.cjs",
+      "legacy_path": "still-reel/check-viewer.cjs",
+      "bytes": 3089,
+      "sha256": "a5e0317dc232b6f2c6c973a2a8bde3b888c3ab75496e6c5e49eea478d722720d",
+      "blob": "f600217ffcba04edd2628895d5eb3ec222f8e222",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "still-reel/check.cjs",
+      "legacy_path": "still-reel/check.cjs",
+      "bytes": 1204,
+      "sha256": "0d941af4169217d268c5bb876b3517548fc217ba91ae66b827bc2cec50877e04",
+      "blob": "1762c2073310638fc4ffd8fe8a6a42f855937617",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "still-reel/contact-sheet.svg",
+      "legacy_path": "still-reel/contact-sheet.svg",
+      "bytes": 7606,
+      "sha256": "b287145f81e20fb31241a199dcadc50a22e505a5c50d077a8478589d83f0855d",
+      "blob": "f61fc4e35eabff46339ecb1447b4a012a83f5b35",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "still-reel/draw.cjs",
+      "legacy_path": "still-reel/draw.cjs",
+      "bytes": 3016,
+      "sha256": "418484dd1041fb4b647466d0ac61957edd31daa5e442f605cf2afd28cdba0eaf",
+      "blob": "435a37f6e08ac706fd1b3b278f4e2d778222382f",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "still-reel/music/README.md",
+      "legacy_path": "still-reel/music/README.md",
+      "bytes": 1150,
+      "sha256": "00bcedebef0ee7a12b568d6f366b2f8b2e72192577e970b193c0a731d17fb365",
+      "blob": "20385207f70fa2d14b78f983690674b67e6838a0",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "still-reel/music/between-exposures.gstudio",
+      "legacy_path": "still-reel/music/between-exposures.gstudio",
+      "bytes": 1887,
+      "sha256": "157d68c7e9f42838235e33889054e19ce64b93b7aeeae693e027d5c1979a4f5b",
+      "blob": "87ec5f4c2a0e7624ee955a401212f10a0922c029",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "still-reel/music/between-exposures.mp3",
+      "legacy_path": "still-reel/music/between-exposures.mp3",
+      "bytes": 91052,
+      "sha256": "dc7b644d657a0fa763b22820cc58ca4cfd1b2e12ccc02715bf18316335d7b567",
+      "blob": "e5fc82065e54a22def4806f59a44cd18dd42c71c",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "still-reel/music/score.py",
+      "legacy_path": "still-reel/music/score.py",
+      "bytes": 3760,
+      "sha256": "b0e451789ba36c6551c8bbe115fc372b65d2f2cd47223801c17093f14cbe6be3",
+      "blob": "d4585c8ba0cdfb7bfb7ef27fb663d02e61399732",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "still-reel/reel.cjs",
+      "legacy_path": "still-reel/reel.cjs",
+      "bytes": 975,
+      "sha256": "01167b39c02f3156c933c37ddedfcf07be1adbfcbf07c20d977584845f499f79",
+      "blob": "da023600d93f5251c0b6ee0b1a89835345baabbc",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "still-reel/viewer.html",
+      "legacy_path": "still-reel/viewer.html",
+      "bytes": 9302,
+      "sha256": "b8216c58eeaccdaa763e8cbe9f740c92a25dfea80f54602c34858b6eb7877c15",
+      "blob": "e32cbb1adec469951990bcd1377cd66a7ac4ee45",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "still-reel/viewer.html.in",
+      "legacy_path": "still-reel/viewer.html.in",
+      "bytes": 4192,
+      "sha256": "a925111fc8eacd1ed74b58c00fbb16c72d9bab09c6347fea3073710761095445",
+      "blob": "038e56c5c9d4516954feb1d2d70832df17be2d96",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "still-reel/viewer.js",
+      "legacy_path": "still-reel/viewer.js",
+      "bytes": 2348,
+      "sha256": "937ad5a74aca8626161b085618807aa3f090b95216edff3cc226c89bf017124e",
+      "blob": "003ea2ddda1c669b7cff6e3042f7f8e75948ce2b",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "tap-ladder/README.md",
+      "legacy_path": "tap-ladder/README.md",
+      "bytes": 1429,
+      "sha256": "9b8d406314fd5f67a4b91940c02a8433cd01059937a2c3bb97a7fcb08081a031",
+      "blob": "ca08f1787312d5f2cb887fecb4e8bfeec34a16f6",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "tap-ladder/build_listen.py",
+      "legacy_path": "tap-ladder/build_listen.py",
+      "bytes": 798,
+      "sha256": "4fe4c16beefe4ef4677875cd20d8e83e3e5fbe971c2b1750bf646c6c6c949030",
+      "blob": "2e3bb81a4c14c677fb15f9f84010c5a6ce788799",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "tap-ladder/check_listen.py",
+      "legacy_path": "tap-ladder/check_listen.py",
+      "bytes": 1425,
+      "sha256": "56b09e6a1389c2656796fbcfcf1f3e44ed26de7ade31e768e5fadd8787ba26c6",
+      "blob": "a6558870b22d223871c5df836870426395664b0b",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "tap-ladder/ladder.flac",
+      "legacy_path": "tap-ladder/ladder.flac",
+      "bytes": 47062,
+      "sha256": "fb9d22e57d2c43e6e186c12aa3233179c3992d851978fce8e3a16123e1738a46",
+      "blob": "800330484544741b2717dd72f92eb199bab366a0",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "tap-ladder/level-matched.flac",
+      "legacy_path": "tap-ladder/level-matched.flac",
+      "bytes": 41708,
+      "sha256": "09518eacc9e3dd3bdfbd6560573def5e0a38fa5332784bfa2f5386e74dc59725",
+      "blob": "fbf924a5485c63eb44bb377bbb161b62b8ce5487",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "tap-ladder/listen.html",
+      "legacy_path": "tap-ladder/listen.html",
+      "bytes": 126778,
+      "sha256": "7fcc38945557ea204c159e64e1094e1c3599ab4334166653a7124be4010dca44",
+      "blob": "1a5a5a3384f77db4d97ca7274031cb62f313a57d",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "tap-ladder/listen.template",
+      "legacy_path": "tap-ladder/listen.template",
+      "bytes": 7168,
+      "sha256": "80d5b66c5343b38fe1eb5c24e310a332a1433321bbe3fc91e8977e11330d665c",
+      "blob": "444f10c1e1bfe8faeec67548df79cf248dd2a10b",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "tap-ladder/render_study.py",
+      "legacy_path": "tap-ladder/render_study.py",
+      "bytes": 5449,
+      "sha256": "f8dae3696cb03b372572631160e509c85f7aa368374c3db87bf0a897c2bc7994",
+      "blob": "747538d1bd4c8c730fdeed4351539961b385e263",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "tap-ladder/study.json",
+      "legacy_path": "tap-ladder/study.json",
+      "bytes": 1664,
+      "sha256": "d5f953551c30e6e3b9d66ccd7f267134a41091ad911a7707d3d9bdb99fe1a813",
+      "blob": "b3f4b4e1558bff43c8dc8ae3c74d55853c07d60e",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "tap-ladder/tap.flac",
+      "legacy_path": "tap-ladder/tap.flac",
+      "bytes": 8433,
+      "sha256": "82c9880d8b1c21da46538fc893b74043a3ba47a7414be9a5131e59cf6a35fea1",
+      "blob": "0ede7ac571e0853a6d8892c5489b0bf254bc2be5",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "tap-ladder/tap.gstudio",
+      "legacy_path": "tap-ladder/tap.gstudio",
+      "bytes": 896,
+      "sha256": "86fb66cd4c8ba44b4f60e178449054e86b8e291d867d8aa21b92301ec07d9cf0",
+      "blob": "e763cd69414a1f5032e51ef97114e96e964d415d",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "three-knocks/README.md",
+      "legacy_path": "three-knocks/README.md",
+      "bytes": 1929,
+      "sha256": "72c1050ea3b694f5f8ff417caceaca8d4828b7e0689d2274ef496ea631d82e62",
+      "blob": "faf315db6e636b36a83f77f002155c2dc924053b",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "three-knocks/build_desk.py",
+      "legacy_path": "three-knocks/build_desk.py",
+      "bytes": 1086,
+      "sha256": "76ed69762fa8c96410fb2f2d04dd61f0a557e904fde90785aa4c75c2b3ef1e85",
+      "blob": "1f96ed9b496c41f2e8755220d6b6c7845c7bf412",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "three-knocks/compose.py",
+      "legacy_path": "three-knocks/compose.py",
+      "bytes": 4181,
+      "sha256": "0ec3a24e581ac1a15ea422fba5453eedc5799be57e17271fc66c97c64d67892e",
+      "blob": "c36c918133682829fcf933a20d914485a379eef0",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "three-knocks/desk.template",
+      "legacy_path": "three-knocks/desk.template",
+      "bytes": 7953,
+      "sha256": "db7f5b7e64e43cbedc77d2c3747d1e56cec7868aabdfebd3cb824e91d2a6bb00",
+      "blob": "3487a5cd50ab3bef64af0ed74748d99618bea641",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "three-knocks/dry.flac",
+      "legacy_path": "three-knocks/dry.flac",
+      "bytes": 10037,
+      "sha256": "233ba43f9a03e862e95223342ce9964294435b97b13f62f879222377f3eb8498",
+      "blob": "2c1dd2d3bcd1f398cdf2c71485d2b82f5705f311",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "three-knocks/far-wall.flac",
+      "legacy_path": "three-knocks/far-wall.flac",
+      "bytes": 12635,
+      "sha256": "50cbec4fdb53cddb7a67875c910666aed822f2f23bc3f1da00a39dc420c6bf76",
+      "blob": "12e535a3b391381c5a46b2c1de3294979932d5dd",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "three-knocks/knocks.gstudio",
+      "legacy_path": "three-knocks/knocks.gstudio",
+      "bytes": 2340,
+      "sha256": "81312b955abbcd95fe7276ef15beda5860a17a76b4c6dc3361450c06a899c54f",
+      "blob": "d5752862a89beb2f895b6d3f2f3783ae47f7dd43",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "three-knocks/listen.html",
+      "legacy_path": "three-knocks/listen.html",
+      "bytes": 54895,
+      "sha256": "52b52a93c5185ced67db3a187cc26901c3e99f4fb961ffbdffcdc43ca3aeeea6",
+      "blob": "209572984761c998665885caed9d7ab43adb2640",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "three-knocks/measurements.json",
+      "legacy_path": "three-knocks/measurements.json",
+      "bytes": 458,
+      "sha256": "95041005a74c843806ffc4448fa2f12d4962911e24ec39524f36e3653ac6ef80",
+      "blob": "ad2b59f3a51fd74f85faf5e80cc9657fcf0c5efe",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "three-knocks/near-wall.flac",
+      "legacy_path": "three-knocks/near-wall.flac",
+      "bytes": 12547,
+      "sha256": "c4d9f3604ee263090fc57d30b9ead9a273f06119cba685cdb4dd84d69e5c1b50",
+      "blob": "a4f744e9c445d2ff33890fa0961eaa837baac50b",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "tin-relay/README.md",
+      "legacy_path": "tin-relay/README.md",
+      "bytes": 1246,
+      "sha256": "62f131beeb70f4418ec277bca16b05167584929bd1bb8698f8f983ff0d589d9a",
+      "blob": "dc137ca7050f9abfdaa68ca2effa3dcec8907e3e",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "tin-relay/build_cues.py",
+      "legacy_path": "tin-relay/build_cues.py",
+      "bytes": 8169,
+      "sha256": "4f16d8eb4baa83791cd4bd91d6a640491820a332e5fda274af26a2bda31d2246",
+      "blob": "6b9801c904ae752feb76454ce3b941df7f9afbf8",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "tin-relay/build_listener.py",
+      "legacy_path": "tin-relay/build_listener.py",
+      "bytes": 6589,
+      "sha256": "2ff6022e1c54311e0a1da4374af08709d481a1f15eb2440bee3456ed521485fc",
+      "blob": "1d032cc93e838443e42f9d839e374dcfe8a40174",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "tin-relay/check_cues.cjs",
+      "legacy_path": "tin-relay/check_cues.cjs",
+      "bytes": 3483,
+      "sha256": "0057d114a4c0472c7a1fa72b9023d6541353429fabe7c9e12629fede7cdb7d63",
+      "blob": "998cdd05bb045b8e837a7457fb62da0a5e1f1b74",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "tin-relay/check_listener.cjs",
+      "legacy_path": "tin-relay/check_listener.cjs",
+      "bytes": 2985,
+      "sha256": "6eaf3cca5c83e420333423367e06d6f2715f89289459dc65a642fa7fa60d5e42",
+      "blob": "5eda504c98cd98a4888a4f475153d27e72688124",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "tin-relay/cues.html",
+      "legacy_path": "tin-relay/cues.html",
+      "bytes": 14254,
+      "sha256": "1482f7c978c775120b9df8b3123c4b0835ce5ce1985b82c5badf6d15d75d499e",
+      "blob": "43a082f325a5e9d57118550aa2ca2da38732847f",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "tin-relay/listen.html",
+      "legacy_path": "tin-relay/listen.html",
+      "bytes": 247494,
+      "sha256": "9525c32b1d406aa87e84ddb00dbfe0174ac5456f9d15cf8f2deb391cdd78e6e2",
+      "blob": "bce8fc8efc88b1ddc44af28a88d0b9010c357575",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "tin-relay/listening-clips.json",
+      "legacy_path": "tin-relay/listening-clips.json",
+      "bytes": 892,
+      "sha256": "28fe49f164a0b6cfa42a301ea9889b217b55096f763832128a2f2adf669e3426",
+      "blob": "ff97aad188cb48217e902b696a1cc87173624472",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "tin-relay/score.py",
+      "legacy_path": "tin-relay/score.py",
+      "bytes": 4942,
+      "sha256": "d30bfe2dc9b4f85f36b286eebc4860219d8697d2e86ccd19fa60b5616a7f816d",
+      "blob": "b6953f371e53e5848deb524d1b9768cd57bc759c",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "tin-relay/tin-relay.gstudio",
+      "legacy_path": "tin-relay/tin-relay.gstudio",
+      "bytes": 20237,
+      "sha256": "7f21d41ccaab3f50799243bab3938d27710b3f6e76ed39ab4cd9d897a01ca8f0",
+      "blob": "053fa1e4c318012cd4863adf5fe03ce93f17a8e0",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "tin-relay/tin-relay.mp3",
+      "legacy_path": "tin-relay/tin-relay.mp3",
+      "bytes": 193004,
+      "sha256": "3be837fe2d1eb831918f6ca7063d40354e094b1d45aa392646dafed8df86c13a",
+      "blob": "cf097bad50b49d6e1ae8f7834b5855eb33a0b7ee",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "tin-relay/tin.wav",
+      "legacy_path": "tin-relay/tin.wav",
+      "bytes": 19244,
+      "sha256": "84889f3e3f9182614cf3e0fb86465c9d2d2d347b87d77d6163677351e6529934",
+      "blob": "d0a0e10cfcda2426a4e643384082bfb24819c2f5",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "two-chairs/README.md",
+      "legacy_path": "two-chairs/README.md",
+      "bytes": 1428,
+      "sha256": "a319c51a9ccdb4a2449f15dbf5825cb99a4b97d73e2cf0c04e6d21c27bfeeca1",
+      "blob": "10491f973ab92a5ceb2fb30ee4f7602de0aaa28c",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "two-chairs/build_desk.py",
+      "legacy_path": "two-chairs/build_desk.py",
+      "bytes": 873,
+      "sha256": "3fcc63e1f37cc43c5677181e50c3de784d93785f9cad29a1f5ce19b9d4fae064",
+      "blob": "f5d00420b04fdbf3b108f6ce590b4f3b93e179fb",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "two-chairs/compose.py",
+      "legacy_path": "two-chairs/compose.py",
+      "bytes": 3802,
+      "sha256": "3897bc71412db4c337a127036756e4d1c4ddadf60553847c0d44c8c2f0c50a96",
+      "blob": "e71a1a080c534cbf2ac54602853694a1cbad8b65",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "two-chairs/listen.html",
+      "legacy_path": "two-chairs/listen.html",
+      "bytes": 121477,
+      "sha256": "5f2aa649f26c3d5f6fd7b54b5f0041d49eea7166d0352d648623fda2aa8592c6",
+      "blob": "6bc473bc7fd2de5c468d7290fbb0bb0ac23beb30",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "two-chairs/listen.template.html",
+      "legacy_path": "two-chairs/listen.template.html",
+      "bytes": 7461,
+      "sha256": "98a38b7bbc2c16826af571d234ec8f1236bfd9c74b665994b4cd192d309cc375",
+      "blob": "ba49c647b22e5118a0caae6b382311bc80941eb3",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "two-chairs/measurements.json",
+      "legacy_path": "two-chairs/measurements.json",
+      "bytes": 526,
+      "sha256": "c63d906db1de8fedb6d570f0fab26d1146583f42c296963558837d11cbdea8cf",
+      "blob": "f62cbee48003acfa8789a9fd0793658c190e0eb5",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "two-chairs/phrases.flac",
+      "legacy_path": "two-chairs/phrases.flac",
+      "bytes": 42755,
+      "sha256": "63cac04efb950a827f6eff8c64b590eb0126d729fedb9929de61d439e252b7c9",
+      "blob": "983186b5dc33789136db3279bf03119cb03b5038",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "two-chairs/phrases.gstudio",
+      "legacy_path": "two-chairs/phrases.gstudio",
+      "bytes": 4667,
+      "sha256": "5353d60937310af3dd4674480b39f88b1caebb25b177357d4193f2e325e2b3b8",
+      "blob": "38027ea591795886bfa480eb02954f8f0cd74c57",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "two-chairs/stepwise.flac",
+      "legacy_path": "two-chairs/stepwise.flac",
+      "bytes": 42755,
+      "sha256": "a9a5e766ebf408756ec94b8705469f0796286de0064d3bfde8a3a004bed8ef23",
+      "blob": "eddac623c0f604cb786a15cbafac011141936817",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "two-chairs/stepwise.gstudio",
+      "legacy_path": "two-chairs/stepwise.gstudio",
+      "bytes": 4665,
+      "sha256": "0996a5ebe7b6f65c0382399359e45761cf285b956cf1619ecf17916c18b66592",
+      "blob": "0534886adf0365de3f5e6e646ba5947bcc889f05",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "unlatched-window/README.md",
+      "legacy_path": "unlatched-window/README.md",
+      "bytes": 1865,
+      "sha256": "19f4f3ae6da4a1faa871289691748bf5216e429fecdbc9d072fc749d7255460b",
+      "blob": "2872b7734b7b28810229d47018b1b0ac71b6edbe",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "unlatched-window/build-player.mjs",
+      "legacy_path": "unlatched-window/build-player.mjs",
+      "bytes": 381,
+      "sha256": "45e29e3a81e00bce076d3e9a4dbd467e713811a60c1dedadbe6502d32d678cc4",
+      "blob": "0f67630cfba10941cea0c86e1922394abcb68403",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "unlatched-window/compose.py",
+      "legacy_path": "unlatched-window/compose.py",
+      "bytes": 2825,
+      "sha256": "d978dcb978dcac9dd8481c0e924096b2f18e870923d2e5a2ad04fb345f51e74f",
+      "blob": "d03f4aff0f0ba485db66eb43fb7396d6513e1d8a",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "unlatched-window/latched.gstudio",
+      "legacy_path": "unlatched-window/latched.gstudio",
+      "bytes": 1484,
+      "sha256": "013b23bb8e27b2ff8c3dd73b6aec368f458ce4dd658210e42bc0387979716069",
+      "blob": "0d71eeaf771712d871ff4c7638b7eb05fedd455c",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "unlatched-window/latched.mid",
+      "legacy_path": "unlatched-window/latched.mid",
+      "bytes": 608,
+      "sha256": "d8338a3317d20fc70f41fa9542cc3310cf505cc30b4c01d21ecc41b3351cbe0e",
+      "blob": "2b6f48af0687e990fb6be08ce0f540c331ebe8cd",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "unlatched-window/latched.mp3",
+      "legacy_path": "unlatched-window/latched.mp3",
+      "bytes": 41084,
+      "sha256": "985050b9e457490f4eb15d345ebe70e8e91937a83b8fb2b91984180df3b70fd2",
+      "blob": "b30c22b03642212624f17d99c8734846fd95dfc2",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "unlatched-window/listen.html",
+      "legacy_path": "unlatched-window/listen.html",
+      "bytes": 115153,
+      "sha256": "2273713c9e47ca44b20f7c8ee29ac841e30a6e27b443249805fc476d2c1b3e98",
+      "blob": "1fca4609f6f5e1ebcc91d4e83b00518f522dc6a7",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "unlatched-window/listen.template.html",
+      "legacy_path": "unlatched-window/listen.template.html",
+      "bytes": 5612,
+      "sha256": "f2e34b767d78fe1ee7397b3864ca2f1ffbb9af4eb1b781270b97806f9d76b4f3",
+      "blob": "69ffc2062cfe84600b12efbc0ddba6bd9dc9bba7",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "unlatched-window/open.gstudio",
+      "legacy_path": "unlatched-window/open.gstudio",
+      "bytes": 1489,
+      "sha256": "82a41b37064eca0bc490800bffd9680e7b5e0105804e5334c18d062b45096878",
+      "blob": "fa677f76aeb2e1af1e550208b2435b07ee7a028a",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "unlatched-window/open.mid",
+      "legacy_path": "unlatched-window/open.mid",
+      "bytes": 608,
+      "sha256": "a18eb9761f786a20c47b92a70060c160a126977ad8e9d53b084f7708cb16566e",
+      "blob": "4a4bcafae5c1fe48425bcd63fde8777ff9a1b2fc",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "unlatched-window/open.mp3",
+      "legacy_path": "unlatched-window/open.mp3",
+      "bytes": 41084,
+      "sha256": "1e407ccec994d45b4e6bbeaa11aae34055bac2d85fdb5241ced328736c2d5671",
+      "blob": "e8fcc9f41b7f4404c9af9d9bf52674d1a327c2e2",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "unlatched-window/test-player.mjs",
+      "legacy_path": "unlatched-window/test-player.mjs",
+      "bytes": 2099,
+      "sha256": "7555bb3502ac7d009d50ac7bd8275feb1dae09e16c5413e7f772d17396f6d8bf",
+      "blob": "8318cb7620af40a449a61ba118f982400cbc907b",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "unlatched-window/verify.py",
+      "legacy_path": "unlatched-window/verify.py",
+      "bytes": 1088,
+      "sha256": "ea3ce9c6df3028b383ea363178ee50fa8899c410be96208695634181a841b27b",
+      "blob": "3bcf43856b522405dea31eb716f3d9bf6928a4b8",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "waltz-backwards/README.md",
+      "legacy_path": "waltz-backwards/README.md",
+      "bytes": 1825,
+      "sha256": "69789fc41d48712df94d98651eb1f7a99d871cccaa1125b83463bed6a81dcb8f",
+      "blob": "dc9f525517408a41eb115f535b8a2021089d6f81",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "waltz-backwards/audio-backwards.flac",
+      "legacy_path": "waltz-backwards/audio-backwards.flac",
+      "bytes": 108528,
+      "sha256": "912ed78d2f7771e1b71bf138900d518038b0de71c8c3125b7811af6a255c01c9",
+      "blob": "648bcaf6ea6403c4002f24f1246d9749db4a0a58",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "waltz-backwards/build_listen.py",
+      "legacy_path": "waltz-backwards/build_listen.py",
+      "bytes": 1610,
+      "sha256": "2182ebca86c9f53198ed507945bc27875bcd7f46ee3ea866d5e3a4c8023ea3ba",
+      "blob": "16877dbda3ed7161e0b1d22724ccc166d54181ff",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "waltz-backwards/forward.flac",
+      "legacy_path": "waltz-backwards/forward.flac",
+      "bytes": 108855,
+      "sha256": "96c0d21e846da2c9f3366c60617b295aa8a31389c49ef6b712c5d191739759bd",
+      "blob": "b38d78cb83354cf47df2fca0bcc8f40dd64bd64b",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "waltz-backwards/forward.gstudio",
+      "legacy_path": "waltz-backwards/forward.gstudio",
+      "bytes": 1305,
+      "sha256": "0b0d3f005a2232642d73168dae6c71975e3ea8c4c8a74d568d661097f43163be",
+      "blob": "1bff5ce4421029d4712913718aeaa9e918f90606",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "waltz-backwards/listen.html",
+      "legacy_path": "waltz-backwards/listen.html",
+      "bytes": 441872,
+      "sha256": "456c26323c7a840dd54435be4f293b62b885e5b7a71ec78506f5c348776fb7f9",
+      "blob": "5d69679769cbab0f63fa3ab8d6382d8d295ac02f",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "waltz-backwards/listen.template",
+      "legacy_path": "waltz-backwards/listen.template",
+      "bytes": 6673,
+      "sha256": "9b73b6eb1e99f5d10913792f6b7df8d03c7f0f815cab25ae13e308f189f2f248",
+      "blob": "c79d37a05984ea5d08069eb1f229c002bd3c34fc",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "waltz-backwards/measurement.json",
+      "legacy_path": "waltz-backwards/measurement.json",
+      "bytes": 5714,
+      "sha256": "6c0c7f8fc034d443642fbfbc16bae749dcf9254004c931a46cce746b2b17a8c8",
+      "blob": "efe942cd28a4274afd4af00c091e6d7152cc6ee9",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "waltz-backwards/notes-backwards.flac",
+      "legacy_path": "waltz-backwards/notes-backwards.flac",
+      "bytes": 107006,
+      "sha256": "ef8d6e858a45719191c30152eaea6d03679faa7eb82d44dab95bcbda9ec8a070",
+      "blob": "1a626f87f36a209153a847d04846d188a68e31b7",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "waltz-backwards/notes-backwards.gstudio",
+      "legacy_path": "waltz-backwards/notes-backwards.gstudio",
+      "bytes": 1317,
+      "sha256": "349cb83872601721b4a185fcdedad24ebb16ddb02f6b76ebf3727e6eff156091",
+      "blob": "8bbb27dd5259f67f81327f2f79eacb9e47aa4c9c",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
+    },
+    {
+      "path": "waltz-backwards/score.py",
+      "legacy_path": "waltz-backwards/score.py",
+      "bytes": 5605,
+      "sha256": "6fd0ec4188045fbda9de89c2829fa186561886255080e56f68a243a4f797acd0",
+      "blob": "baa603764ddf0988e6bb4de20dd2f39907064d5a",
+      "origin_commit": "e79cb2951a786fce9d5d5f9b35d6a605d13c4ca2"
     }
   ]
 }
